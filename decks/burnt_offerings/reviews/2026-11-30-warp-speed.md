@@ -56,6 +56,7 @@ earlier review filed it in the wrong category. It is three things:
 ## What would change this
 
 If games show tapped lands repeatedly costing the turn-4 or turn-5 play, the real
-fix is the mana base itself. Replace always-tapped tri-lands with untapped duals,
-as `2026-11-30-mana-base.md` already proposes. A card that offsets the tax still
+fix is the mana base itself. Replace always-tapped tri-lands with untapped duals.
+`2026-11-30-mana-base.md` judged the tapped lands acceptable and did not propose
+this, so it would be a new mana-base review. A card that offsets the tax still
 costs a spell slot.
