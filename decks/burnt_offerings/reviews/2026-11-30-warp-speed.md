@@ -57,6 +57,7 @@ earlier review filed it in the wrong category. It is three things:
 
 If games show tapped lands repeatedly costing the turn-4 or turn-5 play, the real
 fix is the mana base itself. Replace always-tapped tri-lands with untapped duals.
-`2026-11-30-mana-base.md` judged the tapped lands acceptable and did not propose
-this, so it would be a new mana-base review. A card that offsets the tax still
+`2026-11-30-mana-base.md` already called eight tapped lands "a lot for a deck that
+wants Ashling on turn 3", but its swaps targeted the lands with mana restrictions, and of the
+tapped lands only Raging Ravine. Carrying that work on to the tri-lands would be a new mana-base review. A card that offsets the tax still
 costs a spell slot.
