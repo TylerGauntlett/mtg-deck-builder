@@ -1,0 +1,21 @@
+{
+  "commander": [
+    "Ashling, the Limitless"
+  ],
+  "format": "commander",
+  "bracket": 2,
+  "source": "https://moxfield.com/decks/RSqiAX4Kx3iri1L_VjPkNg",
+  "budget": {
+    "per_card_max_usd": null
+  },
+  "goals": "Five-colour Elemental evoke deck. Ashling gives Elemental spells from hand evoke {4}; sacrificing a nontoken Elemental makes a hasty token copy, so evoke and ETB/sacrifice Elementals fire their enters effects twice. Ramp and fix into WUBRG to keep the copies, and win with a board of doubled Elemental value.",
+  "meta": "4-player casual pods. The same 3 opponents rotate between 10+ different decks game to game, so cards are judged on general usefulness across unknown decks -- NOT tuned against specific opponents. Do not carry forward any fixed description of what the pod plays.",
+  "constraints": [
+    "No Game Changers (bracket 2).",
+    "No mass land denial, no two-card infinite combos (bracket 2)."
+  ],
+  "preferences": [
+    "Prefer on-theme Elemental cards, especially evoke or enters/sacrifice-trigger Elementals that Ashling copies."
+  ],
+  "updated": "2026-11-30"
+}
