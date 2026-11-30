@@ -1,17 +1,17 @@
 {
   "deck": "burnt_offerings",
   "source": "https://moxfield.com/decks/RSqiAX4Kx3iri1L_VjPkNg",
-  "moxfield_updated": "2026-11-30T17:19:23.777Z",
+  "moxfield_updated": "2026-11-30T18:30:35.27Z",
   "stats": {
     "cards": 100,
-    "distinct": 89,
-    "lands": 38,
-    "avg_mana_value_nonland": 4.16,
+    "distinct": 90,
+    "lands": 37,
+    "avg_mana_value_nonland": 4.14,
     "type_counts": {
       "Creature": 39,
-      "Land": 38,
+      "Land": 37,
+      "Sorcery": 7,
       "Instant": 7,
-      "Sorcery": 6,
       "Artifact": 5,
       "Enchantment": 5
     },
@@ -260,7 +260,7 @@
     },
     {
       "name": "Forest",
-      "qty": 8,
+      "qty": 7,
       "mana_cost": "",
       "cmc": 0.0,
       "type_line": "Basic Land — Forest",
@@ -2190,7 +2190,7 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 3692,
+      "edhrec_rank": 3690,
       "price_usd": "0.28",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/110/greenwarden-of-murasa?utm_source=api",
@@ -2441,8 +2441,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 2816,
-      "price_usd": "0.26",
+      "edhrec_rank": 2817,
+      "price_usd": "0.30",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecl/104/graveshifter?utm_source=api",
       "oracle_id": "1eebc02a-9a64-49b0-8322-c5ce671457ce"
@@ -2809,10 +2809,67 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 1096,
-      "price_usd": "0.77",
+      "price_usd": "0.83",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/128/muldrotha-the-gravetide?utm_source=api",
       "oracle_id": "e4625704-1d52-44e4-804f-2f45644d76ac"
+    },
+    {
+      "name": "Bala Ged Recovery // Bala Ged Sanctuary",
+      "qty": 1,
+      "mana_cost": "",
+      "cmc": 3.0,
+      "type_line": "Sorcery // Land",
+      "layout": "modal_dfc",
+      "colors": [],
+      "color_identity": [
+        "G"
+      ],
+      "produced_mana": [
+        "G"
+      ],
+      "keywords": [],
+      "power": null,
+      "toughness": null,
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Bala Ged Recovery",
+          "mana_cost": "{2}{G}",
+          "type_line": "Sorcery",
+          "oracle_text": "Return target card from your graveyard to your hand.",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": [
+            "G"
+          ]
+        },
+        {
+          "name": "Bala Ged Sanctuary",
+          "mana_cost": "",
+          "type_line": "Land",
+          "oracle_text": "This land enters tapped.\n{T}: Add {G}.",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": []
+        }
+      ],
+      "rarity": "uncommon",
+      "set": "znr",
+      "set_name": "Zendikar Rising",
+      "released_at": "2020-09-25",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 318,
+      "price_usd": "6.58",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/znr/180/bala-ged-recovery-bala-ged-sanctuary?utm_source=api",
+      "oracle_id": "d2075f58-b0e9-4e85-b7e6-0523a27a1d5b"
     },
     {
       "name": "Malakir Rebirth // Malakir Mire",

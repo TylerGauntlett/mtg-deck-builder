@@ -108,18 +108,18 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 109,
+  "edhrec_rank": 110,
   "preview": {
     "source": "Wizards of the Coast",
     "source_uri": "https://magic.wizards.com/en/articles/archive/card-image-gallery/double-masters-2022",
     "previewed_at": "2022-06-16"
   },
   "prices": {
-    "usd": "47.38",
-    "usd_foil": "54.92",
+    "usd": "47.16",
+    "usd_foil": "54.81",
     "usd_etched": null,
-    "eur": "36.84",
-    "eur_foil": "40.03",
+    "eur": "37.46",
+    "eur_foil": "40.70",
     "tix": "3.96"
   },
   "related_uris": {
