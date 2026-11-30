@@ -81,3 +81,15 @@ The user meant **Graveshifter** ({3}{B} Shapeshifter, changeling. "When this cre
 - With Twinflame Travelers the original and both tokens trigger twice: up to 5 creatures back plus Graveshifter itself.
 - Redundancy: Greenwarden of Murasa can run the same loop (returns any card, but it's a GG 6-drop with the same evoke {4}). That makes two copies of the deck's best repeatable recursion, not five. Muldrotha and Horde of Notions are separate engines.
 - The cut: Haunting Voyage is the same role, but a one-shot, non-Elemental 6-drop with {B}{B} that Ashling can't touch. It was spared earlier only in comparison with the symmetric Grave Sifter. Against a repeatable engine at 4 mana, it loses.
+
+## Revision: Gardenize
+
+Gardenize {1}{G}{G} enchantment: "Whenever a creature **you control** dies, put a charge counter on this enchantment. At the beginning of your first main phase, add {G} for each charge counter." $0.81, fetched 2026-11-30 04:50 UTC. 5.1% inclusion (308/6,016; a new card, small sample). Spellbook: 0 new combos.
+
+**Verdict: ADD, cut Fellwar Stone** (runner-up cut: Fertile Ground).
+
+- The counters are permanent, and the trigger covers your own creatures. Each Ashling evoke kills two of your creatures: the evoked original, and the token at your end step unless you pay WUBRG. That's +2 {G} every turn **for the rest of the game**, from one evoke. Board wipes also feed it, so it helps you recover from Blasphemous Act or Shatter the Sky.
+- It's a growing engine, not +1 mana. The deck already has 17 ramp pieces, but every one is a flat +1 or +2. This is the only ramp piece that grows with the commander's main action.
+- Limits: the mana is green only and arrives only in your first main phase, so it can't pay the WUBRG end-step keep cost or be held up. It can pay Ashling's evoke {4} (generic) and everything else the deck casts on its own turn. That's exactly when the deck wants to spend.
+- Worst case: drawn turn 12 on an empty board, it does nothing until something dies. In this deck, things die every turn.
+- The cut: Fellwar Stone is a flat +1 whose colours depend on opponents' lands. The six dual-land swaps cover most of its fixing role.
