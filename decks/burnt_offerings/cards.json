@@ -1,25 +1,25 @@
 {
   "deck": "burnt_offerings",
   "source": "https://moxfield.com/decks/RSqiAX4Kx3iri1L_VjPkNg",
-  "moxfield_updated": "2026-11-30T03:57:02.153Z",
+  "moxfield_updated": "2026-11-30T05:08:53.967Z",
   "stats": {
     "cards": 100,
     "distinct": 89,
     "lands": 40,
-    "avg_mana_value_nonland": 4.25,
+    "avg_mana_value_nonland": 4.27,
     "type_counts": {
       "Land": 40,
-      "Creature": 36,
-      "Sorcery": 7,
-      "Enchantment": 7,
+      "Creature": 39,
+      "Enchantment": 6,
+      "Sorcery": 5,
       "Artifact": 5,
       "Instant": 5
     },
     "color_pips": {
-      "G": 42,
-      "R": 16,
-      "U": 13,
-      "W": 10,
+      "G": 41,
+      "R": 17,
+      "U": 15,
+      "W": 9,
       "B": 9
     },
     "game_changers": []
@@ -702,60 +702,6 @@
       "oracle_id": "539f5396-d99a-417d-a84c-dff7930b5900"
     },
     {
-      "name": "Crib Swap",
-      "qty": 1,
-      "mana_cost": "{2}{W}",
-      "cmc": 3.0,
-      "type_line": "Kindred Instant — Shapeshifter",
-      "layout": "normal",
-      "colors": [
-        "W"
-      ],
-      "color_identity": [
-        "W"
-      ],
-      "produced_mana": [],
-      "keywords": [
-        "Changeling"
-      ],
-      "power": null,
-      "toughness": null,
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Crib Swap",
-          "mana_cost": "{2}{W}",
-          "type_line": "Kindred Instant — Shapeshifter",
-          "oracle_text": "Changeling (This card is every creature type.)\nExile target creature. Its controller creates a 1/1 colorless Shapeshifter creature token with changeling.",
-          "power": null,
-          "toughness": null,
-          "loyalty": null,
-          "defense": null,
-          "colors": [
-            "W"
-          ]
-        }
-      ],
-      "rarity": "uncommon",
-      "set": "ecl",
-      "set_name": "Lorwyn Eclipsed",
-      "released_at": "2026-01-23",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 2483,
-      "price_usd": "0.19",
-      "all_parts": [
-        {
-          "name": "Shapeshifter",
-          "component": "token",
-          "type_line": "Token Creature — Shapeshifter"
-        }
-      ],
-      "scryfall_uri": "https://scryfall.com/card/ecl/11/crib-swap?utm_source=api",
-      "oracle_id": "2987c385-011a-4032-a516-a46d1e9dc9e8"
-    },
-    {
       "name": "Cultivate",
       "qty": 1,
       "mana_cost": "{2}{G}",
@@ -1286,6 +1232,52 @@
       "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487"
     },
     {
+      "name": "Swords to Plowshares",
+      "qty": 1,
+      "mana_cost": "{W}",
+      "cmc": 1.0,
+      "type_line": "Instant",
+      "layout": "normal",
+      "colors": [
+        "W"
+      ],
+      "color_identity": [
+        "W"
+      ],
+      "produced_mana": [],
+      "keywords": [],
+      "power": null,
+      "toughness": null,
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Swords to Plowshares",
+          "mana_cost": "{W}",
+          "type_line": "Instant",
+          "oracle_text": "Exile target creature. Its controller gains life equal to its power.",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": [
+            "W"
+          ]
+        }
+      ],
+      "rarity": "uncommon",
+      "set": "trc",
+      "set_name": "Star Trek Commander",
+      "released_at": "2026-11-13",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 11,
+      "price_usd": "1.27",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/trc/429/swords-to-plowshares?utm_source=api",
+      "oracle_id": "b1544f21-7e98-461b-aed5-e748b0168c52"
+    },
+    {
       "name": "Unclaimed Territory",
       "qty": 1,
       "mana_cost": "",
@@ -1377,98 +1369,6 @@
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/109/garruks-uprising?utm_source=api",
       "oracle_id": "3127ae9b-a7a7-43ec-89d7-688f8445b33d"
-    },
-    {
-      "name": "Distant Melody",
-      "qty": 1,
-      "mana_cost": "{3}{U}",
-      "cmc": 4.0,
-      "type_line": "Sorcery",
-      "layout": "normal",
-      "colors": [
-        "U"
-      ],
-      "color_identity": [
-        "U"
-      ],
-      "produced_mana": [],
-      "keywords": [],
-      "power": null,
-      "toughness": null,
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Distant Melody",
-          "mana_cost": "{3}{U}",
-          "type_line": "Sorcery",
-          "oracle_text": "Choose a creature type. Draw a card for each permanent you control of that type.",
-          "power": null,
-          "toughness": null,
-          "loyalty": null,
-          "defense": null,
-          "colors": [
-            "U"
-          ]
-        }
-      ],
-      "rarity": "common",
-      "set": "ecc",
-      "set_name": "Lorwyn Eclipsed Commander",
-      "released_at": "2026-01-23",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 666,
-      "price_usd": "0.46",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/ecc/45/distant-melody?utm_source=api",
-      "oracle_id": "ac6c5852-71c7-4f19-8c87-ccb345052862"
-    },
-    {
-      "name": "Fellwar Stone",
-      "qty": 1,
-      "mana_cost": "{2}",
-      "cmc": 2.0,
-      "type_line": "Artifact",
-      "layout": "normal",
-      "colors": [],
-      "color_identity": [],
-      "produced_mana": [
-        "B",
-        "G",
-        "R",
-        "U",
-        "W"
-      ],
-      "keywords": [],
-      "power": null,
-      "toughness": null,
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Fellwar Stone",
-          "mana_cost": "{2}",
-          "type_line": "Artifact",
-          "oracle_text": "{T}: Add one mana of any color that a land an opponent controls could produce.",
-          "power": null,
-          "toughness": null,
-          "loyalty": null,
-          "defense": null,
-          "colors": []
-        }
-      ],
-      "rarity": "uncommon",
-      "set": "mbc",
-      "set_name": "Mystery Booster Commander Edition",
-      "released_at": "2026-10-19",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 17,
-      "price_usd": "2.93",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/mbc/74/fellwar-stone?utm_source=api",
-      "oracle_id": "95560508-7ac9-4be9-8a3f-3c7d5b52807b"
     },
     {
       "name": "Cavalier of Thorns",
@@ -2150,6 +2050,98 @@
       "oracle_id": "1593ea18-2f2f-4ab4-83fb-6ccc0bec8a90"
     },
     {
+      "name": "Godless Shrine",
+      "qty": 1,
+      "mana_cost": "",
+      "cmc": 0.0,
+      "type_line": "Land — Plains Swamp",
+      "layout": "normal",
+      "colors": [],
+      "color_identity": [
+        "B",
+        "W"
+      ],
+      "produced_mana": [
+        "B",
+        "W"
+      ],
+      "keywords": [],
+      "power": null,
+      "toughness": null,
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Godless Shrine",
+          "mana_cost": "",
+          "type_line": "Land — Plains Swamp",
+          "oracle_text": "({T}: Add {W} or {B}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": []
+        }
+      ],
+      "rarity": "rare",
+      "set": "trk",
+      "set_name": "Star Trek",
+      "released_at": "2026-11-13",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 60,
+      "price_usd": "7.46",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/trk/285/godless-shrine?utm_source=api",
+      "oracle_id": "73864fcc-1bde-4bc0-831e-2b93e546e417"
+    },
+    {
+      "name": "Watery Grave",
+      "qty": 1,
+      "mana_cost": "",
+      "cmc": 0.0,
+      "type_line": "Land — Island Swamp",
+      "layout": "normal",
+      "colors": [],
+      "color_identity": [
+        "B",
+        "U"
+      ],
+      "produced_mana": [
+        "B",
+        "U"
+      ],
+      "keywords": [],
+      "power": null,
+      "toughness": null,
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Watery Grave",
+          "mana_cost": "",
+          "type_line": "Land — Island Swamp",
+          "oracle_text": "({T}: Add {U} or {B}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": []
+        }
+      ],
+      "rarity": "rare",
+      "set": "trk",
+      "set_name": "Star Trek",
+      "released_at": "2026-11-13",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 49,
+      "price_usd": "8.41",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/trk/306/watery-grave?utm_source=api",
+      "oracle_id": "fc9ec820-4245-4a96-b009-5308a818ca58"
+    },
+    {
       "name": "Avenger of Zendikar",
       "qty": 1,
       "mana_cost": "{5}{G}{G}",
@@ -2202,52 +2194,6 @@
       ],
       "scryfall_uri": "https://scryfall.com/card/ecc/98/avenger-of-zendikar?utm_source=api",
       "oracle_id": "4ba5b3f6-503b-43e6-b66e-4f8c55cffed7"
-    },
-    {
-      "name": "Bane of Progress",
-      "qty": 1,
-      "mana_cost": "{4}{G}{G}",
-      "cmc": 6.0,
-      "type_line": "Creature — Elemental",
-      "layout": "normal",
-      "colors": [
-        "G"
-      ],
-      "color_identity": [
-        "G"
-      ],
-      "produced_mana": [],
-      "keywords": [],
-      "power": "2",
-      "toughness": "2",
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Bane of Progress",
-          "mana_cost": "{4}{G}{G}",
-          "type_line": "Creature — Elemental",
-          "oracle_text": "When this creature enters, destroy all artifacts and enchantments. Put a +1/+1 counter on this creature for each permanent destroyed this way.",
-          "power": "2",
-          "toughness": "2",
-          "loyalty": null,
-          "defense": null,
-          "colors": [
-            "G"
-          ]
-        }
-      ],
-      "rarity": "rare",
-      "set": "ecc",
-      "set_name": "Lorwyn Eclipsed Commander",
-      "released_at": "2026-01-23",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 1250,
-      "price_usd": "0.36",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/ecc/99/bane-of-progress?utm_source=api",
-      "oracle_id": "51f9a6cc-8eb2-44ed-a2d9-913ac514ad67"
     },
     {
       "name": "Savage Lands",
@@ -2501,56 +2447,144 @@
       "oracle_id": "8d38194e-b607-4ff4-9c19-0e8636d463bf"
     },
     {
-      "name": "Hoofprints of the Stag",
+      "name": "Blood Crypt",
       "qty": 1,
-      "mana_cost": "{1}{W}",
-      "cmc": 2.0,
-      "type_line": "Kindred Enchantment — Elemental",
+      "mana_cost": "",
+      "cmc": 0.0,
+      "type_line": "Land — Swamp Mountain",
       "layout": "normal",
-      "colors": [
-        "W"
-      ],
+      "colors": [],
       "color_identity": [
-        "W"
+        "B",
+        "R"
       ],
-      "produced_mana": [],
+      "produced_mana": [
+        "B",
+        "R"
+      ],
       "keywords": [],
       "power": null,
       "toughness": null,
       "loyalty": null,
       "faces": [
         {
-          "name": "Hoofprints of the Stag",
-          "mana_cost": "{1}{W}",
-          "type_line": "Kindred Enchantment — Elemental",
-          "oracle_text": "Whenever you draw a card, you may put a hoofprint counter on this enchantment.\n{2}{W}, Remove four hoofprint counters from this enchantment: Create a 4/4 white Elemental creature token with flying. Activate only during your turn.",
+          "name": "Blood Crypt",
+          "mana_cost": "",
+          "type_line": "Land — Swamp Mountain",
+          "oracle_text": "({T}: Add {B} or {R}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
           "power": null,
           "toughness": null,
           "loyalty": null,
           "defense": null,
-          "colors": [
-            "W"
-          ]
+          "colors": []
         }
       ],
       "rarity": "rare",
-      "set": "ecc",
-      "set_name": "Lorwyn Eclipsed Commander",
+      "set": "trk",
+      "set_name": "Star Trek",
+      "released_at": "2026-11-13",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 67,
+      "price_usd": "7.45",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/trk/278/blood-crypt?utm_source=api",
+      "oracle_id": "43985bbc-a0f6-4812-984e-392bc8562633"
+    },
+    {
+      "name": "Hallowed Fountain",
+      "qty": 1,
+      "mana_cost": "",
+      "cmc": 0.0,
+      "type_line": "Land — Plains Island",
+      "layout": "normal",
+      "colors": [],
+      "color_identity": [
+        "U",
+        "W"
+      ],
+      "produced_mana": [
+        "U",
+        "W"
+      ],
+      "keywords": [],
+      "power": null,
+      "toughness": null,
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Hallowed Fountain",
+          "mana_cost": "",
+          "type_line": "Land — Plains Island",
+          "oracle_text": "({T}: Add {W} or {U}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": []
+        }
+      ],
+      "rarity": "rare",
+      "set": "trk",
+      "set_name": "Star Trek",
+      "released_at": "2026-11-13",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 59,
+      "price_usd": "7.39",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/trk/286/hallowed-fountain?utm_source=api",
+      "oracle_id": "f1750962-a87c-49f6-b731-02ae971ac6ea"
+    },
+    {
+      "name": "Graveshifter",
+      "qty": 1,
+      "mana_cost": "{3}{B}",
+      "cmc": 4.0,
+      "type_line": "Creature — Shapeshifter",
+      "layout": "normal",
+      "colors": [
+        "B"
+      ],
+      "color_identity": [
+        "B"
+      ],
+      "produced_mana": [],
+      "keywords": [
+        "Changeling"
+      ],
+      "power": "2",
+      "toughness": "2",
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Graveshifter",
+          "mana_cost": "{3}{B}",
+          "type_line": "Creature — Shapeshifter",
+          "oracle_text": "Changeling (This card is every creature type.)\nWhen this creature enters, you may return target creature card from your graveyard to your hand.",
+          "power": "2",
+          "toughness": "2",
+          "loyalty": null,
+          "defense": null,
+          "colors": [
+            "B"
+          ]
+        }
+      ],
+      "rarity": "uncommon",
+      "set": "ecl",
+      "set_name": "Lorwyn Eclipsed",
       "released_at": "2026-01-23",
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 9877,
-      "price_usd": "0.24",
-      "all_parts": [
-        {
-          "name": "Elemental",
-          "component": "token",
-          "type_line": "Token Creature — Elemental"
-        }
-      ],
-      "scryfall_uri": "https://scryfall.com/card/ecc/64/hoofprints-of-the-stag?utm_source=api",
-      "oracle_id": "17739f55-486b-46ea-8785-70cc2bd2d872"
+      "edhrec_rank": 2816,
+      "price_usd": "0.26",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/ecl/104/graveshifter?utm_source=api",
+      "oracle_id": "1eebc02a-9a64-49b0-8322-c5ce671457ce"
     },
     {
       "name": "Incandescent Soulstoke",
@@ -2773,292 +2807,6 @@
       "oracle_id": "f0587c55-06c1-4930-a62e-668f37464ce9"
     },
     {
-      "name": "Thriving Heath",
-      "qty": 1,
-      "mana_cost": "",
-      "cmc": 0.0,
-      "type_line": "Land",
-      "layout": "normal",
-      "colors": [],
-      "color_identity": [
-        "W"
-      ],
-      "produced_mana": [
-        "B",
-        "G",
-        "R",
-        "U",
-        "W"
-      ],
-      "keywords": [],
-      "power": null,
-      "toughness": null,
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Thriving Heath",
-          "mana_cost": "",
-          "type_line": "Land",
-          "oracle_text": "This land enters tapped. As it enters, choose a color other than white.\n{T}: Add {W} or one mana of the chosen color.",
-          "power": null,
-          "toughness": null,
-          "loyalty": null,
-          "defense": null,
-          "colors": []
-        }
-      ],
-      "rarity": "common",
-      "set": "msc",
-      "set_name": "Marvel Super Heroes Commander",
-      "released_at": "2026-06-26",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 1109,
-      "price_usd": "0.23",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/msc/580/thriving-heath?utm_source=api",
-      "oracle_id": "d1946630-e224-40db-8f0d-388b09622288"
-    },
-    {
-      "name": "Thriving Bluff",
-      "qty": 1,
-      "mana_cost": "",
-      "cmc": 0.0,
-      "type_line": "Land",
-      "layout": "normal",
-      "colors": [],
-      "color_identity": [
-        "R"
-      ],
-      "produced_mana": [
-        "B",
-        "G",
-        "R",
-        "U",
-        "W"
-      ],
-      "keywords": [],
-      "power": null,
-      "toughness": null,
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Thriving Bluff",
-          "mana_cost": "",
-          "type_line": "Land",
-          "oracle_text": "This land enters tapped. As it enters, choose a color other than red.\n{T}: Add {R} or one mana of the chosen color.",
-          "power": null,
-          "toughness": null,
-          "loyalty": null,
-          "defense": null,
-          "colors": []
-        }
-      ],
-      "rarity": "common",
-      "set": "msc",
-      "set_name": "Marvel Super Heroes Commander",
-      "released_at": "2026-06-26",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 1211,
-      "price_usd": "0.26",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/msc/578/thriving-bluff?utm_source=api",
-      "oracle_id": "91fceb34-0f2d-4392-be27-00dcd765637f"
-    },
-    {
-      "name": "Thriving Grove",
-      "qty": 1,
-      "mana_cost": "",
-      "cmc": 0.0,
-      "type_line": "Land",
-      "layout": "normal",
-      "colors": [],
-      "color_identity": [
-        "G"
-      ],
-      "produced_mana": [
-        "B",
-        "G",
-        "R",
-        "U",
-        "W"
-      ],
-      "keywords": [],
-      "power": null,
-      "toughness": null,
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Thriving Grove",
-          "mana_cost": "",
-          "type_line": "Land",
-          "oracle_text": "This land enters tapped. As it enters, choose a color other than green.\n{T}: Add {G} or one mana of the chosen color.",
-          "power": null,
-          "toughness": null,
-          "loyalty": null,
-          "defense": null,
-          "colors": []
-        }
-      ],
-      "rarity": "common",
-      "set": "msc",
-      "set_name": "Marvel Super Heroes Commander",
-      "released_at": "2026-06-26",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 1176,
-      "price_usd": "0.32",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/msc/579/thriving-grove?utm_source=api",
-      "oracle_id": "a8052556-8962-4130-86a8-6fb7b6a324f7"
-    },
-    {
-      "name": "Thriving Moor",
-      "qty": 1,
-      "mana_cost": "",
-      "cmc": 0.0,
-      "type_line": "Land",
-      "layout": "normal",
-      "colors": [],
-      "color_identity": [
-        "B"
-      ],
-      "produced_mana": [
-        "B",
-        "G",
-        "R",
-        "U",
-        "W"
-      ],
-      "keywords": [],
-      "power": null,
-      "toughness": null,
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Thriving Moor",
-          "mana_cost": "",
-          "type_line": "Land",
-          "oracle_text": "This land enters tapped. As it enters, choose a color other than black.\n{T}: Add {B} or one mana of the chosen color.",
-          "power": null,
-          "toughness": null,
-          "loyalty": null,
-          "defense": null,
-          "colors": []
-        }
-      ],
-      "rarity": "common",
-      "set": "msc",
-      "set_name": "Marvel Super Heroes Commander",
-      "released_at": "2026-06-26",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 1231,
-      "price_usd": "0.19",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/msc/582/thriving-moor?utm_source=api",
-      "oracle_id": "bff416bb-d193-4c45-b2c1-7c297dbfad08"
-    },
-    {
-      "name": "Thriving Isle",
-      "qty": 1,
-      "mana_cost": "",
-      "cmc": 0.0,
-      "type_line": "Land",
-      "layout": "normal",
-      "colors": [],
-      "color_identity": [
-        "U"
-      ],
-      "produced_mana": [
-        "B",
-        "G",
-        "R",
-        "U",
-        "W"
-      ],
-      "keywords": [],
-      "power": null,
-      "toughness": null,
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Thriving Isle",
-          "mana_cost": "",
-          "type_line": "Land",
-          "oracle_text": "This land enters tapped. As it enters, choose a color other than blue.\n{T}: Add {U} or one mana of the chosen color.",
-          "power": null,
-          "toughness": null,
-          "loyalty": null,
-          "defense": null,
-          "colors": []
-        }
-      ],
-      "rarity": "common",
-      "set": "msc",
-      "set_name": "Marvel Super Heroes Commander",
-      "released_at": "2026-06-26",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 1017,
-      "price_usd": "0.22",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/msc/581/thriving-isle?utm_source=api",
-      "oracle_id": "69fc70b8-b143-4662-ac95-e2743037239d"
-    },
-    {
-      "name": "Cream of the Crop",
-      "qty": 1,
-      "mana_cost": "{1}{G}",
-      "cmc": 2.0,
-      "type_line": "Enchantment",
-      "layout": "normal",
-      "colors": [
-        "G"
-      ],
-      "color_identity": [
-        "G"
-      ],
-      "produced_mana": [],
-      "keywords": [],
-      "power": null,
-      "toughness": null,
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Cream of the Crop",
-          "mana_cost": "{1}{G}",
-          "type_line": "Enchantment",
-          "oracle_text": "Whenever a creature you control enters, you may look at the top X cards of your library, where X is that creature's power. If you do, put one of those cards on top of your library and the rest on the bottom of your library in any order.",
-          "power": null,
-          "toughness": null,
-          "loyalty": null,
-          "defense": null,
-          "colors": [
-            "G"
-          ]
-        }
-      ],
-      "rarity": "rare",
-      "set": "ecc",
-      "set_name": "Lorwyn Eclipsed Commander",
-      "released_at": "2026-01-23",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 5128,
-      "price_usd": "0.59",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/ecc/102/cream-of-the-crop?utm_source=api",
-      "oracle_id": "b61a87e3-dc98-4db9-abed-b47b677d81ab"
-    },
-    {
       "name": "Primal Beyond",
       "qty": 1,
       "mana_cost": "",
@@ -3206,108 +2954,6 @@
       "oracle_id": "e4625704-1d52-44e4-804f-2f45644d76ac"
     },
     {
-      "name": "Realmwalker",
-      "qty": 1,
-      "mana_cost": "{2}{G}",
-      "cmc": 3.0,
-      "type_line": "Creature — Shapeshifter",
-      "layout": "normal",
-      "colors": [
-        "G"
-      ],
-      "color_identity": [
-        "G"
-      ],
-      "produced_mana": [],
-      "keywords": [
-        "Changeling"
-      ],
-      "power": "2",
-      "toughness": "3",
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Realmwalker",
-          "mana_cost": "{2}{G}",
-          "type_line": "Creature — Shapeshifter",
-          "oracle_text": "Changeling (This card is every creature type.)\nAs this creature enters, choose a creature type.\nYou may look at the top card of your library any time.\nYou may cast creature spells of the chosen type from the top of your library.",
-          "power": "2",
-          "toughness": "3",
-          "loyalty": null,
-          "defense": null,
-          "colors": [
-            "G"
-          ]
-        }
-      ],
-      "rarity": "rare",
-      "set": "ecc",
-      "set_name": "Lorwyn Eclipsed Commander",
-      "released_at": "2026-01-23",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 615,
-      "price_usd": "2.25",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/ecc/114/realmwalker?utm_source=api",
-      "oracle_id": "b81eaa2f-0554-41c6-bdf6-d1cb73b8f56f"
-    },
-    {
-      "name": "Haunting Voyage",
-      "qty": 1,
-      "mana_cost": "{4}{B}{B}",
-      "cmc": 6.0,
-      "type_line": "Sorcery",
-      "layout": "normal",
-      "colors": [
-        "B"
-      ],
-      "color_identity": [
-        "B"
-      ],
-      "produced_mana": [],
-      "keywords": [
-        "Foretell"
-      ],
-      "power": null,
-      "toughness": null,
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Haunting Voyage",
-          "mana_cost": "{4}{B}{B}",
-          "type_line": "Sorcery",
-          "oracle_text": "Choose a creature type. Return up to two creature cards of that type from your graveyard to the battlefield. If this spell was foretold, return all creature cards of that type from your graveyard to the battlefield instead.\nForetell {5}{B}{B} (During your turn, you may pay {2} and exile this card from your hand face down. Cast it on a later turn for its foretell cost.)",
-          "power": null,
-          "toughness": null,
-          "loyalty": null,
-          "defense": null,
-          "colors": [
-            "B"
-          ]
-        }
-      ],
-      "rarity": "mythic",
-      "set": "ecc",
-      "set_name": "Lorwyn Eclipsed Commander",
-      "released_at": "2026-01-23",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 3709,
-      "price_usd": "0.36",
-      "all_parts": [
-        {
-          "name": "Foretell",
-          "component": "combo_piece",
-          "type_line": "Card"
-        }
-      ],
-      "scryfall_uri": "https://scryfall.com/card/ecc/75/haunting-voyage?utm_source=api",
-      "oracle_id": "334c284e-7bc3-4c18-9f8d-4d846f80008e"
-    },
-    {
       "name": "Endurance",
       "qty": 1,
       "mana_cost": "{1}{G}{G}",
@@ -3453,6 +3099,98 @@
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/50/fury?utm_source=api",
       "oracle_id": "fbf9f8c5-849f-45d5-8129-5fc683c21a04"
+    },
+    {
+      "name": "Sundown Pass",
+      "qty": 1,
+      "mana_cost": "",
+      "cmc": 0.0,
+      "type_line": "Land",
+      "layout": "normal",
+      "colors": [],
+      "color_identity": [
+        "R",
+        "W"
+      ],
+      "produced_mana": [
+        "R",
+        "W"
+      ],
+      "keywords": [],
+      "power": null,
+      "toughness": null,
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Sundown Pass",
+          "mana_cost": "",
+          "type_line": "Land",
+          "oracle_text": "This land enters tapped unless you control two or more other lands.\n{T}: Add {R} or {W}.",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": []
+        }
+      ],
+      "rarity": "rare",
+      "set": "sos",
+      "set_name": "Secrets of Strixhaven",
+      "released_at": "2026-04-24",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 259,
+      "price_usd": "2.59",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/sos/264/sundown-pass?utm_source=api",
+      "oracle_id": "5ad0b405-cca4-475e-985c-4d7e3599d87e"
+    },
+    {
+      "name": "Stormcarved Coast",
+      "qty": 1,
+      "mana_cost": "",
+      "cmc": 0.0,
+      "type_line": "Land",
+      "layout": "normal",
+      "colors": [],
+      "color_identity": [
+        "R",
+        "U"
+      ],
+      "produced_mana": [
+        "R",
+        "U"
+      ],
+      "keywords": [],
+      "power": null,
+      "toughness": null,
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Stormcarved Coast",
+          "mana_cost": "",
+          "type_line": "Land",
+          "oracle_text": "This land enters tapped unless you control two or more other lands.\n{T}: Add {U} or {R}.",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": []
+        }
+      ],
+      "rarity": "rare",
+      "set": "sos",
+      "set_name": "Secrets of Strixhaven",
+      "released_at": "2026-04-24",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 184,
+      "price_usd": "3.06",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/sos/263/stormcarved-coast?utm_source=api",
+      "oracle_id": "4722105b-0085-4bb8-bca1-9de0d3eb5600"
     },
     {
       "name": "Secluded Courtyard",
@@ -3708,6 +3446,104 @@
       ],
       "scryfall_uri": "https://scryfall.com/card/ecc/135/vernal-sovereign?utm_source=api",
       "oracle_id": "bf30b8ae-0125-4a00-bae8-ac1aa7703a08"
+    },
+    {
+      "name": "Jenova, Ancient Calamity",
+      "qty": 1,
+      "mana_cost": "{2}{B}{G}",
+      "cmc": 4.0,
+      "type_line": "Legendary Creature — Alien",
+      "layout": "normal",
+      "colors": [
+        "B",
+        "G"
+      ],
+      "color_identity": [
+        "B",
+        "G"
+      ],
+      "produced_mana": [],
+      "keywords": [],
+      "power": "1",
+      "toughness": "5",
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Jenova, Ancient Calamity",
+          "mana_cost": "{2}{B}{G}",
+          "type_line": "Legendary Creature — Alien",
+          "oracle_text": "At the beginning of combat on your turn, put a number of +1/+1 counters equal to Jenova's power on up to one other target creature. That creature becomes a Mutant in addition to its other types.\nWhenever a Mutant you control dies during your turn, you draw cards equal to its power.",
+          "power": "1",
+          "toughness": "5",
+          "loyalty": null,
+          "defense": null,
+          "colors": [
+            "B",
+            "G"
+          ]
+        }
+      ],
+      "rarity": "rare",
+      "set": "fin",
+      "set_name": "Final Fantasy",
+      "released_at": "2025-06-13",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 4007,
+      "price_usd": "1.12",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/fin/228/jenova-ancient-calamity?utm_source=api",
+      "oracle_id": "9370f6bf-d6a0-4c5b-828f-7229f563cc07"
+    },
+    {
+      "name": "Shinestriker",
+      "qty": 1,
+      "mana_cost": "{4}{U}{U}",
+      "cmc": 6.0,
+      "type_line": "Creature — Elemental",
+      "layout": "normal",
+      "colors": [
+        "U"
+      ],
+      "color_identity": [
+        "U"
+      ],
+      "produced_mana": [],
+      "keywords": [
+        "Flying",
+        "Vivid"
+      ],
+      "power": "3",
+      "toughness": "3",
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Shinestriker",
+          "mana_cost": "{4}{U}{U}",
+          "type_line": "Creature — Elemental",
+          "oracle_text": "Flying\nVivid — When this creature enters, draw cards equal to the number of colors among permanents you control.",
+          "power": "3",
+          "toughness": "3",
+          "loyalty": null,
+          "defense": null,
+          "colors": [
+            "U"
+          ]
+        }
+      ],
+      "rarity": "uncommon",
+      "set": "ecl",
+      "set_name": "Lorwyn Eclipsed",
+      "released_at": "2026-01-23",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 10405,
+      "price_usd": "0.22",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/ecl/68/shinestriker?utm_source=api",
+      "oracle_id": "1b94ee87-a2f4-47f1-9fc7-4a167cad1b3b"
     },
     {
       "name": "Springleaf Parade",
@@ -4191,54 +4027,6 @@
       "oracle_id": "0070db93-142b-4d04-afd3-836792dc134b"
     },
     {
-      "name": "Rain-Slicked Copse",
-      "qty": 1,
-      "mana_cost": "",
-      "cmc": 0.0,
-      "type_line": "Land — Forest Island",
-      "layout": "normal",
-      "colors": [],
-      "color_identity": [
-        "G",
-        "U"
-      ],
-      "produced_mana": [
-        "G",
-        "U"
-      ],
-      "keywords": [
-        "Cycling"
-      ],
-      "power": null,
-      "toughness": null,
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Rain-Slicked Copse",
-          "mana_cost": "",
-          "type_line": "Land — Forest Island",
-          "oracle_text": "({T}: Add {G} or {U}.)\nThis land enters tapped.\nCycling {2} ({2}, Discard this card: Draw a card.)",
-          "power": null,
-          "toughness": null,
-          "loyalty": null,
-          "defense": null,
-          "colors": []
-        }
-      ],
-      "rarity": "rare",
-      "set": "trc",
-      "set_name": "Star Trek Commander",
-      "released_at": "2026-11-13",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 2888,
-      "price_usd": "0.24",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/trc/550/rain-slicked-copse?utm_source=api",
-      "oracle_id": "633a41f0-3889-49a0-b2fc-9baf59f4ddc2"
-    },
-    {
       "name": "Flamebraider",
       "qty": 1,
       "mana_cost": "{1}{R}",
@@ -4295,6 +4083,57 @@
       ],
       "scryfall_uri": "https://scryfall.com/card/ecl/139/flamebraider?utm_source=api",
       "oracle_id": "c552bd73-ce75-40fd-9d80-9e90b6f45274"
+    },
+    {
+      "name": "Wistfulness",
+      "qty": 1,
+      "mana_cost": "{3}{G/U}{G/U}",
+      "cmc": 5.0,
+      "type_line": "Creature — Elemental Incarnation",
+      "layout": "normal",
+      "colors": [
+        "G",
+        "U"
+      ],
+      "color_identity": [
+        "G",
+        "U"
+      ],
+      "produced_mana": [],
+      "keywords": [
+        "Evoke"
+      ],
+      "power": "6",
+      "toughness": "5",
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Wistfulness",
+          "mana_cost": "{3}{G/U}{G/U}",
+          "type_line": "Creature — Elemental Incarnation",
+          "oracle_text": "When this creature enters, if {G}{G} was spent to cast it, exile target artifact or enchantment an opponent controls.\nWhen this creature enters, if {U}{U} was spent to cast it, draw two cards, then discard a card.\nEvoke {G/U}{G/U} (You may cast this spell for its evoke cost. If you do, it's sacrificed when it enters.)",
+          "power": "6",
+          "toughness": "5",
+          "loyalty": null,
+          "defense": null,
+          "colors": [
+            "G",
+            "U"
+          ]
+        }
+      ],
+      "rarity": "mythic",
+      "set": "ecl",
+      "set_name": "Lorwyn Eclipsed",
+      "released_at": "2026-01-23",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 7861,
+      "price_usd": "2.73",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/ecl/252/wistfulness?utm_source=api",
+      "oracle_id": "e5e8fce4-c97a-4ae4-9583-003c565e3bd6"
     },
     {
       "name": "Shimmercreep",
@@ -4393,6 +4232,153 @@
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecl/219/eclipsed-flamekin?utm_source=api",
       "oracle_id": "48c641df-d511-4e35-b623-9d1fdb5240da"
+    },
+    {
+      "name": "Twinflame Travelers",
+      "qty": 1,
+      "mana_cost": "{2}{U}{R}",
+      "cmc": 4.0,
+      "type_line": "Creature — Elemental Sorcerer",
+      "layout": "normal",
+      "colors": [
+        "R",
+        "U"
+      ],
+      "color_identity": [
+        "R",
+        "U"
+      ],
+      "produced_mana": [],
+      "keywords": [
+        "Flying"
+      ],
+      "power": "3",
+      "toughness": "3",
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Twinflame Travelers",
+          "mana_cost": "{2}{U}{R}",
+          "type_line": "Creature — Elemental Sorcerer",
+          "oracle_text": "Flying\nIf a triggered ability of another Elemental you control triggers, it triggers an additional time.",
+          "power": "3",
+          "toughness": "3",
+          "loyalty": null,
+          "defense": null,
+          "colors": [
+            "R",
+            "U"
+          ]
+        }
+      ],
+      "rarity": "uncommon",
+      "set": "ecl",
+      "set_name": "Lorwyn Eclipsed",
+      "released_at": "2026-01-23",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 4985,
+      "price_usd": "0.23",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/ecl/248/twinflame-travelers?utm_source=api",
+      "oracle_id": "341cf69a-246c-4eb5-910c-18c13a4c3dce"
+    },
+    {
+      "name": "Gardenize",
+      "qty": 1,
+      "mana_cost": "{1}{G}{G}",
+      "cmc": 3.0,
+      "type_line": "Enchantment",
+      "layout": "normal",
+      "colors": [
+        "G"
+      ],
+      "color_identity": [
+        "G"
+      ],
+      "produced_mana": [
+        "G"
+      ],
+      "keywords": [],
+      "power": null,
+      "toughness": null,
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Gardenize",
+          "mana_cost": "{1}{G}{G}",
+          "type_line": "Enchantment",
+          "oracle_text": "Whenever a creature you control dies, put a charge counter on this enchantment.\nAt the beginning of your first main phase, add {G} for each charge counter on this enchantment.",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": [
+            "G"
+          ]
+        }
+      ],
+      "rarity": "rare",
+      "set": "fra",
+      "set_name": "Reality Fracture",
+      "released_at": "2026-10-02",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 9668,
+      "price_usd": "0.81",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/fra/103/gardenize?utm_source=api",
+      "oracle_id": "e74a2a4c-ca3c-49e8-9b0f-b4d1bb91fb54"
+    },
+    {
+      "name": "Replicator",
+      "qty": 1,
+      "mana_cost": "{2}",
+      "cmc": 2.0,
+      "type_line": "Artifact",
+      "layout": "normal",
+      "colors": [],
+      "color_identity": [],
+      "produced_mana": [],
+      "keywords": [
+        "Food"
+      ],
+      "power": null,
+      "toughness": null,
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Replicator",
+          "mana_cost": "{2}",
+          "type_line": "Artifact",
+          "oracle_text": "When this artifact enters, create a Food token. (It's an artifact with \"{2}, {T}, Sacrifice this token: You gain 3 life.\")\n{2}, {T}: Create a tapped token that's a copy of target token you control.",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": []
+        }
+      ],
+      "rarity": "rare",
+      "set": "trk",
+      "set_name": "Star Trek",
+      "released_at": "2026-11-13",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 17820,
+      "price_usd": "1.65",
+      "all_parts": [
+        {
+          "name": "Food",
+          "component": "token",
+          "type_line": "Token Artifact — Food"
+        }
+      ],
+      "scryfall_uri": "https://scryfall.com/card/trk/267/replicator?utm_source=api",
+      "oracle_id": "a91b8eb4-d4f7-4e24-ae49-1f51e610c7ca"
     },
     {
       "name": "Mass of Mysteries",
