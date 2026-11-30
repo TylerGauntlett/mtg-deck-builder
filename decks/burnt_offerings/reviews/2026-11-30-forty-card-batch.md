@@ -178,3 +178,15 @@ The user pushed back on both earlier NOs.
 - **Avenger of Zendikar is already in the deck** and does the same thing counting **every** land. It gets the same evoke and Twinflame multiplication, so it makes roughly twice the Plants. Phylath is a weaker second copy of an effect the deck already has. It's not a new engine.
 - Phylath's own landfall (four +1/+1 counters on a Plant) needs it to stay on the battlefield, so the evoke line doesn't use it. Celestial Reunion could fetch it to stay (X=6, 7 mana), but at that point Reunion is better spent on Twinflame or Avenger.
 - **Would change:** if the deck shifted toward basics (e.g. cutting taplands for basics), or if you added more go-wide payoffs that make the second Plant maker worth a slot.
+
+## Revision: new cut for Malakir Rebirth (Raging Ravine already gone)
+
+Re-synced from Moxfield: last updated **2026-11-30T17:15:28.89Z**. 100 cards, 39 lands. That count includes the new Fell the Profane // Fell Mire.
+
+Lands now in the deck that weren't in the original review: Mystic Monastery (tapped U/R/W), Fell the Profane // Fell Mire (B; pay 3 life or it enters tapped), Baxter Building. Raging Ravine, Ancient Ziggurat, Opal Palace, Rain-Slicked Copse and all five Thriving lands are out. The Soul Stone and Undying Malice aren't in the list (yet).
+
+**Malakir Rebirth now replaces Baxter Building.**
+- Baxter Building: "{T}: Add {C}. {4}, {T}: Add four mana in any combination of colors. {4}, {T}: Draw a card. Activate only if you control a creature with toughness 4 or greater." It's the only land left in the deck that makes **only** colourless mana unless you pay 4 into it. Its colour ability is net zero mana, and the draw costs 5 in total. It's a sink for extra mana in a 5-colour deck whose limit is coloured mana (WUBRG to keep tokens).
+- Malakir Mire adds a black source, the deck's thinnest colour, in the same slot. The front face is the triple-trigger evoke trick. Land count stays 39.
+- Trade-off: Mire enters tapped, while Baxter enters untapped. Accepted, because Baxter's untapped mana is colourless.
+- **Runner-up cuts** (all enter tapped, but each makes three colours, so cutting one costs more fixing): Mystic Monastery, Seaside Citadel. Basics are spared because Cultivate, Kodama's Reach and Celestial Reunion lines want them.
