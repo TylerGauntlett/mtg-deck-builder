@@ -39,3 +39,17 @@ Would the verdict hold if the card were free? Yes. Price played no part in it.
 ## Counter-proposal
 
 None. Ramp is the deck's deepest category, so there's no gap for this card to fill. If you want to push the landfall angle, that's a separate question. It would need more payoffs than the current three, not another enabler.
+
+## Revision: judged as fixing, not ramp
+
+The user's actual goal is fixing: fetching the colours they're missing so they can cast Ashling and pay {W}{U}{B}{R}{G} to keep copies. That is a different question from ramp, so it gets a fresh analysis.
+
+**Verdict: still NO. Counter-proposal: Farseek.**
+
+- **X is smallest when fixing matters most.** "Colors among permanents you control" doesn't count lands. Undercurrents is green and counts itself, so with no other coloured permanent out, X is 1. If you're short a colour, you usually also have few coloured permanents, so you get one or two basics. Cultivate and Kodama's Reach fetch two basics of any type no matter what's on the board, cost 3, and put one onto the battlefield.
+- **It's too late for Ashling.** Ashling costs {2}{R}. Undercurrents costs 4 and puts the lands in your hand, so the earliest it helps cast her is turn 5. The deck has 18 red-producing lands. Without a red land by turn 3 (hypergeometric, 99-card library): 12.1% on the draw, 15.1% on the play. Counting Arcane Signet, Chromatic Lantern, Abundant Growth, Fertile Ground, Cultivate and Kodama's Reach as early red sources, it's 5.3% / 7.3%.
+- **It can only find basics, and the deck has few to find.** 8 Forest and only 2 each of Island, Mountain, Plains and Swamp. Cultivate and Kodama's Reach draw on the same small pool.
+
+**Farseek** ({1}{G} sorcery; fetched 2026-11-30 17:24 UTC, $0.50): "Search your library for a Plains, Island, Swamp, or Mountain card, put it onto the battlefield tapped." The deck runs four shock lands with two of those types each: Godless Shrine (Plains Swamp), Watery Grave (Island Swamp), Blood Crypt (Swamp Mountain) and Hallowed Fountain (Plains Island). So for 2 mana on turn 2, Farseek puts **two** non-green colours onto the battlefield. It reaches every colour Undercurrents can and doesn't depend on X. Blood Crypt alone covers Ashling's {R} and the black for WUBRG. Not a Game Changer. EDHREC overall rank 23.
+
+**ADD Farseek, cut Fertile Ground.** That's ramp for ramp, so ramp stays at 17, and Farseek is better fixing that arrives just as early. **Conflict:** the forty-card review already put Fertile Ground's slot down as the cut for The Soul Stone, and that swap hasn't been made on Moxfield. If you still want Soul Stone, I don't have a second ramp cut I'd defend. Abundant Growth and Timeless Lotus (WUBRG, which pays for copies directly) are the runners-up, and I'd keep both. Then the choice is between Farseek and Soul Stone, and it comes down to which problem you're actually having: colours or recursion.
