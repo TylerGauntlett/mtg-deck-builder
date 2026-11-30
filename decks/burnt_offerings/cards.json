@@ -70,8 +70,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 5310,
-      "price_usd": "0.41",
+      "edhrec_rank": 5304,
+      "price_usd": "0.40",
       "all_parts": [
         {
           "name": "Copy",
@@ -395,7 +395,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 3,
-      "price_usd": null,
+      "price_usd": "0.47",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/trc/485/arcane-signet?utm_source=api",
       "oracle_id": "0bc7f093-bef0-4f1a-852c-4b75ebf54838"
@@ -434,14 +434,14 @@
         }
       ],
       "rarity": "common",
-      "set": "msc",
-      "set_name": "Marvel Super Heroes Commander",
-      "released_at": "2026-06-26",
+      "set": "trc",
+      "set_name": "Star Trek Commander",
+      "released_at": "2026-11-13",
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 2,
-      "price_usd": "0.33",
+      "price_usd": "0.29",
       "all_parts": [
         {
           "name": "Tower Winder",
@@ -449,7 +449,7 @@
           "type_line": "Creature — Snake"
         }
       ],
-      "scryfall_uri": "https://scryfall.com/card/msc/233/command-tower?utm_source=api",
+      "scryfall_uri": "https://scryfall.com/card/trc/521/command-tower?utm_source=api",
       "oracle_id": "0895c9b7-ae7d-4bb3-af17-3b75deb50a25"
     },
     {
@@ -504,7 +504,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 488,
-      "price_usd": "0.71",
+      "price_usd": "0.67",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/53/faeburrow-elder?utm_source=api",
       "oracle_id": "70a6f08e-854d-4e2f-9d8c-c45ec3231157"
@@ -595,7 +595,7 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 2433,
+      "edhrec_rank": 2430,
       "price_usd": "0.40",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/144/ancient-ziggurat?utm_source=api",
@@ -649,8 +649,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 2431,
-      "price_usd": "0.32",
+      "edhrec_rank": 2429,
+      "price_usd": "0.31",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/97/abundant-growth?utm_source=api",
       "oracle_id": "947a2665-2f4d-4193-8768-118f85334549"
@@ -696,7 +696,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 85,
-      "price_usd": "2.06",
+      "price_usd": "2.10",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/mbc/73/chromatic-lantern?utm_source=api",
       "oracle_id": "539f5396-d99a-417d-a84c-dff7930b5900"
@@ -795,8 +795,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 1106,
-      "price_usd": "0.32",
+      "edhrec_rank": 1107,
+      "price_usd": "0.34",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/106/fertile-ground?utm_source=api",
       "oracle_id": "cf14d4e5-5965-45ad-97f7-26facf2884b5"
@@ -891,8 +891,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 5323,
-      "price_usd": "0.31",
+      "edhrec_rank": 5324,
+      "price_usd": "0.30",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/95/ingot-chewer?utm_source=api",
       "oracle_id": "127795e6-3f0e-4318-95ad-ccb1912580ac"
@@ -989,7 +989,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 606,
-      "price_usd": "0.30",
+      "price_usd": "0.27",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/67/mulldrifter?utm_source=api",
       "oracle_id": "24d0f5e7-0d9e-4b76-900e-a7274e80312d"
@@ -1134,8 +1134,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 402,
-      "price_usd": "5.98",
+      "edhrec_rank": 401,
+      "price_usd": "6.13",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/116/selvala-heart-of-the-wilds?utm_source=api",
       "oracle_id": "1d725121-e50c-42f0-9128-56802f07c89e"
@@ -1183,7 +1183,7 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 1610,
+      "edhrec_rank": 1612,
       "price_usd": "0.35",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/85/shriekmaw?utm_source=api",
@@ -1318,8 +1318,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 248,
-      "price_usd": "0.34",
+      "edhrec_rank": 252,
+      "price_usd": "0.35",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/msc/275/unclaimed-territory?utm_source=api",
       "oracle_id": "584b15f2-6ae9-413a-8b8d-9244dbea4878"
@@ -1365,7 +1365,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 92,
-      "price_usd": "0.67",
+      "price_usd": "0.71",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/109/garruks-uprising?utm_source=api",
       "oracle_id": "3127ae9b-a7a7-43ec-89d7-688f8445b33d"
@@ -1412,8 +1412,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 5114,
-      "price_usd": "0.31",
+      "edhrec_rank": 5112,
+      "price_usd": "0.32",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/100/cavalier-of-thorns?utm_source=api",
       "oracle_id": "96b909ab-55f1-4cde-a675-2504de3da772"
@@ -1466,8 +1466,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 3536,
-      "price_usd": "0.37",
+      "edhrec_rank": 3534,
+      "price_usd": "0.33",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/130/omnath-locus-of-the-roil?utm_source=api",
       "oracle_id": "ffd34151-457a-4a93-82db-24b18319a06b"
@@ -1516,7 +1516,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 2181,
-      "price_usd": "0.34",
+      "price_usd": "0.30",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/132/risen-reef?utm_source=api",
       "oracle_id": "2ae71e86-4400-4a30-9077-4d57a43e7395"
@@ -1656,16 +1656,16 @@
         }
       ],
       "rarity": "rare",
-      "set": "mbc",
-      "set_name": "Mystery Booster Commander Edition",
-      "released_at": "2026-11-09",
+      "set": "trc",
+      "set_name": "Star Trek Commander",
+      "released_at": "2026-11-13",
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 9,
-      "price_usd": null,
+      "price_usd": "0.23",
       "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/mbc/79/exotic-orchard?utm_source=api",
+      "scryfall_uri": "https://scryfall.com/card/trc/528/exotic-orchard?utm_source=api",
       "oracle_id": "27b047e3-0d41-45e2-98e9-9391d7923a1e"
     },
     {
@@ -1707,7 +1707,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 3606,
-      "price_usd": "0.26",
+      "price_usd": "0.28",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/149/flamekin-village?utm_source=api",
       "oracle_id": "34a1eb04-08f6-49d8-a1d1-b987a76bd8b1"
@@ -1753,7 +1753,7 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 699,
+      "edhrec_rank": 700,
       "price_usd": "0.32",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/soc/390/opal-palace?utm_source=api",
@@ -1802,7 +1802,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 383,
-      "price_usd": "0.37",
+      "price_usd": "0.38",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/157/opulent-palace?utm_source=api",
       "oracle_id": "f9e7e855-1e3b-42d3-91b0-64ba8b5b8982"
@@ -1850,7 +1850,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 411,
-      "price_usd": "0.25",
+      "price_usd": "0.24",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/trc/556/seaside-citadel?utm_source=api",
       "oracle_id": "2ae77795-6a80-498b-bf69-6fd612f601e4"
@@ -1937,16 +1937,16 @@
         }
       ],
       "rarity": "common",
-      "set": "mbc",
-      "set_name": "Mystery Booster Commander Edition",
-      "released_at": "2026-11-09",
+      "set": "trc",
+      "set_name": "Star Trek Commander",
+      "released_at": "2026-11-13",
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 14,
-      "price_usd": null,
+      "edhrec_rank": 15,
+      "price_usd": "0.24",
       "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/mbc/80/path-of-ancestry?utm_source=api",
+      "scryfall_uri": "https://scryfall.com/card/trc/545/path-of-ancestry?utm_source=api",
       "oracle_id": "b473e293-59e3-4e04-acf2-622604aeb25f"
     },
     {
@@ -1985,14 +1985,14 @@
         }
       ],
       "rarity": "uncommon",
-      "set": "soc",
-      "set_name": "Secrets of Strixhaven Commander",
-      "released_at": "2026-04-24",
+      "set": "trc",
+      "set_name": "Star Trek Commander",
+      "released_at": "2026-11-13",
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 282,
-      "price_usd": "0.30",
+      "edhrec_rank": 287,
+      "price_usd": "0.24",
       "all_parts": [
         {
           "name": "Manifest",
@@ -2000,7 +2000,7 @@
           "type_line": "Creature"
         }
       ],
-      "scryfall_uri": "https://scryfall.com/card/soc/199/reality-shift?utm_source=api",
+      "scryfall_uri": "https://scryfall.com/card/trc/442/reality-shift?utm_source=api",
       "oracle_id": "70dc830e-d05b-4fc7-88dd-879e140b3fbf"
     },
     {
@@ -2090,7 +2090,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 60,
-      "price_usd": "7.46",
+      "price_usd": "7.32",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/trk/285/godless-shrine?utm_source=api",
       "oracle_id": "73864fcc-1bde-4bc0-831e-2b93e546e417"
@@ -2136,7 +2136,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 49,
-      "price_usd": "8.41",
+      "price_usd": "8.11",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/trk/306/watery-grave?utm_source=api",
       "oracle_id": "fc9ec820-4245-4a96-b009-5308a818ca58"
@@ -2237,7 +2237,7 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 662,
+      "edhrec_rank": 663,
       "price_usd": "0.38",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/msc/827/savage-lands?utm_source=api",
@@ -2440,7 +2440,7 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 2844,
+      "edhrec_rank": 2846,
       "price_usd": "0.25",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/160/raging-ravine?utm_source=api",
@@ -2487,7 +2487,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 67,
-      "price_usd": "7.45",
+      "price_usd": "7.32",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/trk/278/blood-crypt?utm_source=api",
       "oracle_id": "43985bbc-a0f6-4812-984e-392bc8562633"
@@ -2533,7 +2533,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 59,
-      "price_usd": "7.39",
+      "price_usd": "6.95",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/trk/286/hallowed-fountain?utm_source=api",
       "oracle_id": "f1750962-a87c-49f6-b731-02ae971ac6ea"
@@ -2626,7 +2626,7 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 5932,
+      "edhrec_rank": 5930,
       "price_usd": "0.29",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/94/incandescent-soulstoke?utm_source=api",
@@ -2740,8 +2740,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 4806,
-      "price_usd": "0.31",
+      "edhrec_rank": 4804,
+      "price_usd": "0.32",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/96/smokebraider?utm_source=api",
       "oracle_id": "e970f2df-90cb-45b8-8ae5-71b762908925"
@@ -2800,8 +2800,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 3791,
-      "price_usd": "0.32",
+      "edhrec_rank": 3786,
+      "price_usd": "0.31",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/125/jegantha-the-wellspring?utm_source=api",
       "oracle_id": "f0587c55-06c1-4930-a62e-668f37464ce9"
@@ -2848,7 +2848,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 5964,
-      "price_usd": "0.23",
+      "price_usd": "0.21",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/159/primal-beyond?utm_source=api",
       "oracle_id": "541744d9-449d-420a-a5a1-2fffba18450f"
@@ -2997,8 +2997,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 1342,
-      "price_usd": "3.26",
+      "edhrec_rank": 1341,
+      "price_usd": "3.44",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/51/endurance?utm_source=api",
       "oracle_id": "c85d824b-c190-4d04-ab99-918ad0e6516c"
@@ -3094,8 +3094,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 2383,
-      "price_usd": "0.52",
+      "edhrec_rank": 2382,
+      "price_usd": "0.53",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/50/fury?utm_source=api",
       "oracle_id": "fbf9f8c5-849f-45d5-8129-5fc683c21a04"
@@ -3141,7 +3141,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 259,
-      "price_usd": "2.59",
+      "price_usd": "2.60",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/sos/264/sundown-pass?utm_source=api",
       "oracle_id": "5ad0b405-cca4-475e-985c-4d7e3599d87e"
@@ -3186,8 +3186,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 184,
-      "price_usd": "3.06",
+      "edhrec_rank": 182,
+      "price_usd": "3.02",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/sos/263/stormcarved-coast?utm_source=api",
       "oracle_id": "4722105b-0085-4bb8-bca1-9de0d3eb5600"
@@ -3233,8 +3233,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 219,
-      "price_usd": "0.33",
+      "edhrec_rank": 224,
+      "price_usd": "0.37",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/msc/265/secluded-courtyard?utm_source=api",
       "oracle_id": "79ba18fd-f184-43c1-86df-56ee18ce806c"
@@ -3341,7 +3341,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 2063,
-      "price_usd": "4.28",
+      "price_usd": "4.02",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/143/timeless-lotus?utm_source=api",
       "oracle_id": "fec77e0a-433e-4d32-9260-e26a37f6ad23"
@@ -3490,8 +3490,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 4007,
-      "price_usd": "1.12",
+      "edhrec_rank": 4006,
+      "price_usd": "1.26",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/fin/228/jenova-ancient-calamity?utm_source=api",
       "oracle_id": "9370f6bf-d6a0-4c5b-828f-7229f563cc07"
@@ -3539,7 +3539,7 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 10405,
+      "edhrec_rank": 10401,
       "price_usd": "0.22",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecl/68/shinestriker?utm_source=api",
@@ -3591,8 +3591,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 1658,
-      "price_usd": "8.26",
+      "edhrec_rank": 1656,
+      "price_usd": "8.70",
       "all_parts": [
         {
           "name": "Shapeshifter",
@@ -3644,8 +3644,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 2519,
-      "price_usd": "4.51",
+      "edhrec_rank": 2516,
+      "price_usd": "4.64",
       "all_parts": [
         {
           "name": "Shapeshifter",
@@ -3698,8 +3698,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 7065,
-      "price_usd": "0.28",
+      "edhrec_rank": 7064,
+      "price_usd": "0.30",
       "all_parts": [
         {
           "name": "Shapeshifter",
@@ -3806,8 +3806,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 5621,
-      "price_usd": "0.29",
+      "edhrec_rank": 5619,
+      "price_usd": "0.30",
       "all_parts": [
         {
           "name": "Copy",
@@ -3860,8 +3860,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 5411,
-      "price_usd": "0.31",
+      "edhrec_rank": 5410,
+      "price_usd": "0.29",
       "all_parts": [
         {
           "name": "Copy",
@@ -3914,7 +3914,7 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 5664,
+      "edhrec_rank": 5663,
       "price_usd": "0.28",
       "all_parts": [
         {
@@ -3968,7 +3968,7 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 5836,
+      "edhrec_rank": 5837,
       "price_usd": "0.32",
       "all_parts": [
         {
@@ -4020,8 +4020,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 1148,
-      "price_usd": "0.27",
+      "edhrec_rank": 1146,
+      "price_usd": "0.26",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/trc/561/sodden-verdure?utm_source=api",
       "oracle_id": "0070db93-142b-4d04-afd3-836792dc134b"
@@ -4129,8 +4129,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 7861,
-      "price_usd": "2.73",
+      "edhrec_rank": 7857,
+      "price_usd": "2.99",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecl/252/wistfulness?utm_source=api",
       "oracle_id": "e5e8fce4-c97a-4ae4-9583-003c565e3bd6"
@@ -4326,8 +4326,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 9668,
-      "price_usd": "0.81",
+      "edhrec_rank": 9589,
+      "price_usd": "0.90",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/fra/103/gardenize?utm_source=api",
       "oracle_id": "e74a2a4c-ca3c-49e8-9b0f-b4d1bb91fb54"
@@ -4368,8 +4368,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 17820,
-      "price_usd": "1.65",
+      "edhrec_rank": 17598,
+      "price_usd": "1.44",
       "all_parts": [
         {
           "name": "Food",

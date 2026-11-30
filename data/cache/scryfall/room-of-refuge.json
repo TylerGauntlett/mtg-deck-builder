@@ -111,14 +111,14 @@
   "textless": false,
   "booster": false,
   "story_spotlight": false,
-  "edhrec_rank": 16099,
+  "edhrec_rank": 16012,
   "prices": {
-    "usd": "0.14",
-    "usd_foil": "0.18",
+    "usd": "0.13",
+    "usd_foil": "0.16",
     "usd_etched": null,
     "eur": "0.09",
     "eur_foil": "0.12",
-    "tix": "0.01"
+    "tix": "0.02"
   },
   "related_uris": {
     "tcgplayer_infinite_articles": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Farticles&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Farticles%3FproductLineName%3Dmagic%26q%3DRoom%2Bof%2BRefuge",
