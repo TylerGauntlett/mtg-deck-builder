@@ -69,3 +69,15 @@ Shocks: 33.8% / 31.6% / 25.2% / 21.0% inclusion. Each colour gets roughly +3 sou
 
 - Jenova is a deck-specific read with no EDHREC backing. Play-test it. If you usually pay WUBRG to keep your tokens, it draws less.
 - Six land swaps plus six spell swaps is a big change at once. If you phase it, start with Twinflame and Replicator (the multipliers), then the shocks.
+
+## Revision: Graveshifter (not Grave Sifter)
+
+The user meant **Graveshifter** ({3}{B} Shapeshifter, changeling. "When this creature enters, you may return target creature card from your graveyard to your hand." $0.26, fetched 2026-11-30 04:21 UTC. 11.9% EDHREC inclusion, 3,460/29,035 Ashling decks. Spellbook: 0 new combos.) The Grave Sifter NO above still stands for Grave Sifter.
+
+**Verdict: ADD, cut Haunting Voyage.**
+
+- Changeling makes it an Elemental, so Ashling gives it evoke {4} when cast from hand, and Ashling copies it when it's sacrificed.
+- **The loop:** evoke it for {4}. The original's enters trigger returns a creature you sacrificed earlier (e.g. an evoked Mulldrifter or Shriekmaw). Ashling's rulings let you order the evoke sacrifice before the enters trigger resolves. The original goes to the graveyard, and the token copy's enters trigger can **return the original Graveshifter itself**. Net result for 4 mana: a sacrificed creature back, plus Graveshifter back in hand to do it again next turn. It's limited by mana and only copies nontoken creatures, so it isn't infinite and stays bracket-2 legal.
+- With Twinflame Travelers the original and both tokens trigger twice: up to 5 creatures back plus Graveshifter itself.
+- Redundancy: Greenwarden of Murasa can run the same loop (returns any card, but it's a GG 6-drop with the same evoke {4}). That makes two copies of the deck's best repeatable recursion, not five. Muldrotha and Horde of Notions are separate engines.
+- The cut: Haunting Voyage is the same role, but a one-shot, non-Elemental 6-drop with {B}{B} that Ashling can't touch. It was spared earlier only in comparison with the symmetric Grave Sifter. Against a repeatable engine at 4 mana, it loses.
