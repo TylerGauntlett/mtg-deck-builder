@@ -159,3 +159,22 @@ All are {B} instants with the same effect as Malakir Rebirth: the creature retur
 - Diminishing returns past one: each copy needs an evoke (or a threatened creature) the same turn, and it has no effect without one. Two of these tricks plus Rebirth is enough; four would leave dead draws.
 - Undying Malice over Feign Death: same card, cheaper. Over Not Dead After All: the Role's 1-point drain doesn't matter here.
 - The cut: Return of the Wildspeaker is the weakest of the remaining instants. The deck's card draw has improved this session (Shinestriker, Jenova, Wistfulness). Runner-up cuts: Springleaf Parade (spared to keep ramp at 17), Elemental Spectacle (a 6-mana finisher).
+
+## Revision: Celestial Reunion and Phylath reconsidered
+
+The user pushed back on both earlier NOs.
+
+### Celestial Reunion: revised to ADD, cut Descendants' Fury
+
+- I rejected it because "puts it onto the battlefield, so no evoke and no Ashling copy." That missed two points. (1) **It's the deck's only tutor.** The list has none (Eclipsed Flamekin only digs 4 cards). (2) **Some Elementals are better staying on the battlefield than evoked:** Twinflame Travelers, Yarok, Risen Reef, Omnath ×2, Avenger, Mass of Mysteries, Horde of Notions, Muldrotha. Reunion puts the engine piece into play permanently, for its mana value + 1. Twinflame costs 5, Yarok 6.
+- **You can almost always pay the behold cost** (ruling: reveal from hand, choose creatures you control, or one of each). About 35 of the 99 are Elemental creatures after the swaps, and **Ashling herself is one on the battlefield**. With Ashling out, you need only one more Elemental in hand or in play.
+- Not a Game Changer. A conditional tutor is fine for bracket 2. $1.07 (fetched earlier today). 4.1% inclusion (1,188/28,868).
+- **The cut:** Descendants' Fury. I spared it earlier because it "sacrifices a nontoken Elemental, which triggers Ashling". On re-reading, it sacrifices a creature that dealt combat damage. This deck's attackers are mostly the hasty Ashling **tokens**, and Ashling doesn't copy tokens. So the interaction I spared it for rarely happens. Runner-up cut: Elemental Spectacle.
+
+### Phylath, World Sculptor: still NO
+
+- The user's point holds: the enter trigger multiplies. Evoked through Ashling it fires twice, with Twinflame four times (Yarok doubles further), and the Plants go well with Vernal Sovereign, Jubilation and Springleaf Parade (which makes creature tokens tap for mana).
+- But the effect counts **basic lands only**: "a 0/1 green Plant for each basic land you control". The deck has 16 basics in 40 lands. A realistic turn-6 board has about 3–4 basics, so 6–8 Plants per evoke.
+- **Avenger of Zendikar is already in the deck** and does the same thing counting **every** land. It gets the same evoke and Twinflame multiplication, so it makes roughly twice the Plants. Phylath is a weaker second copy of an effect the deck already has. It's not a new engine.
+- Phylath's own landfall (four +1/+1 counters on a Plant) needs it to stay on the battlefield, so the evoke line doesn't use it. Celestial Reunion could fetch it to stay (X=6, 7 mana), but at that point Reunion is better spent on Twinflame or Avenger.
+- **Would change:** if the deck shifted toward basics (e.g. cutting taplands for basics), or if you added more go-wide payoffs that make the second Plant maker worth a slot.
