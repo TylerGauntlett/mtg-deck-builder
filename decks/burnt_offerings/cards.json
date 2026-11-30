@@ -1,7 +1,7 @@
 {
   "deck": "burnt_offerings",
   "source": "https://moxfield.com/decks/RSqiAX4Kx3iri1L_VjPkNg",
-  "moxfield_updated": "2026-11-30T18:30:35.27Z",
+  "moxfield_updated": "2026-11-30T22:06:13.283Z",
   "stats": {
     "cards": 100,
     "distinct": 90,
@@ -171,50 +171,6 @@
       "oracle_id": "a3fb7228-e76b-4e96-a40e-20b5fed75685"
     },
     {
-      "name": "Plains",
-      "qty": 2,
-      "mana_cost": "",
-      "cmc": 0.0,
-      "type_line": "Basic Land — Plains",
-      "layout": "normal",
-      "colors": [],
-      "color_identity": [
-        "W"
-      ],
-      "produced_mana": [
-        "W"
-      ],
-      "keywords": [],
-      "power": null,
-      "toughness": null,
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Plains",
-          "mana_cost": "",
-          "type_line": "Basic Land — Plains",
-          "oracle_text": "({T}: Add {W}.)",
-          "power": null,
-          "toughness": null,
-          "loyalty": null,
-          "defense": null,
-          "colors": []
-        }
-      ],
-      "rarity": "common",
-      "set": "mdd",
-      "set_name": "Marvel: Darkhold Destiny",
-      "released_at": "2027-04-09",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": null,
-      "price_usd": null,
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/mdd/292/plains?utm_source=api",
-      "oracle_id": "bc71ebf6-2056-41f7-be35-b2e5c34afa99"
-    },
-    {
       "name": "Swamp",
       "qty": 2,
       "mana_cost": "",
@@ -257,6 +213,50 @@
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/trk/321/swamp?utm_source=api",
       "oracle_id": "56719f6a-1a6c-4c0a-8d21-18f7d7350b68"
+    },
+    {
+      "name": "Plains",
+      "qty": 2,
+      "mana_cost": "",
+      "cmc": 0.0,
+      "type_line": "Basic Land — Plains",
+      "layout": "normal",
+      "colors": [],
+      "color_identity": [
+        "W"
+      ],
+      "produced_mana": [
+        "W"
+      ],
+      "keywords": [],
+      "power": null,
+      "toughness": null,
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Plains",
+          "mana_cost": "",
+          "type_line": "Basic Land — Plains",
+          "oracle_text": "({T}: Add {W}.)",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": []
+        }
+      ],
+      "rarity": "common",
+      "set": "mdd",
+      "set_name": "Marvel: Darkhold Destiny",
+      "released_at": "2027-04-09",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": null,
+      "price_usd": null,
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/mdd/292/plains?utm_source=api",
+      "oracle_id": "bc71ebf6-2056-41f7-be35-b2e5c34afa99"
     },
     {
       "name": "Forest",
@@ -1524,8 +1524,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 2403,
-      "price_usd": "0.35",
+      "edhrec_rank": 2400,
+      "price_usd": "0.36",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/136/yarok-the-desecrated?utm_source=api",
       "oracle_id": "95b53836-18aa-451a-992d-2a111deeeab2"
@@ -2242,7 +2242,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 937,
-      "price_usd": "0.39",
+      "price_usd": "0.38",
       "all_parts": [
         {
           "name": "Elemental",
@@ -3434,55 +3434,6 @@
       "oracle_id": "053a69d8-2b5e-4f14-8b02-ca405891dc4a"
     },
     {
-      "name": "Jenova, Ancient Calamity",
-      "qty": 1,
-      "mana_cost": "{2}{B}{G}",
-      "cmc": 4.0,
-      "type_line": "Legendary Creature — Alien",
-      "layout": "normal",
-      "colors": [
-        "B",
-        "G"
-      ],
-      "color_identity": [
-        "B",
-        "G"
-      ],
-      "produced_mana": [],
-      "keywords": [],
-      "power": "1",
-      "toughness": "5",
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Jenova, Ancient Calamity",
-          "mana_cost": "{2}{B}{G}",
-          "type_line": "Legendary Creature — Alien",
-          "oracle_text": "At the beginning of combat on your turn, put a number of +1/+1 counters equal to Jenova's power on up to one other target creature. That creature becomes a Mutant in addition to its other types.\nWhenever a Mutant you control dies during your turn, you draw cards equal to its power.",
-          "power": "1",
-          "toughness": "5",
-          "loyalty": null,
-          "defense": null,
-          "colors": [
-            "B",
-            "G"
-          ]
-        }
-      ],
-      "rarity": "rare",
-      "set": "fin",
-      "set_name": "Final Fantasy",
-      "released_at": "2025-06-13",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 4006,
-      "price_usd": "1.26",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/fin/228/jenova-ancient-calamity?utm_source=api",
-      "oracle_id": "9370f6bf-d6a0-4c5b-828f-7229f563cc07"
-    },
-    {
       "name": "Shinestriker",
       "qty": 1,
       "mana_cost": "{4}{U}{U}",
@@ -4312,8 +4263,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 4985,
-      "price_usd": "0.23",
+      "edhrec_rank": 4983,
+      "price_usd": "0.22",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecl/248/twinflame-travelers?utm_source=api",
       "oracle_id": "341cf69a-246c-4eb5-910c-18c13a4c3dce"
@@ -4462,6 +4413,55 @@
       "oracle_id": "a91b8eb4-d4f7-4e24-ae49-1f51e610c7ca"
     },
     {
+      "name": "Jenova, Ancient Calamity",
+      "qty": 1,
+      "mana_cost": "{2}{B}{G}",
+      "cmc": 4.0,
+      "type_line": "Legendary Creature — Alien",
+      "layout": "normal",
+      "colors": [
+        "B",
+        "G"
+      ],
+      "color_identity": [
+        "B",
+        "G"
+      ],
+      "produced_mana": [],
+      "keywords": [],
+      "power": "1",
+      "toughness": "5",
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Jenova, Ancient Calamity",
+          "mana_cost": "{2}{B}{G}",
+          "type_line": "Legendary Creature — Alien",
+          "oracle_text": "At the beginning of combat on your turn, put a number of +1/+1 counters equal to Jenova's power on up to one other target creature. That creature becomes a Mutant in addition to its other types.\nWhenever a Mutant you control dies during your turn, you draw cards equal to its power.",
+          "power": "1",
+          "toughness": "5",
+          "loyalty": null,
+          "defense": null,
+          "colors": [
+            "B",
+            "G"
+          ]
+        }
+      ],
+      "rarity": "rare",
+      "set": "fin",
+      "set_name": "Final Fantasy",
+      "released_at": "2025-06-13",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 4006,
+      "price_usd": "1.26",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/fin/228/jenova-ancient-calamity?utm_source=api",
+      "oracle_id": "9370f6bf-d6a0-4c5b-828f-7229f563cc07"
+    },
+    {
       "name": "Mass of Mysteries",
       "qty": 1,
       "mana_cost": "{W}{U}{B}{R}{G}",
@@ -4518,7 +4518,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 6374,
-      "price_usd": "0.30",
+      "price_usd": "0.31",
       "all_parts": [
         {
           "name": "Copy",
