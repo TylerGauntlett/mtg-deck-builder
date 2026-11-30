@@ -109,3 +109,11 @@ Gardenize {1}{G}{G} enchantment: "Whenever a creature **you control** dies, put 
 - **Costs:** 8 mana with {B}{B}{B}, and she's not an Elemental, so she can't be evoked or copied. You have to hard-cast her. Black has about 22 land sources after the shock swaps, plus Lantern, Signet and Jegantha, and 17 ramp pieces plus Gardenize. Still, this is the top of the curve, and she'll draw removal. If she's answered, the deck goes back to normal; it doesn't lose anything it had before.
 - **The cut:** Kindred Summons is also a 7-mana top-end card. It was spared earlier because "its creatures stay and their enter abilities fire". Avacyn does that same job every turn instead of once, so that reason now favours the swap.
 - Price: $12.64. That's the most expensive single add in this review. The verdict doesn't rest on price, and there is no budget cap.
+
+### Avacyn: revised to NO (keep Kindred Summons)
+
+The user expects she would be exiled right away. I under-weighted this point the first time: **Avacyn has no enter or cast trigger, so she gives no value until she survives a turn cycle.** You spend 8 mana, which is the whole turn, and get nothing back if she's answered. She only answers to exile and bounce, but every pod deck brings those, and an 8/8 legendary flier is the obvious target.
+- Her resilience is narrower than it first looks. She returns **herself** if she dies ("Avacyn or another nontoken creature"), so destroy effects, damage, sacrifice effects and wipes don't stop her. Only exile (Swords, Path), bounce, and tuck effects (putting her into the library) work.
+- Kindred Summons, the card she would replace, is an instant that pays out on resolution and can't be removed after it resolves. Kindred Summons is a sure one-time payoff; Avacyn is a bigger repeating payoff that needs to survive. Against a pod that is expected to exile her, the sure one wins.
+- **Would change:** if your opponents' removal turns out to be mostly destroy-based. Or a play pattern of holding her until you can cast her **and** evoke in the same turn (12+ mana), which makes her a very late card.
+- None of this rests on price. It would be NO even if she were free.
