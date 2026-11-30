@@ -95,3 +95,17 @@ Gardenize {1}{G}{G} enchantment: "Whenever a creature **you control** dies, put 
 - Limits: the mana is green only and arrives only in your first main phase, so it can't pay the WUBRG end-step keep cost or be held up. It can pay Ashling's evoke {4} (generic) and everything else the deck casts on its own turn. That's exactly when the deck wants to spend.
 - Worst case: drawn turn 12 on an empty board, it does nothing until something dies. In this deck, things die every turn.
 - The cut: Fellwar Stone is a flat +1 whose colours depend on opponents' lands. The six dual-land swaps cover most of its fixing role.
+
+## Revision: Avacyn, Angel of Horror
+
+{5}{B}{B}{B} legendary 8/8 Angel with flying and deathtouch: "Whenever Avacyn or another **nontoken** creature you control dies, return that card to the battlefield under your control at the beginning of the next end step." $12.64, fetched 2026-11-30 05:10 UTC. Not in EDHREC's top cards for Ashling. Spellbook: 0 combos completed, 0 near-misses.
+
+**Verdict: ADD, cut Kindred Summons.**
+
+- **Every evoke becomes permanent.** Evoke an Elemental: its enter trigger fires, the sacrifice makes the Ashling token (fires again), and Avacyn returns the original at end step (fires a third time). The original then stays, because it wasn't cast and evoke doesn't apply. Examples: Shriekmaw kills 3 creatures, Mulldrifter draws 6, Fury deals 12 damage split across targets. Twinflame doubles each of those. Ashling turns evoke into temporary value, and Avacyn makes the original stay.
+- **It makes the deck's two wipes one-sided.** Blasphemous Act and Shatter the Sky kill your nontoken creatures too, and Avacyn returns all of them, including herself ("Avacyn or another").
+- **Feeds Gardenize:** every death still adds a counter.
+- **No loop:** the creature returns at the *next* end step and Ashling only copies nontoken creatures, so there's no infinite. Confirmed by Spellbook. Bracket 2 is fine.
+- **Costs:** 8 mana with {B}{B}{B}, and she's not an Elemental, so she can't be evoked or copied. You have to hard-cast her. Black has about 22 land sources after the shock swaps, plus Lantern, Signet and Jegantha, and 17 ramp pieces plus Gardenize. Still, this is the top of the curve, and she'll draw removal. If she's answered, the deck goes back to normal; it doesn't lose anything it had before.
+- **The cut:** Kindred Summons is also a 7-mana top-end card. It was spared earlier because "its creatures stay and their enter abilities fire". Avacyn does that same job every turn instead of once, so that reason now favours the swap.
+- Price: $12.64. That's the most expensive single add in this review. The verdict doesn't rest on price, and there is no budget cap.
