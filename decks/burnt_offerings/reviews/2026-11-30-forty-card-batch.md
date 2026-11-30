@@ -147,3 +147,15 @@ Prices fetched 2026-11-30 16:18 UTC.
 
 - {1}{B} instant: return one creature card, or "two target creature cards that share a creature type" from your graveyard to your hand. $0.17. 1.5% inclusion (423/28,938).
 - It's good on paper here: two Elementals back for 2 mana. But it's a one-time effect in a category that's now five deep: Greenwarden, Muldrotha, Horde of Notions, Graveshifter (repeats every turn), The Soul Stone (every upkeep). It adds one more recursion piece; it doesn't fill a gap.
+
+## Revision: Feign Death, Not Dead After All, Undying Malice
+
+All are {B} instants with the same effect as Malakir Rebirth: the creature returns to the battlefield tapped when it dies, giving three enter triggers per evoke. Prices fetched 2026-11-30 16:26 UTC. None is in EDHREC's Ashling list.
+- **Undying Malice** ($0.38) and **Feign Death** ($1.05) have identical text: return "with a +1/+1 counter on it."
+- **Not Dead After All** ($1.44): "target creature you control". Returns with a Wicked Role (+1/+1; each opponent loses 1 life when it goes to the graveyard).
+
+**Verdict: ADD one, Undying Malice, cut Return of the Wildspeaker. NO on the other two.**
+- The difference from Malakir Rebirth: Rebirth costs a land slot, so it's almost free. These cost a **spell** slot. One is worth it: for 1 card and 1 mana you get an extra enter trigger, plus a creature that stays, plus protection against removal and wipes. With Twinflame, the returned creature's enter trigger fires twice.
+- Diminishing returns past one: each copy needs an evoke (or a threatened creature) the same turn, and it has no effect without one. Two of these tricks plus Rebirth is enough; four would leave dead draws.
+- Undying Malice over Feign Death: same card, cheaper. Over Not Dead After All: the Role's 1-point drain doesn't matter here.
+- The cut: Return of the Wildspeaker is the weakest of the remaining instants. The deck's card draw has improved this session (Shinestriker, Jenova, Wistfulness). Runner-up cuts: Springleaf Parade (spared to keep ramp at 17), Elemental Spectacle (a 6-mana finisher).
