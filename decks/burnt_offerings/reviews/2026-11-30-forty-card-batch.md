@@ -117,3 +117,17 @@ The user expects she would be exiled right away. I under-weighted this point the
 - Kindred Summons, the card she would replace, is an instant that pays out on resolution and can't be removed after it resolves. Kindred Summons is a sure one-time payoff; Avacyn is a bigger repeating payoff that needs to survive. Against a pod that is expected to exile her, the sure one wins.
 - **Would change:** if your opponents' removal turns out to be mostly destroy-based. Or a play pattern of holding her until you can cast her **and** evoke in the same turn (12+ mana), which makes her a very late card.
 - None of this rests on price. It would be NO even if she were free.
+
+## Revision: The Soul Stone
+
+{1}{B} legendary indestructible artifact. "{T}: Add {B}." "{6}{B}, {T}, Exile a creature you control: Harness The Soul Stone." Once harnessed: "At the beginning of your upkeep, return target creature card from your graveyard to the battlefield." Not a Game Changer (Scryfall `game_changer: false`). Spellbook: 0 combos, 0 near-misses. Not in EDHREC's Ashling list. Overall EDHREC rank 797.
+
+**Verdict: ADD, cut Fertile Ground** (Fertile Ground was already the runner-up cut for Gardenize).
+
+- **It's useful as soon as you cast it.** At 2 mana it's a mana rock for black, one of the deck's thinnest colours. That passes the test Avacyn failed: removing it doesn't cost you a wasted turn.
+- **The harness cost is close to free here.** "Exile a creature you control" can be the Ashling token, which is about to be sacrificed anyway. You can activate it in response to the end-step sacrifice trigger.
+- **Once harnessed, it reanimates a creature every turn, permanently.** Every evoke puts an Elemental in the graveyard. Each upkeep one comes back to the battlefield, fires its enter trigger, and **stays** (it wasn't cast, so no evoke). With Twinflame, that trigger fires twice. Compare Haunting Voyage, which was cut: 2 creatures once, for 6 mana.
+- **Indestructible**, so wipes and destroy-based artifact removal can't kill it. Only exile or bounce answer it, and opponents usually save those for creatures.
+- **Worst case:** in your opening hand it's a 2-mana rock. Drawn on turn 12 with an empty board, harnessing it needs a creature to exile, and you need creature cards in the graveyard. This deck fills its graveyard every turn.
+- **The cut:** ramp for ramp, so ramp stays at 17. Fertile Ground's any-colour fixing is mostly replaced by the six dual lands.
+- **Price: $77.07** (fetched 2026-11-30 05:20 UTC). By far the most expensive card in this review, and almost certainly why the community doesn't run it here. The deck has no budget cap. The verdict doesn't rest on price: it's an ADD whatever it costs, and the price is your call.
