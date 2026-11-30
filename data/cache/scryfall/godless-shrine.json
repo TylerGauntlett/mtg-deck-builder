@@ -3,6 +3,10 @@
   "id": "8fbd1ae0-3d4c-492a-a1ea-85a95fa3d7b6",
   "oracle_id": "73864fcc-1bde-4bc0-831e-2b93e546e417",
   "multiverse_ids": [],
+  "resource_id": "4CA95738D28E14C4A056D9A0D2F445591BE2C096536A62B4E680864C2B57CBAA",
+  "mtgo_id": 158710,
+  "tcgplayer_id": 729642,
+  "cardmarket_id": 918003,
   "name": "Godless Shrine",
   "lang": "en",
   "released_at": "2026-11-13",
@@ -23,7 +27,8 @@
     "grid": "https://cards.scryfall.io/grid/front/8/f/8fbd1ae0-3d4c-492a-a1ea-85a95fa3d7b6.webp?1784036826",
     "display": "https://cards.scryfall.io/display/front/8/f/8fbd1ae0-3d4c-492a-a1ea-85a95fa3d7b6.webp?1784036826",
     "art": "https://cards.scryfall.io/art/front/8/f/8fbd1ae0-3d4c-492a-a1ea-85a95fa3d7b6.webp?1784036826",
-    "crop": "https://cards.scryfall.io/crop/front/8/f/8fbd1ae0-3d4c-492a-a1ea-85a95fa3d7b6.webp?1784036826"
+    "crop": "https://cards.scryfall.io/crop/front/8/f/8fbd1ae0-3d4c-492a-a1ea-85a95fa3d7b6.webp?1784036826",
+    "jpeg": "https://cards.scryfall.io/normal/front/8/f/8fbd1ae0-3d4c-492a-a1ea-85a95fa3d7b6.jpg?1784036826"
   },
   "mana_cost": "",
   "cmc": 0.0,
@@ -110,15 +115,15 @@
   "promo_types": [
     "universesbeyond"
   ],
-  "edhrec_rank": 61,
-  "penny_rank": 26,
+  "edhrec_rank": 60,
+  "penny_rank": 35,
   "prices": {
-    "usd": null,
-    "usd_foil": null,
+    "usd": "7.46",
+    "usd_foil": "8.65",
     "usd_etched": null,
-    "eur": null,
-    "eur_foil": null,
-    "tix": null
+    "eur": "6.87",
+    "eur_foil": "7.49",
+    "tix": "0.01"
   },
   "related_uris": {
     "tcgplayer_infinite_articles": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Farticles&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Farticles%3FproductLineName%3Dmagic%26q%3DGodless%2BShrine",
@@ -126,8 +131,8 @@
     "edhrec": "https://edhrec.com/route/?cc=Godless+Shrine"
   },
   "purchase_uris": {
-    "tcgplayer": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Fmagic%2Fproduct%3FproductLineName%3Dmagic%26q%3DGodless%2BShrine%26view%3Dgrid",
-    "cardmarket": "https://www.cardmarket.com/en/Magic/Products/Search?referrer=scryfall&searchString=Godless+Shrine&utm_campaign=card_prices&utm_medium=text&utm_source=scryfall",
-    "cardhoarder": "https://www.cardhoarder.com/cards?affiliate_id=scryfall&data%5Bsearch%5D=Godless+Shrine&ref=card-profile&utm_campaign=affiliate&utm_medium=card&utm_source=scryfall"
+    "tcgplayer": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F729642%3Fpage%3D1",
+    "cardmarket": "https://www.cardmarket.com/en/Magic/Products?idProduct=918003&referrer=scryfall&utm_campaign=card_prices&utm_medium=text&utm_source=scryfall",
+    "cardhoarder": "https://www.cardhoarder.com/cards/158710?affiliate_id=scryfall&ref=card-profile&utm_campaign=affiliate&utm_medium=card&utm_source=scryfall"
   }
 }

@@ -1,0 +1,71 @@
+# Burnt Offerings — 40-card candidate batch (2026-11-30)
+
+- Deck synced from Moxfield, last updated **2026-11-30T03:57:02.153Z** (100 cards, 40 lands, avg MV 4.25 non-land).
+- Commander: Ashling, the Limitless. Bracket 2 (no Game Changers, no 2-card infinites). No budget cap.
+- Prices: Scryfall, fetched **2026-11-30 04:11–04:14 UTC**.
+- EDHREC: Ashling, the Limitless commander page (~29,035 decks).
+- Commander Spellbook: `combos.py --add` found **0** new combos for Twinflame Travelers, Replicator, Jenova, Grave Sifter, Flickering Hound. Baseline is also 0, so the bracket 2 no-infinite rule holds.
+- No candidate is a Game Changer. All are legal and inside the colour identity.
+
+## The engine everything is judged against
+
+Ashling: "Elemental permanent spells you cast **from your hand** gain evoke {4}." Also: "Whenever you **sacrifice a nontoken Elemental**, create a token that's a copy of it… gains haste… At the beginning of your **next end step, sacrifice it** unless you pay {W}{U}{B}{R}{G}."
+
+So the best candidates either (a) multiply that trigger, (b) turn the temporary hasty token into something lasting, or (c) are Elementals with a strong enters ability for 4 mana, cast twice.
+
+Scope notes that decided verdicts:
+- A token copy is **not cast**. So "if {G}{G} was spent" Incarnations (Wistfulness, Emptiness) do **not** fire on the Ashling token.
+- Ashling's evoke applies to cards cast **from hand** only. Cards cast from the library top (Realmwalker) or put onto the battlefield (Celestial Reunion, Kindred Summons) don't get it.
+- Ashling only copies **nontoken** Elementals, so a token-copying loop can't go infinite.
+
+## Recommended adds (spells), each with its cut
+
+| Add | Cut | Why |
+|---|---|---|
+| **Twinflame Travelers** ($0.23) | Hoofprints of the Stag | "If a triggered ability of **another Elemental you control** triggers, it triggers an additional time." Ashling is an Elemental Sorcerer, so each evoke makes **two** token copies, and every Elemental enters ability fires twice per instance: Mulldrifter, Shriekmaw, Fury, Risen Reef, Omnath ×2. It stacks with Yarok. This is the deck's best multiplier. 74.7% EDHREC inclusion (21,467/28,734). Hoofprints is the slowest card-advantage piece in the list and isn't copied by anything. |
+| **Wistfulness** ($2.73) | Bane of Progress | Same job (artifact/enchantment removal), but **one-sided**. Bane says "destroy **all** artifacts and enchantments", which here means your own Sol Ring, Arcane Signet, Fellwar Stone, Chromatic Lantern, Timeless Lotus, Abundant Growth, Fertile Ground, Garruk's Uprising, Springleaf Parade, Descendants' Fury, Cream of the Crop and Hoofprints (12 cards). A ruling says Wistfulness checks mana spent on the **total cost**, so paying Ashling's evoke {4} with GGUU gets **both** modes (exile + draw 2, discard 1). The token copy gets neither, but it is a hasty 6/5. 16.6% inclusion. |
+| **Swords to Plowshares** ($1.27) | Crib Swap | Same role: instant creature exile. 1 mana instead of 3. Removal count is unchanged. 28.5% inclusion. |
+| **Replicator** ($1.65) | Realmwalker | "{2}, {T}: Create a tapped token that's a copy of target token you control." Rulings: if the target token is a copy, the new token is a copy of that card, and its enters abilities trigger. Ashling's end-step sacrifice is tied to the original token, so **the Replicator copy is permanent**. Every turn the deck evokes, you keep a permanent copy and get another enters trigger. Other token makers it can copy: Vernal Sovereign, Elemental Spectacle, Omnath (Rage) 5/5s, Titan's Rhino, changelings. Realmwalker casts Elementals from the **library top**, where Ashling's evoke doesn't apply. That makes it the weakest Elemental-support card in the list. |
+| **Shinestriker** ($0.22) | Distant Melody | Vivid: "draw cards equal to the number of colors among permanents you control." Evoked through Ashling for {4} generic (so the UU doesn't matter), it draws X twice: once for the original, once for the token. With Twinflame, four times. Distant Melody also costs 4 and draws a similar amount once, and it isn't an Elemental. 31.4% inclusion. |
+| **Jenova, Ancient Calamity** ($1.12) | Cream of the Crop | At beginning of combat, put counters on another creature and it becomes a Mutant. "Whenever a Mutant you control **dies during your turn**, you draw cards equal to its power." The Ashling token is sacrificed at **your** end step. Make the token precombat, target it with Jenova, and it draws cards equal to its power +1 at end step, e.g. Titan 8, Impulsivity 8, Maelstrom Wanderer 8, Belonging 7. That turns the commander's built-in cost into a draw engine. It's not on EDHREC's Ashling list, so this is a deck-specific read: nobody plays it here because it's an off-type Alien, not because the interaction fails. Cream of the Crop only orders cards and gives no card advantage. |
+
+Net curve: adds MV 4+5+1+2+6+4 = 22, cuts 2+6+3+3+4+2 = 20. Removal stays the same (Swords↔Crib, Wistfulness↔Bane). Ramp stays at 17 pieces.
+
+**Cut runners-up** (cut these instead if you disagree): Selvala, Heart of the Wilds (symmetric draw, but huge mana; spared because ramp would drop), Kindred Summons (7 mana, but its creatures stay and their enters abilities fire), Descendants' Fury (spared: it **sacrifices** a nontoken Elemental, which triggers Ashling). Also spared: Ingot Chewer (evoke {R} through Ashling = two artifact kills for 1 mana).
+
+## Recommended land swaps (land for land; count stays 40)
+
+There are 14 always-tapped lands: Frontier Bivouac, Jungle Shrine, Opulent Palace, Path of Ancestry, Raging Ravine, Rain-Slicked Copse, Sandsteppe Citadel, Savage Lands, Seaside Citadel, and five Thriving lands.
+
+| Add | Price | Cut |
+|---|---|---|
+| **Godless Shrine** (W/B: the deck's two thinnest colours) | $7.46 | Thriving Heath |
+| **Blood Crypt** | $7.45 | Thriving Moor |
+| **Hallowed Fountain** | $7.39 | Thriving Isle |
+| **Watery Grave** | $8.41 | Rain-Slicked Copse |
+| **Sundown Pass** (R/W; untapped once you have 2 other lands) | $2.59 | Thriving Bluff |
+| **Stormcarved Coast** (U/R) | $3.06 | Thriving Grove |
+
+Shocks: 33.8% / 31.6% / 25.2% / 21.0% inclusion. Each colour gets roughly +3 sources, minus the Thriving land's main colour and its chosen colour, so colour counts stay about the same and six lands stop entering tapped. Paying WUBRG to keep tokens rewards untapped duals. Small bonus: Crypt, Grave and Fountain are Mountain/Island, which Eclipsed Flamekin can reveal.
+
+## NO
+
+- **Eclipsed Flamekin**, **Shimmercreep**: already in the deck.
+- **Grave Sifter** ($9.44, 28.5%): "**each player** chooses a creature type and returns any number…". Ashling's token copy makes it happen twice, so 3 opponents each get two refunds. Recursion is already deep (Greenwarden, Muldrotha, Horde of Notions, Haunting Voyage), and Haunting Voyage is one-sided. Still NO if it were free.
+- **Leyline of the Guildpact** ($4.63): turns every land into a source of every colour, but Chromatic Lantern already does exactly that, and the new duals fix the rest. Only 3 vivid payoffs (Faeburrow Elder, Shimmercreep, Elemental Spectacle, plus Shinestriker). Closest miss among the fixers.
+- **Ashling, Rekindled** (26.2%): 2-mana ramp/rummage, but ramp is already 17 pieces. Additive.
+- **Tanufel Rimespeaker**: draw on MV4+ casts (35 spells qualify), but it has no enters trigger, so evoking does nothing, and draw is covered better by Shinestriker and Jenova.
+- **Counterspell / Negate**: the deck taps out for its own plan every turn. Counterspell's UU is hard on a Green-heavy base (31 G sources).
+- **Generous Gift**: catch-all removal, but artifact/enchantment removal is already 4 deep (5 with Wistfulness), and creature removal is 7 deep.
+- **Emptiness**: W/B hybrid on the thinnest colours. The token copy gets neither mode, and the MV ≤3 reanimation targets are weak.
+- **Flickering Hound**: flickering an Ashling token exiles it for good, and evoked Elementals are already gone. Too few targets that stay on board. Non-Elemental 4-mana 2/2.
+- **Simulacrum Shaper, Tender Wildguide, Mutable Explorer, Yasharn, Warp Speed**: ramp/fixing, already 17 deep.
+- **Celestial Reunion**: puts the card onto the battlefield, so no evoke and no Ashling copy. Pays full mana.
+- **Kulrath Zealot, Molimo, Phylath**: fine evoke-{4} bodies but additive. Phylath counts **basics** (16 in the deck).
+- **Mirror Universe Intrusion, Peel from Reality, The Destruction of Praxis**: off-plan. Praxis is a third, symmetric wipe that kills your own board.
+- **Botanical Sanctum** (GU is already the deepest pair), **Elegant Parlor** (tapped, same as the lands it would replace), **Terramorphic Expanse** (tapped basic fetch, a sideways move from Thriving), **Room of Refuge** (tapped, one colour), **Temporal Anomaly** (colourless).
+
+## Unsure
+
+- Jenova is a deck-specific read with no EDHREC backing. Play-test it. If you usually pay WUBRG to keep your tokens, it draws less.
+- Six land swaps plus six spell swaps is a big change at once. If you phase it, start with Twinflame and Replicator (the multipliers), then the shocks.
