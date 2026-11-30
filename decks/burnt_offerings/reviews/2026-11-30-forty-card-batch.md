@@ -190,3 +190,9 @@ Lands now in the deck that weren't in the original review: Mystic Monastery (tap
 - Malakir Mire adds a black source, the deck's thinnest colour, in the same slot. The front face is the triple-trigger evoke trick. Land count stays 39.
 - Trade-off: Mire enters tapped, while Baxter enters untapped. Accepted, because Baxter's untapped mana is colourless.
 - **Runner-up cuts** (all enter tapped, but each makes three colours, so cutting one costs more fixing): Mystic Monastery, Seaside Citadel. Basics are spared because Cultivate, Kodama's Reach and Celestial Reunion lines want them.
+
+### Correction: Baxter Building stays; Malakir Rebirth replaces Seaside Citadel
+
+The user pointed out that Baxter's "{4}, {T}: Add four mana in any combination of colors" is real fixing. It turns colourless mana (Sol Ring, Baxter's own {C}, Abundant Countryside) into any colours, including the WUBRG needed to keep tokens. I had judged it on net mana gained and not on fixing. It stays.
+
+New cut: **Seaside Citadel** (tapped, G/W/U). Land colour sources from the 17:15 Moxfield sync: G 23, U 18, R 18, W 17, B 17. Seaside Citadel's colours include green, the deck's deepest. Mystic Monastery (U/R/W) has no green, so cutting it would cost more where the deck is thinner. After the swap: G 22, U 17, R 18, W 16, B 18. Black, the joint-thinnest colour, gains a source. Lands stay at 39. Both lands enter tapped, so there's no tempo change.
