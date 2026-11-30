@@ -1,17 +1,17 @@
 {
   "deck": "burnt_offerings",
   "source": "https://moxfield.com/decks/RSqiAX4Kx3iri1L_VjPkNg",
-  "moxfield_updated": "2026-11-30T17:15:28.89Z",
+  "moxfield_updated": "2026-11-30T17:19:23.777Z",
   "stats": {
     "cards": 100,
     "distinct": 89,
-    "lands": 39,
-    "avg_mana_value_nonland": 4.21,
+    "lands": 38,
+    "avg_mana_value_nonland": 4.16,
     "type_counts": {
       "Creature": 39,
-      "Land": 39,
+      "Land": 38,
+      "Instant": 7,
       "Sorcery": 6,
-      "Instant": 6,
       "Artifact": 5,
       "Enchantment": 5
     },
@@ -1715,54 +1715,6 @@
       "oracle_id": "f9e7e855-1e3b-42d3-91b0-64ba8b5b8982"
     },
     {
-      "name": "Seaside Citadel",
-      "qty": 1,
-      "mana_cost": "",
-      "cmc": 0.0,
-      "type_line": "Land",
-      "layout": "normal",
-      "colors": [],
-      "color_identity": [
-        "G",
-        "U",
-        "W"
-      ],
-      "produced_mana": [
-        "G",
-        "U",
-        "W"
-      ],
-      "keywords": [],
-      "power": null,
-      "toughness": null,
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Seaside Citadel",
-          "mana_cost": "",
-          "type_line": "Land",
-          "oracle_text": "This land enters tapped.\n{T}: Add {G}, {W}, or {U}.",
-          "power": null,
-          "toughness": null,
-          "loyalty": null,
-          "defense": null,
-          "colors": []
-        }
-      ],
-      "rarity": "uncommon",
-      "set": "trc",
-      "set_name": "Star Trek Commander",
-      "released_at": "2026-11-13",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 411,
-      "price_usd": "0.24",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/trc/556/seaside-citadel?utm_source=api",
-      "oracle_id": "2ae77795-6a80-498b-bf69-6fd612f601e4"
-    },
-    {
       "name": "Kindred Summons",
       "qty": 1,
       "mana_cost": "{5}{G}{G}",
@@ -2861,6 +2813,63 @@
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/128/muldrotha-the-gravetide?utm_source=api",
       "oracle_id": "e4625704-1d52-44e4-804f-2f45644d76ac"
+    },
+    {
+      "name": "Malakir Rebirth // Malakir Mire",
+      "qty": 1,
+      "mana_cost": "",
+      "cmc": 1.0,
+      "type_line": "Instant // Land",
+      "layout": "modal_dfc",
+      "colors": [],
+      "color_identity": [
+        "B"
+      ],
+      "produced_mana": [
+        "B"
+      ],
+      "keywords": [],
+      "power": null,
+      "toughness": null,
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Malakir Rebirth",
+          "mana_cost": "{B}",
+          "type_line": "Instant",
+          "oracle_text": "Choose target creature. You lose 2 life. Until end of turn, that creature gains \"When this creature dies, return it to the battlefield tapped under its owner's control.\"",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": [
+            "B"
+          ]
+        },
+        {
+          "name": "Malakir Mire",
+          "mana_cost": "",
+          "type_line": "Land",
+          "oracle_text": "This land enters tapped.\n{T}: Add {B}.",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": []
+        }
+      ],
+      "rarity": "uncommon",
+      "set": "znr",
+      "set_name": "Zendikar Rising",
+      "released_at": "2020-09-25",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 241,
+      "price_usd": "14.36",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/znr/111/malakir-rebirth-malakir-mire?utm_source=api",
+      "oracle_id": "a731e87b-8d99-4b64-8ee3-8e540d652366"
     },
     {
       "name": "Endurance",
