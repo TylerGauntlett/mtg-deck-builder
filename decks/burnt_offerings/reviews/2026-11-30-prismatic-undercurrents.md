@@ -53,3 +53,30 @@ The user's actual goal is fixing: fetching the colours they're missing so they c
 **Farseek** ({1}{G} sorcery; fetched 2026-11-30 17:24 UTC, $0.50): "Search your library for a Plains, Island, Swamp, or Mountain card, put it onto the battlefield tapped." The deck runs four shock lands with two of those types each: Godless Shrine (Plains Swamp), Watery Grave (Island Swamp), Blood Crypt (Swamp Mountain) and Hallowed Fountain (Plains Island). So for 2 mana on turn 2, Farseek puts **two** non-green colours onto the battlefield. It reaches every colour Undercurrents can and doesn't depend on X. Blood Crypt alone covers Ashling's {R} and the black for WUBRG. Not a Game Changer. EDHREC overall rank 23.
 
 **ADD Farseek, cut Fertile Ground.** That's ramp for ramp, so ramp stays at 17, and Farseek is better fixing that arrives just as early. **Conflict:** the forty-card review already put Fertile Ground's slot down as the cut for The Soul Stone, and that swap hasn't been made on Moxfield. If you still want Soul Stone, I don't have a second ramp cut I'd defend. Abundant Growth and Timeless Lotus (WUBRG, which pays for copies directly) are the runners-up, and I'd keep both. Then the choice is between Farseek and Soul Stone, and it comes down to which problem you're actually having: colours or recursion.
+
+## Revision 2: the WUBRG keep cost specifically
+
+The user confirmed the goal: paying Ashling's "sacrifice it unless you pay {W}{U}{B}{R}{G}" at end step.
+
+**Which sources can pay it.** The keep cost is paid while a triggered ability resolves. That is neither casting a spell nor activating an ability. So any colour restricted to "cast a creature spell" or "activate an ability" can't pay it. That rules out the coloured mana from Primal Beyond, Unclaimed Territory, Secluded Courtyard and Abundant Countryside (text fetched this session), and the same reading applies to Smokebraider and Flamebraider. This is the same finding as the mana-base review. That review recommended Primal Beyond → Temple Garden, and the swap is **not yet on Moxfield**.
+
+**Simulation** (Monte Carlo, 20–30k games per row, on the play). The question: can W, U, B, R and G each come from a separate legal source at the end of turn T? The model counts lands at one drop per turn, fetches from Cultivate and Kodama's Reach, Lantern, Signet, Abundant Growth and Fertile Ground. Timeless Lotus or Jegantha count as an automatic yes. Restricted lands count as colourless. It ignores the mana spent on everything else that turn and treats Baxter Building as colourless, so read it for differences between rows, not for exact values.
+
+| Change | T6 | T7 | T8 |
+|---|---|---|---|
+| Current list | 52% | 61% | 68% |
+| Farseek **for Fertile Ground** | 52% | 61% | 68% |
+| Undercurrents **for Fertile Ground** | 52% | 60% | 67% |
+| Primal Beyond → Temple Garden (land for land) | 54% | 63% | — |
+| Farseek for a non-mana spell (Return of the Wildspeaker) | 55% | 63% | 71% |
+| Undercurrents for a non-mana spell | 55% | 63% | 70% |
+
+What this shows:
+
+1. **Correction to revision 1:** cutting Fertile Ground for Farseek gains nothing toward the keep cost. Fertile Ground already makes "one mana of any color", so it's a full fixer for WUBRG. That recommendation is withdrawn.
+2. **On this axis, Undercurrents and Farseek are about equal.** Both gain about 3 points when they replace a non-mana card. My earlier argument that "X is small" was weaker here than I made it. By the time you're paying the keep cost, Ashling (red) and a token copy are on the battlefield, so X is usually 2–4. The extra land drop also adds raw mana, which the model doesn't count. An evoke ({4}) plus the keep cost is 9 mana in one turn, and that extra mana is a real point for Undercurrents. Farseek's points are that it arrives on turn 2 and costs 2.
+3. **The structural problem is the lands, not a missing fixer.** The keep cost goes unpaid in about 4 games out of 10 on turn 6–7. One extra fixer moves that by about 3 points. The Temple Garden swap moves it about 2 points and doesn't cost a spell slot.
+
+**Verdict on Prismatic Undercurrents: ADD IF.** First make the Primal Beyond → Temple Garden swap, which is free. If you still want more keep-cost reliability after that, Undercurrents is a fair pick, about level with Farseek on this axis. It should replace a **non-mana** card, not Fertile Ground. Return of the Wildspeaker was the deck's weakest instant in the forty-card review, and it's the slot I'd use. The ramp count goes from 17 to 18. That's justified here because the keep cost is a second mana demand on top of the deck's casting costs.
+
+Prices: Undercurrents $0.27 (17:21 UTC), Farseek $0.50 (17:24 UTC), both fetched 2026-11-30. Neither verdict depends on price.
