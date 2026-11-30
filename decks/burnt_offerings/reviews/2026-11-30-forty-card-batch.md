@@ -131,3 +131,19 @@ The user expects she would be exiled right away. I under-weighted this point the
 - **Worst case:** in your opening hand it's a 2-mana rock. Drawn on turn 12 with an empty board, harnessing it needs a creature to exile, and you need creature cards in the graveyard. This deck fills its graveyard every turn.
 - **The cut:** ramp for ramp, so ramp stays at 17. Fertile Ground's any-colour fixing is mostly replaced by the six dual lands.
 - **Price: $77.07** (fetched 2026-11-30 05:20 UTC). By far the most expensive card in this review, and almost certainly why the community doesn't run it here. The deck has no budget cap. The verdict doesn't rest on price: it's an ADD whatever it costs, and the price is your call.
+
+## Revision: Malakir Rebirth and Unbury
+
+Prices fetched 2026-11-30 16:18 UTC.
+
+### Malakir Rebirth // Malakir Mire: ADD, cut Raging Ravine (land slot)
+
+- Front face, {B} instant: "Until end of turn, that creature gains 'When this creature dies, return it to the battlefield tapped under its owner's control.'" Back face: a land that enters tapped and taps for {B}. $11.28. Not in EDHREC's Ashling list. Overall rank 232.
+- **What it does with evoke:** let the enter trigger resolve, then cast Rebirth on the creature with the sacrifice trigger still on the stack. When it's sacrificed, Ashling makes the token copy (enter trigger fires again), **and** the original returns and stays: it wasn't cast, so no evoke. Its enter trigger fires a third time, and Gardenize gets a counter. That's a one-time version of what Avacyn would have done, for 1 mana, at instant speed, with nothing left on the board to remove. It also protects a key creature against removal or a wipe.
+- **It's a land when you need one.** It costs a land slot, not a spell slot. Raging Ravine is the weakest remaining tapped land: two colours (R/G), and both are already deep (G has 31 sources). Malakir Mire adds a source of black, the deck's thinnest colour. Land count stays 40.
+- Price: $11.28. The verdict doesn't rest on it.
+
+### Unbury: NO
+
+- {1}{B} instant: return one creature card, or "two target creature cards that share a creature type" from your graveyard to your hand. $0.17. 1.5% inclusion (423/28,938).
+- It's good on paper here: two Elementals back for 2 mana. But it's a one-time effect in a category that's now five deep: Greenwarden, Muldrotha, Horde of Notions, Graveshifter (repeats every turn), The Soul Stone (every upkeep). It adds one more recursion piece; it doesn't fill a gap.

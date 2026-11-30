@@ -148,19 +148,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 234,
-  "penny_rank": 644,
+  "edhrec_rank": 232,
+  "penny_rank": 654,
   "preview": {
     "source": "Rob Bubble",
     "source_uri": "https://twitter.com/RobBubble/status/1302533613356019714",
     "previewed_at": "2020-09-06"
   },
   "prices": {
-    "usd": "12.35",
-    "usd_foil": "16.47",
+    "usd": "11.28",
+    "usd_foil": "14.83",
     "usd_etched": null,
-    "eur": "10.55",
-    "eur_foil": "14.65",
+    "eur": "12.00",
+    "eur_foil": "13.21",
     "tix": "0.03"
   },
   "related_uris": {
