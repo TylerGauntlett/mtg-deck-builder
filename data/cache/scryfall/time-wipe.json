@@ -28,7 +28,8 @@
     "grid": "https://cards.scryfall.io/grid/front/e/b/eb4b75e6-3080-412b-bf40-b6029ea8bbfe.webp?1783907017",
     "display": "https://cards.scryfall.io/display/front/e/b/eb4b75e6-3080-412b-bf40-b6029ea8bbfe.webp?1783907017",
     "art": "https://cards.scryfall.io/art/front/e/b/eb4b75e6-3080-412b-bf40-b6029ea8bbfe.webp?1783907017",
-    "crop": "https://cards.scryfall.io/crop/front/e/b/eb4b75e6-3080-412b-bf40-b6029ea8bbfe.webp?1783907017"
+    "crop": "https://cards.scryfall.io/crop/front/e/b/eb4b75e6-3080-412b-bf40-b6029ea8bbfe.webp?1783907017",
+    "jpeg": "https://cards.scryfall.io/normal/front/e/b/eb4b75e6-3080-412b-bf40-b6029ea8bbfe.jpg?1783907017"
   },
   "mana_cost": "{2}{W}{W}{U}",
   "cmc": 5.0,
@@ -109,15 +110,15 @@
   "textless": false,
   "booster": false,
   "story_spotlight": false,
-  "edhrec_rank": 1433,
-  "penny_rank": 4574,
+  "edhrec_rank": 1506,
+  "penny_rank": 4671,
   "prices": {
-    "usd": "0.19",
+    "usd": "0.28",
     "usd_foil": null,
     "usd_etched": null,
-    "eur": "0.16",
+    "eur": "0.21",
     "eur_foil": null,
-    "tix": "0.07"
+    "tix": "0.08"
   },
   "related_uris": {
     "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=696464&printed=false",
