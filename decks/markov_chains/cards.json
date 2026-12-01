@@ -219,7 +219,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 3,
-      "price_usd": null,
+      "price_usd": "0.47",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/trc/485/arcane-signet?utm_source=api",
       "oracle_id": "0bc7f093-bef0-4f1a-852c-4b75ebf54838"
@@ -258,14 +258,14 @@
         }
       ],
       "rarity": "common",
-      "set": "msc",
-      "set_name": "Marvel Super Heroes Commander",
-      "released_at": "2026-06-26",
+      "set": "trc",
+      "set_name": "Star Trek Commander",
+      "released_at": "2026-11-13",
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 2,
-      "price_usd": "0.33",
+      "price_usd": "0.29",
       "all_parts": [
         {
           "name": "Tower Winder",
@@ -273,7 +273,7 @@
           "type_line": "Creature — Snake"
         }
       ],
-      "scryfall_uri": "https://scryfall.com/card/msc/233/command-tower?utm_source=api",
+      "scryfall_uri": "https://scryfall.com/card/trc/521/command-tower?utm_source=api",
       "oracle_id": "0895c9b7-ae7d-4bb3-af17-3b75deb50a25"
     },
     {
@@ -671,7 +671,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 11,
-      "price_usd": null,
+      "price_usd": "1.27",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/trc/429/swords-to-plowshares?utm_source=api",
       "oracle_id": "b1544f21-7e98-461b-aed5-e748b0168c52"
@@ -716,8 +716,8 @@
       "reserved": false,
       "game_changer": true,
       "commander_legal": "legal",
-      "edhrec_rank": 109,
-      "price_usd": "47.38",
+      "edhrec_rank": 110,
+      "price_usd": "47.16",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/2x2/32/teferis-protection?utm_source=api",
       "oracle_id": "0d4ecdb1-ec90-497f-a7a4-1c68092b8757"
@@ -856,16 +856,16 @@
         }
       ],
       "rarity": "rare",
-      "set": "mbc",
-      "set_name": "Mystery Booster Commander Edition",
-      "released_at": "2026-11-09",
+      "set": "trc",
+      "set_name": "Star Trek Commander",
+      "released_at": "2026-11-13",
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 9,
-      "price_usd": null,
+      "price_usd": "0.23",
       "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/mbc/79/exotic-orchard?utm_source=api",
+      "scryfall_uri": "https://scryfall.com/card/trc/528/exotic-orchard?utm_source=api",
       "oracle_id": "27b047e3-0d41-45e2-98e9-9391d7923a1e"
     },
     {
@@ -950,16 +950,16 @@
         }
       ],
       "rarity": "common",
-      "set": "mbc",
-      "set_name": "Mystery Booster Commander Edition",
-      "released_at": "2026-11-09",
+      "set": "trc",
+      "set_name": "Star Trek Commander",
+      "released_at": "2026-11-13",
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 14,
-      "price_usd": null,
+      "edhrec_rank": 15,
+      "price_usd": "0.24",
       "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/mbc/80/path-of-ancestry?utm_source=api",
+      "scryfall_uri": "https://scryfall.com/card/trc/545/path-of-ancestry?utm_source=api",
       "oracle_id": "b473e293-59e3-4e04-acf2-622604aeb25f"
     },
     {
@@ -1281,8 +1281,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 61,
-      "price_usd": null,
+      "edhrec_rank": 60,
+      "price_usd": "7.32",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/trk/285/godless-shrine?utm_source=api",
       "oracle_id": "73864fcc-1bde-4bc0-831e-2b93e546e417"
@@ -1327,8 +1327,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 74,
-      "price_usd": null,
+      "edhrec_rank": 72,
+      "price_usd": "7.20",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/trk/295/sacred-foundry?utm_source=api",
       "oracle_id": "45181cb8-2090-4471-ba90-e5a8f04d525f"
@@ -1612,8 +1612,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 68,
-      "price_usd": null,
+      "edhrec_rank": 67,
+      "price_usd": "7.32",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/trk/278/blood-crypt?utm_source=api",
       "oracle_id": "43985bbc-a0f6-4812-984e-392bc8562633"
