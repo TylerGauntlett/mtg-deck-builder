@@ -32,3 +32,53 @@ If you are losing games to wide boards you can't answer, the fix is a swap, not 
 ## Open question
 
 How are the games being lost? If it is to one big threat or to removal on Ashling, wipes don't help. If it is to go-wide boards, the Winds of Abandon swap is the answer.
+
+---
+
+# Revision (same day): the board is mostly evoked. Verdict moves to ADD Promise of Loyalty, cut Shatter the Sky
+
+Prices and rulings fetched 2026-12-01 00:28 UTC. Commander Spellbook: Promise of Loyalty completes 0 combos. It is not in any list on Ashling's EDHREC page.
+
+## What changed
+
+The owner's point: most creatures are evoked and go straight to the graveyard, so the deck doesn't hold a big board and its value is in enters triggers. That is a different measure from the one above, which counted 39 creature cards as if they were 39 bodies. Sorting the list by what each card does:
+
+- **Usually evoked, in the graveyard by end of turn (21):** Foundation Breaker, Graveshifter, Slithermuse, Cavalier of Thorns, Fury, Ingot Chewer, Mulldrifter, Shimmercreep, Shriekmaw, Subterfuge, Wistfulness, Belonging, Greenwarden of Murasa, Jubilation, Lamentation, Shinestriker, Vernal Sovereign, Avenger of Zendikar, Impulsivity, Titan of Industry, Omni-Changeling.
+- **Stay on the battlefield (18):** Ashling; mana creatures Smokebraider, Flamebraider, Selvala, Faeburrow Elder, Jegantha; engines Twinflame Travelers, Yarok, Mass of Mysteries, Incandescent Soulstoke, Risen Reef, Realmwalker, Jenova, Horde of Notions, Muldrotha, both Omnaths, Maelstrom Wanderer.
+
+The sort is mine; how often each generator is hard-cast instead is the owner's call. On it, a wipe costs this deck a handful of engine and mana creatures, not a board, while seven recursion cards (Haunting Voyage above all) rebuild from a graveyard that fills anyway. "You are the board" was wrong. The white-mana point and the no-free-slot point still hold.
+
+## The wipe that fits: sacrifice, not destroy
+
+Ashling: "Whenever you **sacrifice** a nontoken Elemental, create a token that's a copy of it. The token gains haste until end of turn."
+
+Promise of Loyalty ({4}{W}, $0.27): "Each player puts a vow counter on a creature they control and **sacrifices** the rest. Each of those creatures can't attack you or planeswalkers you control for as long as it has a vow counter on it."
+
+- Put your vow counter on Ashling. Every other nontoken Elemental you sacrifice triggers her and comes back as a hasty token copy, and the ruling on Ashling says "Any enters abilities of the copied permanent will trigger when the token enters."
+- So with Ashling out, your side of the wipe is another round of enters triggers and a hasty attack into three boards of one creature each. The tokens leave at your next end step unless you pay WUBRG for each.
+- Each death also counts for Gardenize and for Omnath, Locus of Rage ("Whenever Omnath or another Elemental you control dies"), though Rage itself would be sacrificed unless he is the one you keep.
+- Sacrifice gets past indestructible. Shatter the Sky and Blasphemous Act don't.
+- It costs one white mana, not two.
+
+Limits:
+- Each opponent keeps the creature **they** choose, so their best one survives. It can't attack you, but it can block and its abilities still work.
+- Without Ashling on the battlefield it is a plain symmetric wipe that leaves you one creature.
+- Non-Elementals (Selvala, Faeburrow Elder, Jenova) and tokens give no copy.
+
+## Verdict
+
+**ADD Promise of Loyalty, cut Shatter the Sky.** Same role, same count of wipes. Shatter the Sky kills Ashling, needs {W}{W} and gives nothing back; Promise keeps Ashling, needs one white and re-fires the Elementals it takes.
+
+Runners-up for the cut, if you want three wipes instead of two:
+- Kodama's Reach: ramp is 17 deep and it was the named next cut in the ghost/Omni-Changeling review.
+- Reality Shift: weakest of the three cheap removal spells, but still spared because it answers one large threat for 2 mana.
+
+Shatter the Sky's slot was earmarked for Heroic Intervention. If Promise takes it, Heroic Intervention's cut becomes Kodama's Reach.
+
+**Tragic Arrogance stays NO.** It also says "sacrifices", and you choose what opponents keep, but you keep only one artifact and one enchantment. The deck has 5 artifacts and 6 enchantments, including Abundant Growth and Fertile Ground on lands.
+
+Wrath of God, Fell the Mighty and Single Combat stay NO for the reasons above; none of them interacts with Ashling.
+
+## Not settled
+
+Whether Twinflame Travelers doubles Ashling's triggers when it is sacrificed in the same Promise of Loyalty. I have no ruling on it, so the case above does not count on it.
