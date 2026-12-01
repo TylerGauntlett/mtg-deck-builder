@@ -5,6 +5,7 @@
   "multiverse_ids": [
     679882
   ],
+  "resource_id": "0EEA032ACAE179050EB0929E77C1990405283B97CF12B239E4908843B9CBF52A",
   "mtgo_id": 133306,
   "arena_id": 93853,
   "tcgplayer_id": 557922,
@@ -29,7 +30,8 @@
     "grid": "https://cards.scryfall.io/grid/front/9/6/96e84bdc-8a9a-4c58-ba8b-9f052fd60069.webp?1783909086",
     "display": "https://cards.scryfall.io/display/front/9/6/96e84bdc-8a9a-4c58-ba8b-9f052fd60069.webp?1783909086",
     "art": "https://cards.scryfall.io/art/front/9/6/96e84bdc-8a9a-4c58-ba8b-9f052fd60069.webp?1783909086",
-    "crop": "https://cards.scryfall.io/crop/front/9/6/96e84bdc-8a9a-4c58-ba8b-9f052fd60069.webp?1783909086"
+    "crop": "https://cards.scryfall.io/crop/front/9/6/96e84bdc-8a9a-4c58-ba8b-9f052fd60069.webp?1783909086",
+    "jpeg": "https://cards.scryfall.io/normal/front/9/6/96e84bdc-8a9a-4c58-ba8b-9f052fd60069.jpg?1783909086"
   },
   "mana_cost": "{2}{W}{W}",
   "cmc": 4.0,
@@ -110,19 +112,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 1931,
-  "penny_rank": 211,
+  "edhrec_rank": 1897,
+  "penny_rank": 216,
   "preview": {
     "source": "Wizards of the Coast",
     "source_uri": "https://twitter.com/wizards_magic/status/1806645164796227786",
     "previewed_at": "2024-06-28"
   },
   "prices": {
-    "usd": "0.94",
-    "usd_foil": "1.52",
+    "usd": "0.82",
+    "usd_foil": "1.18",
     "usd_etched": null,
-    "eur": "0.97",
-    "eur_foil": "1.25",
+    "eur": "1.02",
+    "eur_foil": "1.08",
     "tix": "0.02"
   },
   "related_uris": {

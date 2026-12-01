@@ -82,3 +82,31 @@ Wrath of God, Fell the Mighty and Single Combat stay NO for the reasons above; n
 ## Not settled
 
 Whether Twinflame Travelers doubles Ashling's triggers when it is sacrificed in the same Promise of Loyalty. I have no ruling on it, so the case above does not count on it.
+
+---
+
+# Follow-up: the three wipes the owner has (Cleansing Nova, Ultima, Day of Judgment)
+
+Prices and rulings fetched 2026-12-01 00:39 UTC. None of the three is on Ashling's EDHREC page. Commander Spellbook: 0 new combos; one near-miss (Cleansing Nova + Biorhythm, which the deck doesn't run).
+
+| Card | Cost | Price | Verdict | Reason |
+|---|---|---|---|---|
+| Day of Judgment | {2}{W}{W} | $0.82 | NO | "Destroy all creatures." Shatter the Sky is the same card plus a draw clause |
+| Ultima | {3}{W}{W} | $0.38 | NO | Destroys your artifacts and ends your turn |
+| Cleansing Nova | {3}{W}{W} | $0.29 | NO as a swap; the pick if a third wipe is wanted | Modal, but a mana dearer than Shatter the Sky |
+
+All three are symmetric destroy effects, so none does what Promise of Loyalty does with Ashling. The rejections hold with the cards already owned.
+
+- **Day of Judgment.** Shatter the Sky adds "Each player who controls a creature with power 4 or greater draws a card", which this deck usually meets. No reason to swap, and as a third wipe it is the least flexible of the three.
+- **Ultima.** "Destroy all artifacts and creatures. End the turn."
+  - It takes Sol Ring, Arcane Signet, Chromatic Lantern, Timeless Lotus and Replicator with it.
+  - The ruling: abilities "that triggered as a result of destroying all artifacts and creatures" are exiled. So Omnath, Locus of Rage, Greenwarden of Murasa and Cavalier of Thorns get no death triggers.
+  - The turn ends, so nothing can be cast after it. The deck's edge after a wipe is rebuilding first, and Ultima hands that turn to the next player.
+- **Cleansing Nova.** "Choose one — Destroy all creatures. / Destroy all artifacts and enchantments."
+  - The second mode is the only mass artifact/enchantment answer in the deck. It also destroys the deck's own 5 artifacts and 6 enchantments, so it is for emergencies.
+  - Against Shatter the Sky it costs one more and loses the draw, so it doesn't take that slot.
+  - As a third wipe it is the best of the owned three. The cut would be Kodama's Reach (ramp is 17 deep). Whether a third wipe is needed depends on how games are being lost, which is still unanswered.
+
+## Standing recommendation
+
+Unchanged: Promise of Loyalty ($0.27, not owned) for Shatter the Sky. From the owned cards alone, keep Shatter the Sky as it is; add Cleansing Nova for Kodama's Reach only if two wipes have not been enough.

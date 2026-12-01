@@ -27,7 +27,8 @@
     "grid": "https://cards.scryfall.io/grid/front/6/7/670e4457-927e-42ed-a36f-28b60c2f7566.webp?1783903251",
     "display": "https://cards.scryfall.io/display/front/6/7/670e4457-927e-42ed-a36f-28b60c2f7566.webp?1783903251",
     "art": "https://cards.scryfall.io/art/front/6/7/670e4457-927e-42ed-a36f-28b60c2f7566.webp?1783903251",
-    "crop": "https://cards.scryfall.io/crop/front/6/7/670e4457-927e-42ed-a36f-28b60c2f7566.webp?1783903251"
+    "crop": "https://cards.scryfall.io/crop/front/6/7/670e4457-927e-42ed-a36f-28b60c2f7566.webp?1783903251",
+    "jpeg": "https://cards.scryfall.io/normal/front/6/7/670e4457-927e-42ed-a36f-28b60c2f7566.jpg?1783903251"
   },
   "mana_cost": "{3}{W}{W}",
   "cmc": 5.0,
@@ -111,13 +112,13 @@
     "surgefoil",
     "universesbeyond"
   ],
-  "edhrec_rank": 1273,
-  "penny_rank": 3399,
+  "edhrec_rank": 1274,
+  "penny_rank": 3493,
   "prices": {
-    "usd": "0.32",
+    "usd": "0.29",
     "usd_foil": null,
     "usd_etched": null,
-    "eur": "0.24",
+    "eur": "0.21",
     "eur_foil": null,
     "tix": "0.02"
   },
