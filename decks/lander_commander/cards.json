@@ -252,14 +252,14 @@
         }
       ],
       "rarity": "common",
-      "set": "msc",
-      "set_name": "Marvel Super Heroes Commander",
-      "released_at": "2026-06-26",
+      "set": "trc",
+      "set_name": "Star Trek Commander",
+      "released_at": "2026-11-13",
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 2,
-      "price_usd": "0.33",
+      "price_usd": "0.29",
       "all_parts": [
         {
           "name": "Tower Winder",
@@ -267,7 +267,7 @@
           "type_line": "Creature — Snake"
         }
       ],
-      "scryfall_uri": "https://scryfall.com/card/msc/233/command-tower?utm_source=api",
+      "scryfall_uri": "https://scryfall.com/card/trc/521/command-tower?utm_source=api",
       "oracle_id": "0895c9b7-ae7d-4bb3-af17-3b75deb50a25"
     },
     {
@@ -298,16 +298,16 @@
         }
       ],
       "rarity": "rare",
-      "set": "msc",
-      "set_name": "Marvel Super Heroes Commander",
-      "released_at": "2026-06-26",
+      "set": "trc",
+      "set_name": "Star Trek Commander",
+      "released_at": "2026-11-13",
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 46,
-      "price_usd": "1.05",
+      "edhrec_rank": 37,
+      "price_usd": "0.56",
       "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/msc/242/fabled-passage?utm_source=api",
+      "scryfall_uri": "https://scryfall.com/card/trc/529/fabled-passage?utm_source=api",
       "oracle_id": "0c85b8f7-0bd0-4680-9ec5-d4b110460a54"
     },
     {
@@ -588,7 +588,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 16,
-      "price_usd": "3.23",
+      "price_usd": "3.86",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/dsc/114/counterspell?utm_source=api",
       "oracle_id": "cc187110-1148-4090-bbb8-e205694a39f5"
@@ -667,16 +667,16 @@
         }
       ],
       "rarity": "common",
-      "set": "msc",
-      "set_name": "Marvel Super Heroes Commander",
-      "released_at": "2026-06-26",
+      "set": "trc",
+      "set_name": "Star Trek Commander",
+      "released_at": "2026-11-13",
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 19,
-      "price_usd": "0.22",
+      "price_usd": "0.34",
       "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/msc/240/evolving-wilds?utm_source=api",
+      "scryfall_uri": "https://scryfall.com/card/trc/527/evolving-wilds?utm_source=api",
       "oracle_id": "a75445d3-1303-4bb5-89ad-26ea93fecd48"
     },
     {
@@ -755,16 +755,16 @@
         }
       ],
       "rarity": "common",
-      "set": "tmt",
-      "set_name": "Teenage Mutant Ninja Turtles",
-      "released_at": "2026-03-06",
+      "set": "trc",
+      "set_name": "Star Trek Commander",
+      "released_at": "2026-11-13",
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 56,
       "price_usd": "0.23",
       "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/tmt/47/negate?utm_source=api",
+      "scryfall_uri": "https://scryfall.com/card/trc/439/negate?utm_source=api",
       "oracle_id": "3407fe41-fdd3-4119-8f70-4bc4590a379f"
     },
     {
@@ -1493,16 +1493,16 @@
         }
       ],
       "rarity": "common",
-      "set": "msc",
-      "set_name": "Marvel Super Heroes Commander",
-      "released_at": "2026-06-26",
+      "set": "trc",
+      "set_name": "Star Trek Commander",
+      "released_at": "2026-11-13",
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 28,
-      "price_usd": "0.25",
+      "edhrec_rank": 30,
+      "price_usd": "0.32",
       "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/msc/273/terramorphic-expanse?utm_source=api",
+      "scryfall_uri": "https://scryfall.com/card/trc/571/terramorphic-expanse?utm_source=api",
       "oracle_id": "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a"
     },
     {
@@ -3608,16 +3608,16 @@
         }
       ],
       "rarity": "rare",
-      "set": "cmm",
-      "set_name": "Commander Masters",
-      "released_at": "2023-08-04",
+      "set": "trc",
+      "set_name": "Star Trek Commander",
+      "released_at": "2026-11-13",
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 28,
-      "price_usd": "15.99",
+      "edhrec_rank": 27,
+      "price_usd": "8.60",
       "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/cmm/295/heroic-intervention?utm_source=api",
+      "scryfall_uri": "https://scryfall.com/card/trc/465/heroic-intervention?utm_source=api",
       "oracle_id": "24882fa2-3fe9-4c1b-aa3d-0e6488b9db27"
     },
     {

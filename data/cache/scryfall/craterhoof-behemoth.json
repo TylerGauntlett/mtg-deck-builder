@@ -116,14 +116,14 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 295,
+  "edhrec_rank": 294,
   "prices": {
-    "usd": "25.73",
-    "usd_foil": "25.98",
+    "usd": "24.03",
+    "usd_foil": "26.65",
     "usd_etched": null,
-    "eur": "22.31",
-    "eur_foil": "28.17",
-    "tix": "0.07"
+    "eur": "23.30",
+    "eur_foil": "28.73",
+    "tix": "0.03"
   },
   "related_uris": {
     "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=693618&printed=false",
