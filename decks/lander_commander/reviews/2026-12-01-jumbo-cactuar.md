@@ -50,5 +50,5 @@ If you add it anyway: **Zendikar's Roil** (5-mana token engine, the audit's long
 
 ## What would change this
 
-- Two or three more ways to give *other* creatures trample or evasion at instant speed (e.g. Rogue's Passage, or a land that grants unblockability). That would make the Heirloom line repeatable rather than a single two-card combination. It would also be a different deck.
+- Two or three more ways to give *other* creatures trample or evasion at instant speed (e.g. Rogue's Passage, verified 2026-12-01: "{4}, {T}: Target creature can't be blocked this turn", $0.38). That would make the Heirloom line repeatable rather than a single two-card combination. It would also be a different deck.
 - A pod with few creatures, where a 10,000-power attacker rarely meets a blocker. That isn't the pod the audit described (go-wide is one of the threats).
