@@ -162,7 +162,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 3,
-      "price_usd": null,
+      "price_usd": "0.47",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/trc/485/arcane-signet?utm_source=api",
       "oracle_id": "0bc7f093-bef0-4f1a-852c-4b75ebf54838"
@@ -474,7 +474,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 13,
-      "price_usd": null,
+      "price_usd": "3.67",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/trc/496/lightning-greaves?utm_source=api",
       "oracle_id": "ca204b66-8d0c-431a-8d34-282f7c2d17da"
@@ -654,7 +654,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 11,
-      "price_usd": null,
+      "price_usd": "1.27",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/trc/429/swords-to-plowshares?utm_source=api",
       "oracle_id": "b1544f21-7e98-461b-aed5-e748b0168c52"
@@ -1474,8 +1474,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 63,
-      "price_usd": "1.84",
+      "edhrec_rank": 65,
+      "price_usd": "1.72",
       "all_parts": [
         {
           "name": "Elephant",
