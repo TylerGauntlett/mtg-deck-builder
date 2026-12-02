@@ -56,7 +56,8 @@
         "grid": "https://cards.scryfall.io/grid/front/6/3/63ba8eef-b834-4031-b0a1-0f8505d53813.webp?1783924799",
         "display": "https://cards.scryfall.io/display/front/6/3/63ba8eef-b834-4031-b0a1-0f8505d53813.webp?1783924799",
         "art": "https://cards.scryfall.io/art/front/6/3/63ba8eef-b834-4031-b0a1-0f8505d53813.webp?1783924799",
-        "crop": "https://cards.scryfall.io/crop/front/6/3/63ba8eef-b834-4031-b0a1-0f8505d53813.webp?1783924799"
+        "crop": "https://cards.scryfall.io/crop/front/6/3/63ba8eef-b834-4031-b0a1-0f8505d53813.webp?1783924799",
+        "jpeg": "https://cards.scryfall.io/normal/front/6/3/63ba8eef-b834-4031-b0a1-0f8505d53813.jpg?1783924799"
       }
     },
     {
@@ -87,7 +88,8 @@
         "grid": "https://cards.scryfall.io/grid/back/6/3/63ba8eef-b834-4031-b0a1-0f8505d53813.webp?1783924799",
         "display": "https://cards.scryfall.io/display/back/6/3/63ba8eef-b834-4031-b0a1-0f8505d53813.webp?1783924799",
         "art": "https://cards.scryfall.io/art/back/6/3/63ba8eef-b834-4031-b0a1-0f8505d53813.webp?1783924799",
-        "crop": "https://cards.scryfall.io/crop/back/6/3/63ba8eef-b834-4031-b0a1-0f8505d53813.webp?1783924799"
+        "crop": "https://cards.scryfall.io/crop/back/6/3/63ba8eef-b834-4031-b0a1-0f8505d53813.webp?1783924799",
+        "jpeg": "https://cards.scryfall.io/normal/back/6/3/63ba8eef-b834-4031-b0a1-0f8505d53813.jpg?1783924799"
       }
     }
   ],
@@ -178,19 +180,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 3581,
-  "penny_rank": 5662,
+  "edhrec_rank": 3695,
+  "penny_rank": 5941,
   "preview": {
     "source": "TCGplayer",
     "source_uri": "https://infinite.tcgplayer.com/article/EXCLUSIVE-Innistrad-Crimson-Vow-Preview-Card/899f2fba-f70d-4e9d-9667-a2f29d0e345f",
     "previewed_at": "2021-11-04"
   },
   "prices": {
-    "usd": "3.52",
-    "usd_foil": "4.50",
+    "usd": "3.24",
+    "usd_foil": "4.32",
     "usd_etched": null,
     "eur": "4.14",
-    "eur_foil": "4.74",
+    "eur_foil": "5.64",
     "tix": "0.02"
   },
   "related_uris": {

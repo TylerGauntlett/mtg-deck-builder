@@ -5,6 +5,7 @@
   "multiverse_ids": [
     640563
   ],
+  "resource_id": "E4C5F1EC621146FAB4581D06480836DF290CC5B46810E43A439DEB5FA62B6891",
   "mtgo_id": 118934,
   "tcgplayer_id": 525886,
   "cardmarket_id": 743619,
@@ -57,7 +58,7 @@
     "legacy": "legal",
     "pauper": "not_legal",
     "vintage": "legal",
-    "penny": "not_legal",
+    "penny": "legal",
     "commander": "legal",
     "oathbreaker": "legal",
     "standardbrawl": "not_legal",
@@ -111,13 +112,13 @@
   "textless": false,
   "booster": false,
   "story_spotlight": false,
-  "edhrec_rank": 983,
-  "penny_rank": 2185,
+  "edhrec_rank": 994,
+  "penny_rank": 2224,
   "prices": {
-    "usd": "2.50",
+    "usd": "2.51",
     "usd_foil": null,
     "usd_etched": null,
-    "eur": "1.92",
+    "eur": "1.57",
     "eur_foil": null,
     "tix": "0.18"
   },

@@ -1,12 +1,12 @@
 {
   "deck": "burnt_offerings",
   "source": "https://moxfield.com/decks/RSqiAX4Kx3iri1L_VjPkNg",
-  "moxfield_updated": "2026-12-02T04:16:33.933Z",
+  "moxfield_updated": "2026-12-02T04:35:12.753Z",
   "stats": {
     "cards": 100,
     "distinct": 90,
     "lands": 37,
-    "avg_mana_value_nonland": 4.17,
+    "avg_mana_value_nonland": 4.16,
     "type_counts": {
       "Creature": 40,
       "Land": 37,
@@ -17,10 +17,10 @@
     },
     "color_pips": {
       "G": 35,
-      "U": 20,
       "R": 19,
+      "U": 19,
       "B": 11,
-      "W": 8
+      "W": 9
     },
     "game_changers": []
   },
@@ -746,7 +746,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 5324,
-      "price_usd": "0.30",
+      "price_usd": "0.29",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/95/ingot-chewer?utm_source=api",
       "oracle_id": "127795e6-3f0e-4318-95ad-ccb1912580ac"
@@ -847,6 +847,52 @@
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/67/mulldrifter?utm_source=api",
       "oracle_id": "24d0f5e7-0d9e-4b76-900e-a7274e80312d"
+    },
+    {
+      "name": "Path to Exile",
+      "qty": 1,
+      "mana_cost": "{W}",
+      "cmc": 1.0,
+      "type_line": "Instant",
+      "layout": "normal",
+      "colors": [
+        "W"
+      ],
+      "color_identity": [
+        "W"
+      ],
+      "produced_mana": [],
+      "keywords": [],
+      "power": null,
+      "toughness": null,
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Path to Exile",
+          "mana_cost": "{W}",
+          "type_line": "Instant",
+          "oracle_text": "Exile target creature. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle.",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": [
+            "W"
+          ]
+        }
+      ],
+      "rarity": "uncommon",
+      "set": "trc",
+      "set_name": "Star Trek Commander",
+      "released_at": "2026-11-13",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 14,
+      "price_usd": "1.08",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/trc/425/path-to-exile?utm_source=api",
+      "oracle_id": "d683d985-9888-4d21-8b5f-69e69ce4a03b"
     },
     {
       "name": "Sandsteppe Citadel",
@@ -1471,7 +1517,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 22,
-      "price_usd": "1.14",
+      "price_usd": "1.28",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/msc/163/blasphemous-act?utm_source=api",
       "oracle_id": "7a2484a9-04fd-41a0-8224-610c1c07ed10"
@@ -1709,60 +1755,6 @@
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/trc/543/mystic-monastery?utm_source=api",
       "oracle_id": "834b8f71-9a45-42ae-9e99-e749fa6fb45e"
-    },
-    {
-      "name": "Reality Shift",
-      "qty": 1,
-      "mana_cost": "{1}{U}",
-      "cmc": 2.0,
-      "type_line": "Instant",
-      "layout": "normal",
-      "colors": [
-        "U"
-      ],
-      "color_identity": [
-        "U"
-      ],
-      "produced_mana": [],
-      "keywords": [
-        "Manifest"
-      ],
-      "power": null,
-      "toughness": null,
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Reality Shift",
-          "mana_cost": "{1}{U}",
-          "type_line": "Instant",
-          "oracle_text": "Exile target creature. Its controller manifests the top card of their library. (That player puts the top card of their library onto the battlefield face down as a 2/2 creature. If it's a creature card, it can be turned face up any time for its mana cost.)",
-          "power": null,
-          "toughness": null,
-          "loyalty": null,
-          "defense": null,
-          "colors": [
-            "U"
-          ]
-        }
-      ],
-      "rarity": "uncommon",
-      "set": "trc",
-      "set_name": "Star Trek Commander",
-      "released_at": "2026-11-13",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 287,
-      "price_usd": "0.22",
-      "all_parts": [
-        {
-          "name": "Manifest",
-          "component": "combo_piece",
-          "type_line": "Creature"
-        }
-      ],
-      "scryfall_uri": "https://scryfall.com/card/trc/442/reality-shift?utm_source=api",
-      "oracle_id": "70dc830e-d05b-4fc7-88dd-879e140b3fbf"
     },
     {
       "name": "Godless Shrine",
@@ -2250,8 +2242,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 1506,
-      "price_usd": "0.28",
+      "edhrec_rank": 1505,
+      "price_usd": "0.29",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/tdc/308/time-wipe?utm_source=api",
       "oracle_id": "36c78a5f-0148-4596-a346-f8e35037b694"
@@ -3656,7 +3648,7 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 7064,
+      "edhrec_rank": 7066,
       "price_usd": "0.30",
       "all_parts": [
         {
@@ -3710,7 +3702,7 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 5619,
+      "edhrec_rank": 5614,
       "price_usd": "0.30",
       "all_parts": [
         {
@@ -3764,8 +3756,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 5410,
-      "price_usd": "0.29",
+      "edhrec_rank": 5404,
+      "price_usd": "0.28",
       "all_parts": [
         {
           "name": "Copy",
@@ -4082,8 +4074,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 7857,
-      "price_usd": "2.99",
+      "edhrec_rank": 7855,
+      "price_usd": "3.25",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecl/252/wistfulness?utm_source=api",
       "oracle_id": "e5e8fce4-c97a-4ae4-9583-003c565e3bd6"
@@ -4539,8 +4531,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 2839,
-      "price_usd": "1.20",
+      "edhrec_rank": 2838,
+      "price_usd": "1.50",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecl/132/collective-inferno?utm_source=api",
       "oracle_id": "649e4969-71d4-434f-85b0-205ec2c6b24f"

@@ -43,6 +43,24 @@
     "B"
   ],
   "keywords": [],
+  "all_parts": [
+    {
+      "object": "related_card",
+      "id": "b5275d76-2947-4219-be21-614c7421614a",
+      "component": "combo_piece",
+      "name": "Blood Artist",
+      "type_line": "Creature — Vampire",
+      "uri": "https://api.scryfall.com/cards/b5275d76-2947-4219-be21-614c7421614a"
+    },
+    {
+      "object": "related_card",
+      "id": "b7c08707-9467-452c-96ee-2e9d3661dcb4",
+      "component": "combo_piece",
+      "name": "Sanguine Brushstroke",
+      "type_line": "Enchantment",
+      "uri": "https://api.scryfall.com/cards/b7c08707-9467-452c-96ee-2e9d3661dcb4"
+    }
+  ],
   "legalities": {
     "standard": "not_legal",
     "future": "not_legal",
@@ -108,13 +126,13 @@
   "textless": false,
   "booster": false,
   "story_spotlight": false,
-  "edhrec_rank": 144,
-  "penny_rank": 1222,
+  "edhrec_rank": 147,
+  "penny_rank": 1237,
   "prices": {
-    "usd": "3.17",
+    "usd": "3.47",
     "usd_foil": null,
     "usd_etched": null,
-    "eur": "2.96",
+    "eur": "3.02",
     "eur_foil": null,
     "tix": "0.06"
   },
