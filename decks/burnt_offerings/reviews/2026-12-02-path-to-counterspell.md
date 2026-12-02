@@ -32,3 +32,7 @@ Recommendation: **Path back in, Return of the Wildspeaker out, keep Counterspell
 ## Unsure
 
 - If games are rarely lost to a wipe or a bomb you couldn't touch, Counterspell's value drops, and keeping Return over it is defensible. How often you'd hold up UU is the deciding fact.
+
+## Revision (same day)
+
+Cut order changed: **Realmwalker first, Return of the Wildspeaker second.** Return's "+3/+3" mode was spared as a finisher in `2026-12-01-mind-into-matter-time-wipe-spitting-image.md`, and this review missed that. See `2026-12-02-wipe-count.md`.
