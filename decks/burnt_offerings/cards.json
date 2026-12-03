@@ -1,22 +1,22 @@
 {
   "deck": "burnt_offerings",
   "source": "https://moxfield.com/decks/RSqiAX4Kx3iri1L_VjPkNg",
-  "moxfield_updated": "2026-12-02T04:35:12.753Z",
+  "moxfield_updated": "2026-12-02T16:21:36.283Z",
   "stats": {
     "cards": 100,
     "distinct": 90,
     "lands": 37,
-    "avg_mana_value_nonland": 4.16,
+    "avg_mana_value_nonland": 4.17,
     "type_counts": {
-      "Creature": 40,
+      "Creature": 39,
       "Land": 37,
-      "Artifact": 6,
+      "Artifact": 7,
       "Instant": 6,
       "Enchantment": 6,
       "Sorcery": 5
     },
     "color_pips": {
-      "G": 35,
+      "G": 34,
       "R": 19,
       "U": 19,
       "B": 11,
@@ -504,7 +504,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 179,
-      "price_usd": "3.02",
+      "price_usd": "2.91",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/115/return-of-the-wildspeaker?utm_source=api",
       "oracle_id": "2b76f9e9-cd28-4eaf-8674-215c34263f96"
@@ -2778,54 +2778,6 @@
       "oracle_id": "a731e87b-8d99-4b64-8ee3-8e540d652366"
     },
     {
-      "name": "Realmwalker",
-      "qty": 1,
-      "mana_cost": "{2}{G}",
-      "cmc": 3.0,
-      "type_line": "Creature — Shapeshifter",
-      "layout": "normal",
-      "colors": [
-        "G"
-      ],
-      "color_identity": [
-        "G"
-      ],
-      "produced_mana": [],
-      "keywords": [
-        "Changeling"
-      ],
-      "power": "2",
-      "toughness": "3",
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Realmwalker",
-          "mana_cost": "{2}{G}",
-          "type_line": "Creature — Shapeshifter",
-          "oracle_text": "Changeling (This card is every creature type.)\nAs this creature enters, choose a creature type.\nYou may look at the top card of your library any time.\nYou may cast creature spells of the chosen type from the top of your library.",
-          "power": "2",
-          "toughness": "3",
-          "loyalty": null,
-          "defense": null,
-          "colors": [
-            "G"
-          ]
-        }
-      ],
-      "rarity": "rare",
-      "set": "ecc",
-      "set_name": "Lorwyn Eclipsed Commander",
-      "released_at": "2026-01-23",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 616,
-      "price_usd": "2.50",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/ecc/114/realmwalker?utm_source=api",
-      "oracle_id": "b81eaa2f-0554-41c6-bdf6-d1cb73b8f56f"
-    },
-    {
       "name": "Haunting Voyage",
       "qty": 1,
       "mana_cost": "{4}{B}{B}",
@@ -3979,6 +3931,46 @@
       ],
       "scryfall_uri": "https://scryfall.com/card/ecl/139/flamebraider?utm_source=api",
       "oracle_id": "c552bd73-ce75-40fd-9d80-9e90b6f45274"
+    },
+    {
+      "name": "Gathering Stone",
+      "qty": 1,
+      "mana_cost": "{4}",
+      "cmc": 4.0,
+      "type_line": "Artifact",
+      "layout": "normal",
+      "colors": [],
+      "color_identity": [],
+      "produced_mana": [],
+      "keywords": [],
+      "power": null,
+      "toughness": null,
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Gathering Stone",
+          "mana_cost": "{4}",
+          "type_line": "Artifact",
+          "oracle_text": "As this artifact enters, choose a creature type.\nSpells you cast of the chosen type cost {1} less to cast.\nWhen this artifact enters and at the beginning of your upkeep, look at the top card of your library. If it's a card of the chosen type, you may reveal it and put it into your hand. If you don't put the card into your hand, you may put it into your graveyard.",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": []
+        }
+      ],
+      "rarity": "uncommon",
+      "set": "ecl",
+      "set_name": "Lorwyn Eclipsed",
+      "released_at": "2026-01-23",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 2956,
+      "price_usd": "0.50",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/ecl/257/gathering-stone?utm_source=api",
+      "oracle_id": "9f6d6e90-7462-46e5-bf2f-725b4badc394"
     },
     {
       "name": "Omni-Changeling",
