@@ -32,3 +32,27 @@ Ruling: "the opponent will keep sacrificing permanents until they sacrifice a la
 ## Counter-proposal
 
 None. The Elemental-removal search (`t:elemental (o:"destroy target" or o:"exile target") o:enters`) shows the deck already runs the strong options. If spot removal ever gets a slot, the standing pointer is Infernal Grasp from `2026-12-02-ecl-four.md`.
+
+## Revision (2026-12-06, later): what "mass land denial" actually means
+
+The owner asked how mass land denial is defined. The official definition is in WotC's "Introducing Commander Brackets (beta)" article, 2025-02-11 (https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta). The 2025-04-22 update leaves it unchanged:
+
+> "These cards regularly destroy, exile, and bounce other lands, keep lands tapped, or change what mana is produced by four or more lands per player without replacing them."
+
+The article's examples are Armageddon, Ruination, Sunder, Winter Orb and Blood Moon. Its closing gloss is broader: "any cards and common game plans that mess with several of people's lands or the mana they produce should not be in your deck if you're seeking to play in Brackets 1–3."
+
+**Tyrant measured against that definition:**
+- **Each trigger takes exactly one land** from one targeted opponent, because the process stops at the first land sacrificed. Sacrifice isn't one of the listed verbs, but it's the same outcome as destroy.
+- **The threshold is four or more lands per player.**
+  - Base case through Ashling: 2 triggers, so at most 2 lands. **Not mass land denial.**
+  - With Yarok or Twinflame: 4 triggers. Spread across three opponents, that's still under the threshold for each of them. Aimed at one opponent, it's 4 lands from that player, which meets the threshold for that one player.
+  - With both doublers: up to 8 triggers.
+- **"Regularly" and intent.** The article says intent matters. Tyrant only reaches the threshold when you have a doubler out *and* choose to aim every trigger at one player.
+
+**Correction.** The original review said the Ashling + Yarok + Twinflame line is "mass land denial by repetition". That treated the worst case as the normal case. By the written definition, Tyrant is **not** a mass land denial card. It can be *played* as targeted land destruction on one player, and that's a choice you make in the game, not a deck-building violation. **The house-rule veto is withdrawn.**
+
+**The verdict stays NO, for the reasons that never depended on the veto.**
+- **The random pick.** About 0.75 nonland permanents and 1 land per trigger on a typical board. That's worse removal than the seven Elemental removal cards the deck already runs, which choose their own targets.
+- **No slot.** The four swaps from today's batch take every slot that can be cut.
+
+**What would change it:** if you want land pressure as a deliberate sub-plan, it becomes a taste call. But the "it's illegal for this bracket" argument doesn't hold.
