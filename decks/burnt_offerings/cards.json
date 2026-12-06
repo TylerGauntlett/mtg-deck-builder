@@ -1,7 +1,7 @@
 {
   "deck": "burnt_offerings",
   "source": "https://moxfield.com/decks/RSqiAX4Kx3iri1L_VjPkNg",
-  "moxfield_updated": "2026-12-06T16:05:26.66Z",
+  "moxfield_updated": "2026-12-06T16:29:09.223Z",
   "stats": {
     "cards": 100,
     "distinct": 90,
@@ -3779,8 +3779,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 5404,
-      "price_usd": "0.28",
+      "edhrec_rank": 5372,
+      "price_usd": "0.30",
       "all_parts": [
         {
           "name": "Copy",
@@ -4234,8 +4234,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 2838,
-      "price_usd": "1.50",
+      "edhrec_rank": 2811,
+      "price_usd": "1.48",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecl/132/collective-inferno?utm_source=api",
       "oracle_id": "649e4969-71d4-434f-85b0-205ec2c6b24f"
@@ -4283,7 +4283,7 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 9577,
+      "edhrec_rank": 9538,
       "price_usd": "0.16",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecl/120/shimmercreep?utm_source=api",
