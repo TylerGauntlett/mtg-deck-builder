@@ -1,7 +1,7 @@
 {
   "deck": "burnt_offerings",
   "source": "https://moxfield.com/decks/RSqiAX4Kx3iri1L_VjPkNg",
-  "moxfield_updated": "2026-12-02T16:21:36.283Z",
+  "moxfield_updated": "2026-12-06T13:28:54.14Z",
   "stats": {
     "cards": 100,
     "distinct": 90,
@@ -504,7 +504,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 179,
-      "price_usd": "2.91",
+      "price_usd": "2.76",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/115/return-of-the-wildspeaker?utm_source=api",
       "oracle_id": "2b76f9e9-cd28-4eaf-8674-215c34263f96"
@@ -1470,8 +1470,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 2400,
-      "price_usd": "0.36",
+      "edhrec_rank": 2394,
+      "price_usd": "0.39",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/136/yarok-the-desecrated?utm_source=api",
       "oracle_id": "95b53836-18aa-451a-992d-2a111deeeab2"
@@ -4214,8 +4214,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 4983,
-      "price_usd": "0.22",
+      "edhrec_rank": 4964,
+      "price_usd": "0.28",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecl/248/twinflame-travelers?utm_source=api",
       "oracle_id": "341cf69a-246c-4eb5-910c-18c13a4c3dce"
