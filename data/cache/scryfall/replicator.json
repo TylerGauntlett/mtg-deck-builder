@@ -5,6 +5,7 @@
   "multiverse_ids": [],
   "resource_id": "959ACC1CE2F4C7F8C37F3D78ED65BF4609D7AC18E0733F2581FB8EF95CDEAF50",
   "mtgo_id": 158674,
+  "arena_id": 106844,
   "tcgplayer_id": 725038,
   "cardmarket_id": 918580,
   "name": "Replicator",
@@ -128,13 +129,13 @@
   "promo_types": [
     "universesbeyond"
   ],
-  "edhrec_rank": 17394,
+  "edhrec_rank": 16385,
   "prices": {
-    "usd": "1.60",
-    "usd_foil": "1.64",
+    "usd": "1.18",
+    "usd_foil": "1.63",
     "usd_etched": null,
-    "eur": "0.66",
-    "eur_foil": "0.85",
+    "eur": "0.81",
+    "eur_foil": "1.12",
     "tix": "0.02"
   },
   "related_uris": {
