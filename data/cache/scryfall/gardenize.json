@@ -5,6 +5,7 @@
   "multiverse_ids": [],
   "resource_id": "468CEDE67082EDB73077874C59155F80E29596851687F23BDE9CC1DEB2B1F7BB",
   "mtgo_id": 155912,
+  "arena_id": 106337,
   "tcgplayer_id": 717888,
   "cardmarket_id": 909958,
   "name": "Gardenize",
@@ -115,13 +116,13 @@
   "textless": false,
   "booster": false,
   "story_spotlight": false,
-  "edhrec_rank": 9492,
+  "edhrec_rank": 9146,
   "prices": {
-    "usd": "1.06",
-    "usd_foil": "1.06",
+    "usd": "0.95",
+    "usd_foil": "1.23",
     "usd_etched": null,
-    "eur": "0.57",
-    "eur_foil": "0.73",
+    "eur": "0.62",
+    "eur_foil": "0.64",
     "tix": "0.01"
   },
   "related_uris": {
