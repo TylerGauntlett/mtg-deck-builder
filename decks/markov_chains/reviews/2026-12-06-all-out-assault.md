@@ -7,7 +7,7 @@
 - EDHREC: 2,478 of 46,328 Edgar Markov decks (**5.3%**).
 - Commander Spellbook: baseline 2 combos, **0** new, 4 near (see Bracket fit).
 
-## Verdict: NO
+## Verdict: ADD, cutting Shared Animosity (revised; see Addendum 1. The original verdict was NO)
 
 It's three effects stapled together: an anthem, team deathtouch and a one-shot extra combat. The deck already has the anthem five times over and the alpha-strike turn in Akroma's Will. Team deathtouch is the only new part, and it doesn't fix how this deck loses. The closest cut, Shared Animosity, does the attack job better for 3 mana.
 
@@ -89,3 +89,59 @@ New facts that **would** reopen it:
 - `edhrec.py card "All-Out Assault" --deck markov_chains`: Edgar Markov 2,478/46,328 (5.3%).
 - `combos.py markov_chains --add "All-Out Assault" --near`: baseline 2, 0 new, 4 near.
 - Attack-trigger, deathtouch, 5+ MV and red-source counts: scans of `decks/markov_chains/cards.json` after today's sync.
+
+## Addendum 1: deterrence (revised verdict: ADD, cut Shared Animosity)
+
+**The user's point:** team deathtouch deters attacks, even with only a couple of tokens out.
+
+This is a new way of judging the card, and it holds up. The original review treated deathtouch as a **combat trade**, something that matters only after an opponent has already attacked. It never treated deathtouch as **target selection**. In a 4-player pod, an opponent picks who to attack. A board where every untapped 1/1 kills whatever it blocks is the worst target at the table, so the attack goes to someone else. Nothing has to die for that to work, and it works from the turn the enchantment lands.
+
+**I also withdraw one claim.** Point 2 said "every review since the 10-02 shape review has pointed at wipe resilience and card flow." That came from memory, and a grep of the shape review doesn't support it. It is not evidence, and point 2 doesn't stand.
+
+### Re-run on the deterrence axis
+
+**Existing defence against attacks (effect × frequency × duration):**
+- **Ghostly Prison**: a {2} tax per attacker, every turn, always on. It deters wide boards, but one large threat pays the tax easily.
+- **Vault of the Archangel**: team deathtouch and lifelink until end of turn, `{2}{W}{B}` and a tap per use. You have to hold the mana up through an opponent's turn, which this deck rarely does, and a hidden trick only deters opponents who know about it.
+- **Grave Pact**: punishes them after a creature dies. It doesn't stop the attack.
+
+So the deck has nothing that is always on, free once it's down, and visible that stops a few large attackers. Assault covers the gap Ghostly Prison leaves: one or two big threats.
+
+**Why defence matters more here than I credited:** this deck pays a lot of life by design. From `cards.md`:
+- Necropotence (pay 1 life per card)
+- Black Market Connections (lose 1–3 life a turn)
+- three Talismans, Battlefield Forge, Caves of Koilos and Sulfurous Springs (1 damage per coloured tap)
+- three shocklands
+- War Room (pay 3 life)
+- Voldaren Estate (pay 1 life)
+- Malakir Rebirth (lose 2) and Anguished Unmaking (lose 3)
+
+Every point of combat damage that goes elsewhere is life the deck can spend on cards and mana.
+
+**Limits, stated honestly:**
+- Only **untapped** creatures deter. Anything that attacked on your turn stays tapped through the opponents' turns, which pulls against the aggro plan. The card helps on its cast turn: the trigger *"When you next attack this turn, untap each creature you control"* untaps your team, and you can choose not to attack in the extra combat. That gives you one turn of attacking and still holding up deathtouch blockers.
+- It doesn't stop flyers (most tokens can't block them), menace needs two blockers, and trample still gets damage through.
+- After a creature wipe, it deters nothing until the board is rebuilt.
+
+### Against the cut, re-scored
+
+The marginal-impact test asks whether a card changes the games you lose.
+- **Shared Animosity**: *"Whenever a creature you control attacks, it gets +1/+0 … for each other attacking creature that shares a creature type."* It only scores on a wide swing, which means a board you are already ahead with. It does nothing while you're behind or at parity.
+- **All-Out Assault**: does less on the winning turn (+1/+1 against +5/+0 across six attackers). But it works when you're behind or at parity, which is where Animosity is blank. It also gives an extra combat once.
+
+Akroma's Will, the five anthems and Edgar's counters still cover the winning swing without Animosity. Cutting Animosity costs the most redundant part of the deck's deepest category. Adding Assault fills a gap the deck had no always-on card for.
+
+**Cost of the swap:**
+- Mana value 3 → 5. The deck's non-land average goes up by about 0.03.
+- Red pips stay at 4 (both cards have one `{R}`), and the swap adds one `{W}` and one `{B}`.
+- Both are non-Vampire enchantments, so you lose no eminence tokens.
+- The combo watch item stands: don't add Leonin Relic-Warder alongside this.
+
+**Runners-up for the cut, and why they stay:**
+- Stromkirk Captain: team first strike, which with deathtouch becomes a defensive edge too.
+- Captivating Vampire: steals a creature.
+- Legion Lieutenant: the cheapest anthem, and it brings an eminence token.
+
+**What would send it back to NO:** your games show you're rarely the player being attacked, or the damage that gets through is mostly flyers and trample. Then deterrence is solving a problem you don't have.
+
+Price is unchanged: $3.82, fetched 2026-12-06 19:12 UTC. The verdict doesn't rest on price.
