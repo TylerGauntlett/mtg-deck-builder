@@ -30,3 +30,24 @@
 ## What would change this
 
 If your pod keeps beating you with fliers (Dragons, Angels, Faeries, flying tokens), it's worth revisiting. Even then, compare it with Fury, which already handles small creatures one-sidedly.
+
+## Revision: Cloudthresher as reach ("12 damage for 4 mana")
+
+The user's point: through Ashling, Cloudthresher deals 2 damage twice to each opponent, which is 12 damage across the table for {4}. That's an axis the first pass didn't score: **damage to players as reach**, not as a sweeper.
+
+**The arithmetic holds,** with two corrections:
+- It's **4 damage to each of three opponents**, spread out, not 12 to one player. In a 40-life format, that's a tenth of each player's starting life.
+- "Each player" includes you, so **you take 4 too.** It's 12 out and 4 in. Collective Inferno (choose Elemental: "Double all damage that sources you control of the chosen type would deal") doubles the damage you take as well, so it's 24 out and 8 in. Yarok and Twinflame both add triggers (3 per enters event, 6 in total), which makes it 12 to each opponent and **12 to you**.
+
+**Rescored on the reach axis, it loses to a card already in the deck.** Shimmercreep: "each opponent loses X life and you gain X life, where X is the number of colors among permanents you control."
+
+| Evoked through Ashling ({4}) | Cloudthresher | Shimmercreep |
+|---|---|---|
+| Per trigger, each opponent | 2 damage | X life loss: at least 2 (Ashling's red plus Shimmercreep's own black), up to 5 |
+| You | **lose** 2 | **gain** X |
+| Your fliers | take 2 each (Twinflame dies) | unaffected |
+| Gets around damage prevention | no | yes (life loss) |
+
+Shimmercreep is at least as good on every trigger, one-sided, and it already has the slot. Cloudthresher would be a weaker second copy of that reach.
+
+**Verdict: still NO.** This is the reach axis, scored properly, not a hold on the old reasoning. If the deck wanted more of this effect, the next card should be another Elemental with a vivid or drain trigger, not a symmetric damage trigger.
