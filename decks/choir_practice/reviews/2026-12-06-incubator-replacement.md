@@ -94,3 +94,18 @@ The 2026-10-02 shape review called mana **over-supplied** with 9 rocks/reducers.
 | Out | In |
 |---|---|
 | Urza's Incubator (to Burnt Offerings) | Smile at Death |
+
+## Revision (same day): Herald of War instead of Smile at Death?
+
+The user owns Herald of War and asked whether it should fill the slot instead. Price is not a factor either way (Scryfall $1.83, fetched 2026-12-06 17:27 UTC).
+
+Text: `{3}{W}{W}` 3/3 Angel, flying. "Whenever this creature attacks, put a +1/+1 counter on it. Angel spells and Human spells you cast cost {1} less to cast for each +1/+1 counter on this creature."
+
+**What's new since its three rejections (10-02, 10-28, 11-08):** each one rested partly on "the reducer category is already deep", and that list included Urza's Incubator. Without Incubator, the reducers are Starnheim Aspirant (−2), Herald's Horn (−1), Pearl Medallion (−1) and Giada's mana. That part of the case against it is genuinely weaker now. It is also a like-for-like replacement for Incubator's role, which Smile is not.
+
+**What hasn't changed:**
+- **Timing.** Incubator discounted every Angel from turn 3. Herald is a 5-drop, so its discount starts on turn 5 or later, after most of the curve is cast. With Giada plus two Angels it enters with 3 counters, so it can discount a lot at once, but only for whatever is left in hand.
+- **It dies to removal.** A 5-mana creature whose value depends on surviving. The 10-28 review already said being targeted makes it worse, not better. Smile does the most in exactly the games where your creatures die.
+- **Smile fills the thinner gap.** Recursion is 1 card (Emeria, the Sky Ruin). Reducers drop to 3 plus Giada, which is still more than Ashling-style decks run, with 37 lands and Land Tax.
+
+**Verdict: Smile at Death keeps the slot. Herald of War: NO for now**, but this NO is narrower than before. If the goldfish check above comes back with 5–8 drops getting stuck in hand, Herald of War is the first card to re-review, cutting Kindred Judgment (7-mana, symmetric apart from the chosen type, and the finisher slot named on 12-01).
