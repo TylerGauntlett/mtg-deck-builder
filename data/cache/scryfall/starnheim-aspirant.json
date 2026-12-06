@@ -114,17 +114,17 @@
   "promo_types": [
     "themepack"
   ],
-  "edhrec_rank": 2957,
+  "edhrec_rank": 2921,
   "preview": {
     "source": "Wizards of the Coast",
     "source_uri": "https://magic.wizards.com/en/articles/archive/card-preview/set-and-theme-booster-additional-cards-kaldheim-2020-12-16",
     "previewed_at": "2020-12-16"
   },
   "prices": {
-    "usd": "8.09",
+    "usd": "3.04",
     "usd_foil": null,
     "usd_etched": null,
-    "eur": "5.90",
+    "eur": "6.46",
     "eur_foil": null,
     "tix": "0.03"
   },

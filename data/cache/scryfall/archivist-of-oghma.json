@@ -5,6 +5,7 @@
   "multiverse_ids": [
     562887
   ],
+  "resource_id": "4E7E47EE595ABDC999659B941BA3A35ACB35612CBABB797AA81D5D6A6D332E66",
   "mtgo_id": 99996,
   "tcgplayer_id": 272914,
   "cardmarket_id": 660706,
@@ -28,7 +29,8 @@
     "grid": "https://cards.scryfall.io/grid/front/f/6/f6589e02-8c84-4069-88d1-ebcc8520cae1.webp?1783922823",
     "display": "https://cards.scryfall.io/display/front/f/6/f6589e02-8c84-4069-88d1-ebcc8520cae1.webp?1783922823",
     "art": "https://cards.scryfall.io/art/front/f/6/f6589e02-8c84-4069-88d1-ebcc8520cae1.webp?1783922823",
-    "crop": "https://cards.scryfall.io/crop/front/f/6/f6589e02-8c84-4069-88d1-ebcc8520cae1.webp?1783922823"
+    "crop": "https://cards.scryfall.io/crop/front/f/6/f6589e02-8c84-4069-88d1-ebcc8520cae1.webp?1783922823",
+    "jpeg": "https://cards.scryfall.io/normal/front/f/6/f6589e02-8c84-4069-88d1-ebcc8520cae1.jpg?1783922823"
   },
   "mana_cost": "{1}{W}",
   "cmc": 2.0,
@@ -112,19 +114,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 694,
+  "edhrec_rank": 709,
   "preview": {
     "source": "Magic Noobz",
     "source_uri": "https://www.youtube.com/watch?v=hXX5Ycmr0WQ",
     "previewed_at": "2022-05-20"
   },
   "prices": {
-    "usd": "6.39",
-    "usd_foil": "7.89",
+    "usd": "6.36",
+    "usd_foil": "6.64",
     "usd_etched": null,
-    "eur": "7.49",
-    "eur_foil": "10.17",
-    "tix": "11.71"
+    "eur": "8.03",
+    "eur_foil": "8.70",
+    "tix": "11.56"
   },
   "related_uris": {
     "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=562887&printed=false",
