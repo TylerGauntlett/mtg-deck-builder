@@ -12,10 +12,10 @@
   "meta": "4-player casual pods. The same 3 opponents rotate between 10+ different decks game to game, so cards are judged on general usefulness across unknown decks -- NOT tuned against specific opponents. Do not carry forward any fixed description of what the pod plays.",
   "constraints": [
     "No Game Changers (bracket 2).",
-    "No mass land denial, no two-card infinite combos (bracket 2)."
+    "No mass land denial, no two-card infinite combos (bracket 2). Infinite combos of three or more cards are acceptable (owner, 2026-12-06)."
   ],
   "preferences": [
     "Prefer on-theme Elemental cards, especially evoke or enters/sacrifice-trigger Elementals that Ashling copies."
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-06"
 }

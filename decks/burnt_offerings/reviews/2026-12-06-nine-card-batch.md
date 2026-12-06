@@ -145,3 +145,35 @@ Re-examined. With Incubator its evoke costs {2}, which makes the land-destructio
 | Time Wipe | Promise of Loyalty |
 
 100 cards. 36 lands + 3 MDFC. Bracket 2 by the written rules, with the speed warning in the shape review. Apply on Moxfield; the next sync picks it up.
+
+---
+
+## Revision (same day): Molten Echoes moves to ADD, cut Replicator
+
+**What changed.** The owner pointed out that the bracket system bans only two-card infinites. Three-card infinites are acceptable, and some precons ship with them. That matches `meta.json`'s written rule, which is now updated to say so explicitly. The NO above rested on the *spirit* of "precon level", not on any rule, and the owner has settled that question. The combo is no longer a veto. It is now the card's **upside**: a second, deterministic win line (Horde of Notions + Jegantha + Molten Echoes, with Omnath, Locus of Rage or Risen Reef as the outlet). That line doesn't depend on keeping tokens or on combat.
+
+**Re-run on the remaining objection (shape).** Molten Echoes would be a 12th amplifier, so it needs to replace one, not add to the count. The condition stated above named the cut: **Replicator**.
+
+| | Molten Echoes | Replicator |
+|---|---|---|
+| Extra enters triggers | one for every nontoken Elemental that enters, with no activation cost. Covers evoke, hard casts, Living Death, Haunting Voyage, Horde, Muldrotha, Celestial Reunion and Descendants' Fury | one per turn, {2} + tap, tokens only |
+| Copies last | until end step (exiled, which isn't a sacrifice, so no Ashling chain) | **permanent** |
+| Doubled by Yarok | yes (2 copies per entry) | yes (a token entering) |
+| Win line | completes the Horde/Jegantha infinite | none |
+
+Replicator's one edge is that its copies are permanent. Living Death (added above) now gives the deck a better way to end up with a lasting board. On every other row, Echoes does more for less.
+
+**Unchanged:** Panharmonicon is still NO. The combo point doesn't affect it, and with Echoes in it would be a 13th amplifier or would need a cut. Tyrant is still NO: its problem is the land-denial rule, not combos.
+
+**Combo check, re-run with all four adds:** Commander Spellbook finds exactly 1 new combo (339-677-2506, the Echoes line) and no two-card combos. Urza's Incubator's four-card near-misses (Catalyst Elemental, Dark Ritual) are now information, not a veto.
+
+### Net change (revised)
+
+| Out | In |
+|---|---|
+| Fellwar Stone | Urza's Incubator |
+| Primal Beyond | Living Death |
+| Time Wipe | Promise of Loyalty |
+| Replicator | Molten Echoes ($5.85, fetched 2026-12-06 16:31 UTC) |
+
+Still 100 cards, 36 lands + 3 MDFC. Amplifiers stay at 11. Molten Echoes adds {R}{R}, and the deck has 18 red land sources.
