@@ -64,3 +64,25 @@ No counter-proposal. Repeating enters triggers isn't a gap: Ashling, Yarok, Twin
 ## Speed check
 
 Neither verdict depends on the "how fast do games end" premise. Sunderflock is an ADD on cost and effect. Kindle is a NO on redundancy and rate.
+
+## Revision (same day): Kindle the Inner Flame aimed at Ashling's token
+
+The user's line: evoke an Elemental, then cast Kindle on Ashling's hasty token copy.
+
+**What this corrects.** The first pass said Kindle needs "something that already stuck on the battlefield", and that evoked Elementals don't stick. That was wrong. Ashling's token stays until "the beginning of your next end step", so after any evoke there is a target in the same main phase. The Kindle ruling says a copy of a token "copies the original characteristics of that token as stated by the effect that created that token", so the new token is the full card and its enters trigger fires. The line works: **original, Ashling token, Kindle token = 3 enters triggers**, and the flashback ({1}{R}, behold three; both tokens count) gives a fourth. The "dead on an empty board" argument is much weaker than written.
+
+**One step in the proposed chain doesn't happen.** When Kindle's token is sacrificed at end step, Ashling does **not** make another copy. Ashling only triggers on "a **nontoken** Elemental", and the Ashling token itself is a token too. The chain stops at the Kindle token.
+
+**Why the verdict stays NO.** The deck already runs a card that does exactly this, and does it better: **Replicator**. "{2}, {T}: Create a tapped token that's a copy of target token you control." Its ruling: "If the target token had any 'When [this token] enters' abilities, the new token also has those abilities, and they'll trigger when it's created." That's the reason it was added on 11-30 (`2026-11-30-forty-card-batch.md`).
+
+| | Kindle the Inner Flame | Replicator |
+|---|---|---|
+| Cost per extra enters trigger | {3}{R}, then {1}{R} once | {2}, every turn |
+| How long the copy lasts | sacrificed at end step | **permanent** (Ashling's end-step sacrifice isn't copied) |
+| Uses | 2 | unlimited |
+| Copy arrives | untapped, with haste | tapped |
+| Targets | any creature you control | tokens only |
+
+**Omni-Changeling** can also enter as a permanent copy of Ashling's token ("a copy of any creature on the battlefield"). That makes Kindle the third way to copy the token, and the weakest at the main job. What Kindle does that Replicator doesn't (an untapped hasty copy, copying nontoken creatures) is real but small. No slot is open after Sunderflock takes Return of the Wildspeaker.
+
+**Verdict: still NO**, now because of Replicator, not for lack of a target.
