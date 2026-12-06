@@ -5,6 +5,7 @@
   "multiverse_ids": [
     642143
   ],
+  "resource_id": "BFED7CB03201662632476293B5077BBBDE2F849EF77A5301E2BADBA8EA1265BB",
   "mtgo_id": 119208,
   "tcgplayer_id": 525709,
   "cardmarket_id": 743442,
@@ -117,19 +118,19 @@
   "textless": false,
   "booster": false,
   "story_spotlight": false,
-  "edhrec_rank": 2918,
-  "penny_rank": 10330,
+  "edhrec_rank": 2963,
+  "penny_rank": 10412,
   "preview": {
     "source": "The Command Zone",
     "source_uri": "https://www.youtube.com/watch?v=MTbT-2xYfAU",
     "previewed_at": "2023-11-01"
   },
   "prices": {
-    "usd": "7.07",
-    "usd_foil": "0.80",
+    "usd": "5.25",
+    "usd_foil": "1.03",
     "usd_etched": null,
-    "eur": "1.53",
-    "eur_foil": "1.48",
+    "eur": "2.18",
+    "eur_foil": "1.68",
     "tix": null
   },
   "related_uris": {

@@ -78,8 +78,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 3176,
-      "price_usd": "43.42",
+      "edhrec_rank": 3206,
+      "price_usd": "41.42",
       "all_parts": [
         {
           "name": "Vampire",
@@ -412,8 +412,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 607,
-      "price_usd": "2.89",
+      "edhrec_rank": 600,
+      "price_usd": "3.08",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/mh1/81/carrion-feeder?utm_source=api",
       "oracle_id": "a1cc5e37-b09a-4b7f-afd5-77c1c35aa425"
@@ -500,8 +500,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 153,
-      "price_usd": "1.58",
+      "edhrec_rank": 156,
+      "price_usd": "2.00",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/trc/493/heralds-horn?utm_source=api",
       "oracle_id": "c02c5547-b9c9-4b2d-9d12-e87bfba8f2d2"
@@ -589,9 +589,9 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 39,
-      "price_usd": null,
+      "price_usd": "4.35",
       "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/trc/354/skullclamp?utm_source=api",
+      "scryfall_uri": "https://scryfall.com/card/trc/498/skullclamp?utm_source=api",
       "oracle_id": "65986c1b-8e51-4604-b685-d82fa7d1263a"
     },
     {
@@ -1920,8 +1920,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 3030,
-      "price_usd": "1.62",
+      "edhrec_rank": 3111,
+      "price_usd": "1.45",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/voc/157/stromkirk-captain?utm_source=api",
       "oracle_id": "599c3fd6-3309-4b5d-adec-9c4062848ad5"
@@ -2011,8 +2011,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 2488,
-      "price_usd": "3.42",
+      "edhrec_rank": 2496,
+      "price_usd": "2.92",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/inr/100/captivating-vampire?utm_source=api",
       "oracle_id": "acd382ee-94fb-4a29-b14e-c2a3c6dde7e0"
@@ -2152,8 +2152,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 1863,
-      "price_usd": "2.16",
+      "edhrec_rank": 1921,
+      "price_usd": "3.00",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/lcc/189/cordial-vampire?utm_source=api",
       "oracle_id": "d61fb9e8-d05a-481a-a90f-5def300c9abb"
@@ -2483,8 +2483,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 5293,
-      "price_usd": "2.45",
+      "edhrec_rank": 5386,
+      "price_usd": "2.44",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/voc/118/anowon-the-ruin-sage?utm_source=api",
       "oracle_id": "0c201f79-9eca-48c8-88ba-a20fa6918a07"
@@ -2690,8 +2690,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 3045,
-      "price_usd": "0.34",
+      "edhrec_rank": 3156,
+      "price_usd": "0.50",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/lcc/275/legion-lieutenant?utm_source=api",
       "oracle_id": "5fa1b2f0-3ba4-49db-9cb5-b6130e4c255e"
@@ -3154,8 +3154,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 2484,
-      "price_usd": "0.27",
+      "edhrec_rank": 2554,
+      "price_usd": "0.37",
       "all_parts": [
         {
           "name": "Blood",

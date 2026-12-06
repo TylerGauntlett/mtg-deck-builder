@@ -113,18 +113,18 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 7781,
+  "edhrec_rank": 7858,
   "preview": {
     "source": "Wizards of the Coast",
     "source_uri": "",
     "previewed_at": "2024-10-28"
   },
   "prices": {
-    "usd": "0.26",
-    "usd_foil": "0.31",
+    "usd": "0.30",
+    "usd_foil": "0.32",
     "usd_etched": null,
-    "eur": "0.22",
-    "eur_foil": "0.17",
+    "eur": "0.18",
+    "eur_foil": "0.25",
     "tix": "0.03"
   },
   "related_uris": {
