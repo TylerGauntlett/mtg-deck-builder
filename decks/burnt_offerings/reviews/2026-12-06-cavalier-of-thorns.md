@@ -15,7 +15,7 @@
 ## Why it stays
 
 - **Through Ashling it triggers twice.** Evoke it for {4}. Its enters trigger puts a land onto the battlefield and mills the rest of the five cards. It's sacrificed, so its dies trigger can set up a card on top of your library. Ashling's hasty copy then does the enters trigger again (another land, more cards milled). The copy's own dies trigger does nothing: a token stops existing once it leaves the battlefield, so "you may exile it. If you do…" can't be paid. In total that's **up to 2 lands, about 8 cards milled and 1 card set up on top**, all for {4}. The evoke also skips its {G}{G}{G} pips.
-- **It's one of the last land-ramp cards.** Cultivate and Kodama's Reach are out (`2026-12-01-anguish-echo-meek-inferno.md` named this risk). Land ramp now comes from Cavalier, Risen Reef and Celestial Reunion. Gilt-Leaf Alchemist is in the list now, but this review didn't evaluate it. `2026-12-06-zendikars-roil.md` named Cavalier and Risen Reef as the deck's only extra land drops, and that's why landfall payoffs were judged thin. Cutting Cavalier would make that worse.
+- **It's one of the last land-ramp cards.** Cultivate and Kodama's Reach are out (`2026-12-01-anguish-echo-meek-inferno.md` named this risk). Land ramp now comes from Cavalier, Risen Reef and Celestial Reunion. `2026-12-06-zendikars-roil.md` named Cavalier and Risen Reef as the deck's only extra land drops, and that's why landfall payoffs were judged thin. Cutting Cavalier would make that worse.
 - **The milled cards fuel the graveyard plan.** Horde of Notions, Muldrotha, Haunting Voyage, Greenwarden of Murasa, Graveshifter and Bala Ged Recovery all get value from Elementals in the graveyard.
 - **The community agrees.** 67% of Ashling decks run it.
 
