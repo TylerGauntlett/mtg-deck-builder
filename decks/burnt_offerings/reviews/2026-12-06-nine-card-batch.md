@@ -177,3 +177,33 @@ Replicator's one edge is that its copies are permanent. Living Death (added abov
 | Replicator | Molten Echoes ($5.85, fetched 2026-12-06 16:31 UTC) |
 
 Still 100 cards, 36 lands + 3 MDFC. Amplifiers stay at 11. Molten Echoes adds {R}{R}, and the deck has 18 red land sources.
+
+---
+
+## Revision 2 (same day): Replicator stays; Molten Echoes cuts Descendants' Fury
+
+**The owner's point.** Replicator ({2}, {T}: "Create a tapped token that's a copy of target token you control") turns an Ashling token into a permanent one for {2}, where Ashling's keep cost is {W}{U}{B}{R}{G}. **This holds, and my first revision answered it badly.**
+- Replicator's ruling (fetched 2026-12-06 17:02 UTC): the copy takes "the original characteristics of the target token as stated by the effect that created it". Ashling's "gains haste" and end-step sacrifice aren't characteristics, so the copy has neither and stays. Molten Echoes' "gains haste" and "Exile it" work the same way.
+- The ruling also says the copy's "When [this token] enters" abilities trigger. So each activation is a permanent body *and* another enters trigger.
+- Limits: once per turn (it taps), the copy enters tapped, and the copy is a token, so Ashling won't copy it when it dies.
+
+**Where the first revision went wrong.** It said "Living Death now gives the deck a better way to end up with a lasting board". Living Death is a one-shot 5-mana sorcery. Replicator works every turn for {2}. They aren't substitutes. Replicator was kept over Kindle on this same "permanent, every turn" reason, and I dropped that reason without answering it.
+
+**Echoes and Replicator work together, they don't compete.** Molten Echoes makes extra hasty tokens that are exiled at end step, and every one of them is a Replicator target. The combo (Horde + Jegantha + Echoes) doesn't involve Replicator at all.
+
+**New cut for Molten Echoes: Descendants' Fury.** This keeps amplifiers at 11, as the shape requires.
+- Fury was defended on 11-30 because it turns a token about to die into a permanent Elemental from the library. That's "about 5 mana of permanent body per turn, with no WUBRG keep cost."
+- Replicator now does that job more reliably. It needs no combat damage to a player, gets past blockers, and gives a chosen copy instead of a random hit, for {2}. That answers the reason Fury was kept, rather than ignoring it.
+- What you lose: Fury's hit comes untapped and from the library, so it's card advantage. Replicator's copy comes tapped and only duplicates what's already on the battlefield.
+- Runner-up cut: Ingot Chewer. Artifact and enchantment answers would drop from 4 to 3 (Foundation Breaker, Wistfulness, Titan of Industry), and each one is doubled by Ashling.
+
+### Net change (revision 2)
+
+| Out | In |
+|---|---|
+| Fellwar Stone | Urza's Incubator |
+| Primal Beyond | Living Death |
+| Time Wipe | Promise of Loyalty |
+| Descendants' Fury | Molten Echoes |
+
+100 cards, 36 lands + 3 MDFC. Amplifiers stay at 11.
