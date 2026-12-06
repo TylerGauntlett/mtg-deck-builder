@@ -1312,7 +1312,7 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 5112,
+      "edhrec_rank": 5101,
       "price_usd": "0.32",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/100/cavalier-of-thorns?utm_source=api",
@@ -1366,8 +1366,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 3534,
-      "price_usd": "0.33",
+      "edhrec_rank": 3528,
+      "price_usd": "0.38",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/130/omnath-locus-of-the-roil?utm_source=api",
       "oracle_id": "ffd34151-457a-4a93-82db-24b18319a06b"
@@ -1415,8 +1415,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 2181,
-      "price_usd": "0.30",
+      "edhrec_rank": 2183,
+      "price_usd": "0.32",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/132/risen-reef?utm_source=api",
       "oracle_id": "2ae71e86-4400-4a30-9077-4d57a43e7395"
@@ -1470,8 +1470,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 2394,
-      "price_usd": "0.39",
+      "edhrec_rank": 2391,
+      "price_usd": "0.41",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/136/yarok-the-desecrated?utm_source=api",
       "oracle_id": "95b53836-18aa-451a-992d-2a111deeeab2"
@@ -1890,8 +1890,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 289,
-      "price_usd": "0.43",
+      "edhrec_rank": 305,
+      "price_usd": "0.59",
       "all_parts": [
         {
           "name": "Plant",
@@ -2041,8 +2041,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 937,
-      "price_usd": "0.38",
+      "edhrec_rank": 934,
+      "price_usd": "0.42",
       "all_parts": [
         {
           "name": "Elemental",
@@ -3215,7 +3215,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 4544,
-      "price_usd": "0.30",
+      "price_usd": "0.31",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/93/descendants-fury?utm_source=api",
       "oracle_id": "97079964-7a2e-42c5-ad4a-9015c18a1e97"
@@ -4214,8 +4214,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 4964,
-      "price_usd": "0.28",
+      "edhrec_rank": 4956,
+      "price_usd": "0.27",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecl/248/twinflame-travelers?utm_source=api",
       "oracle_id": "341cf69a-246c-4eb5-910c-18c13a4c3dce"
