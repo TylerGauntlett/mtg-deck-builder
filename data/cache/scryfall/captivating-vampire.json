@@ -28,7 +28,8 @@
     "grid": "https://cards.scryfall.io/grid/front/0/f/0f87aadf-7638-4691-b5a5-86f928e98462.webp?1783908149",
     "display": "https://cards.scryfall.io/display/front/0/f/0f87aadf-7638-4691-b5a5-86f928e98462.webp?1783908149",
     "art": "https://cards.scryfall.io/art/front/0/f/0f87aadf-7638-4691-b5a5-86f928e98462.webp?1783908149",
-    "crop": "https://cards.scryfall.io/crop/front/0/f/0f87aadf-7638-4691-b5a5-86f928e98462.webp?1783908149"
+    "crop": "https://cards.scryfall.io/crop/front/0/f/0f87aadf-7638-4691-b5a5-86f928e98462.webp?1783908149",
+    "jpeg": "https://cards.scryfall.io/normal/front/0/f/0f87aadf-7638-4691-b5a5-86f928e98462.jpg?1783908149"
   },
   "mana_cost": "{1}{B}{B}",
   "cmc": 3.0,
@@ -109,19 +110,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 2488,
-  "penny_rank": 3629,
+  "edhrec_rank": 2496,
+  "penny_rank": 3721,
   "preview": {
     "source": "Wizards of the Coast",
     "source_uri": "",
     "previewed_at": "2025-01-07"
   },
   "prices": {
-    "usd": "3.42",
-    "usd_foil": "4.12",
+    "usd": "2.92",
+    "usd_foil": "3.74",
     "usd_etched": null,
-    "eur": "2.24",
-    "eur_foil": "2.26",
+    "eur": "2.15",
+    "eur_foil": "2.37",
     "tix": "0.03"
   },
   "related_uris": {
