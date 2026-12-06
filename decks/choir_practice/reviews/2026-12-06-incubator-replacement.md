@@ -109,3 +109,24 @@ Text: `{3}{W}{W}` 3/3 Angel, flying. "Whenever this creature attacks, put a +1/+
 - **Smile fills the thinner gap.** Recursion is 1 card (Emeria, the Sky Ruin). Reducers drop to 3 plus Giada, which is still more than Ashling-style decks run, with 37 lands and Land Tax.
 
 **Verdict: Smile at Death keeps the slot. Herald of War: NO for now**, but this NO is narrower than before. If the goldfish check above comes back with 5–8 drops getting stuck in hand, Herald of War is the first card to re-review, cutting Kindred Judgment (7-mana, symmetric apart from the chosen type, and the finisher slot named on 12-01).
+
+## Revision 2 (same day): Herald of War for Herald of the Host?
+
+The user's idea: both cost {3}{W}{W}, and Herald of War always enters with Giada's counters, so its discount is live the moment it lands.
+
+**Verdict: NO. Keep Herald of the Host.**
+
+**The entry counters aren't an advantage over Host.** Herald of the Host is also an Angel, so it gets the same Giada counters as it enters. Both Heralds land as big fliers. The only difference is what each one *does*, and the 10-28 steel-man for Herald of War already counted the Giada counters ("Herald enters with 3 counters, so Angels cost 3 less right away").
+
+**The discount is capped by generic mana.** "Cost {1} less" only removes generic mana, never {W}. Counting from `cards.json`, the deck's other Angels have this much generic mana:
+- 3-drops: 1–2
+- 4-drops: 1–2
+- 5-drops: 3
+- 6–7-drops: 4–5
+- Avacyn: 5
+
+Starnheim Aspirant already takes off 2 and Pearl Medallion 1. With either out, Herald of War's counters past the second or third do nothing for most of the deck. And the counters that Thune, Crusade and Lyra AoD keep adding grow the discount past the point where it can apply. Each counter is still +1/+1 on a flier, but Host's copies get those same Giada counters too.
+
+**What you would give up.** Every attack with Herald of the Host makes two Angel tokens that *enter* (10-28 review). Each one gets Giada counters, triggers Cathars' Crusade (a counter on the whole team), gives 4 life from Bishop of Wings and toughness-worth from Righteous Valkyrie, and each gain triggers Thune, Lyra AoD and Exemplar again. That is the deck's main engine, multiplied every turn. Herald of War's attack trigger is one counter on itself. Host also has **vigilance**, so it is home to block after attacking, which matters for a player who gets targeted. It is also 4/4 against War's 3/3.
+
+**Engine against mana.** Host turns a board into a winning board. War makes the rest of your hand cheaper on turn 5 or later. If mana does turn out short after Incubator leaves, the right cut for War is still Kindred Judgment (see revision 1), not an engine piece.
