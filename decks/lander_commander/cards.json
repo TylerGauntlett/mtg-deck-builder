@@ -1,22 +1,22 @@
 {
   "deck": "lander_commander",
   "source": "https://moxfield.com/decks/brDuu9c6_0yuaoHLijLFHw",
-  "moxfield_updated": "2026-11-12T14:12:30.447Z",
+  "moxfield_updated": "2026-12-06T19:39:37.797Z",
   "stats": {
     "cards": 100,
     "distinct": 78,
     "lands": 43,
-    "avg_mana_value_nonland": 3.7,
+    "avg_mana_value_nonland": 3.68,
     "type_counts": {
       "Land": 43,
-      "Creature": 29,
+      "Creature": 30,
       "Instant": 9,
       "Sorcery": 8,
-      "Enchantment": 6,
+      "Enchantment": 5,
       "Artifact": 5
     },
     "color_pips": {
-      "G": 59,
+      "G": 61,
       "U": 22
     },
     "game_changers": [
@@ -588,7 +588,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 16,
-      "price_usd": "3.86",
+      "price_usd": "3.97",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/dsc/114/counterspell?utm_source=api",
       "oracle_id": "cc187110-1148-4090-bbb8-e205694a39f5"
@@ -1232,60 +1232,6 @@
       "oracle_id": "7fd4c452-07f2-492c-9c78-d1c6362d9eec"
     },
     {
-      "name": "Zendikar's Roil",
-      "qty": 1,
-      "mana_cost": "{3}{G}{G}",
-      "cmc": 5.0,
-      "type_line": "Enchantment",
-      "layout": "normal",
-      "colors": [
-        "G"
-      ],
-      "color_identity": [
-        "G"
-      ],
-      "produced_mana": [],
-      "keywords": [
-        "Landfall"
-      ],
-      "power": null,
-      "toughness": null,
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Zendikar's Roil",
-          "mana_cost": "{3}{G}{G}",
-          "type_line": "Enchantment",
-          "oracle_text": "Landfall — Whenever a land you control enters, create a 2/2 green Elemental creature token.",
-          "power": null,
-          "toughness": null,
-          "loyalty": null,
-          "defense": null,
-          "colors": [
-            "G"
-          ]
-        }
-      ],
-      "rarity": "uncommon",
-      "set": "znc",
-      "set_name": "Zendikar Rising Commander",
-      "released_at": "2020-09-25",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 2098,
-      "price_usd": "1.23",
-      "all_parts": [
-        {
-          "name": "Elemental",
-          "component": "token",
-          "type_line": "Token Creature — Elemental"
-        }
-      ],
-      "scryfall_uri": "https://scryfall.com/card/znc/88/zendikars-roil?utm_source=api",
-      "oracle_id": "a842cc2b-52eb-4dc5-86c6-6575c2ed913d"
-    },
-    {
       "name": "Azusa, Lost but Seeking",
       "qty": 1,
       "mana_cost": "{2}{G}",
@@ -1460,7 +1406,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 12,
-      "price_usd": null,
+      "price_usd": "2.18",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/trc/501/swiftfoot-boots?utm_source=api",
       "oracle_id": "c8b143ad-43ec-4e0d-a440-e348daa31391"
@@ -1639,8 +1585,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 534,
-      "price_usd": "1.09",
+      "edhrec_rank": 508,
+      "price_usd": "1.14",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/msc/178/overwhelming-stampede?utm_source=api",
       "oracle_id": "e1e96802-fd0c-41f1-aa21-3287d75a0e88"
@@ -1881,8 +1827,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 289,
-      "price_usd": "0.43",
+      "edhrec_rank": 305,
+      "price_usd": "0.59",
       "all_parts": [
         {
           "name": "Plant",
@@ -2223,8 +2169,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 295,
-      "price_usd": "25.73",
+      "edhrec_rank": 294,
+      "price_usd": "24.03",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/tdm/138/craterhoof-behemoth?utm_source=api",
       "oracle_id": "8c52bd39-0586-48ca-b263-17210cf9feb6"
@@ -3514,11 +3460,59 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 1071,
-      "price_usd": "4.76",
+      "edhrec_rank": 1041,
+      "price_usd": "5.20",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/tdm/144/herd-heirloom?utm_source=api",
       "oracle_id": "78b6dd40-c182-4037-a4d3-9fd012b2c584"
+    },
+    {
+      "name": "Hexhaven Invigorator",
+      "qty": 1,
+      "mana_cost": "{G}{G}{G}{G}",
+      "cmc": 4.0,
+      "type_line": "Creature — Chimera Horror",
+      "layout": "normal",
+      "colors": [
+        "G"
+      ],
+      "color_identity": [
+        "G"
+      ],
+      "produced_mana": [],
+      "keywords": [
+        "Vigilance"
+      ],
+      "power": "6",
+      "toughness": "6",
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Hexhaven Invigorator",
+          "mana_cost": "{G}{G}{G}{G}",
+          "type_line": "Creature — Chimera Horror",
+          "oracle_text": "Vigilance\nWhenever this creature is dealt damage, you may search your library for up to that many land cards, put them onto the battlefield tapped, then shuffle.",
+          "power": "6",
+          "toughness": "6",
+          "loyalty": null,
+          "defense": null,
+          "colors": [
+            "G"
+          ]
+        }
+      ],
+      "rarity": "mythic",
+      "set": "fra",
+      "set_name": "Reality Fracture",
+      "released_at": "2026-10-02",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 6556,
+      "price_usd": "18.57",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/fra/106/hexhaven-invigorator?utm_source=api",
+      "oracle_id": "12d617b1-c95b-4b1c-a586-ccfdf5898b03"
     },
     {
       "name": "Verdant Kraken",
@@ -3615,7 +3609,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 27,
-      "price_usd": "8.60",
+      "price_usd": "8.88",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/trc/465/heroic-intervention?utm_source=api",
       "oracle_id": "24882fa2-3fe9-4c1b-aa3d-0e6488b9db27"
