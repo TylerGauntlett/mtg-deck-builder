@@ -42,3 +42,17 @@ Death-drain effects in the 99, grouped by scope:
 
 - **If Talent were free:** still NO. Price plays no part.
 - **What would change it:** if the deck stops being a drain deck (Blight-Priest, Vito and Conqueror leave), or the user reports games stalling with an empty hand while the drain count stays fine. Either way, the cut would be **Idol of Oblivion** (same trigger, less resilient), as the 11-18 review said. Bastion would not be the cut.
+
+## Follow-up: "Then cut Skullclamp instead" (NO)
+
+Skullclamp, verified at 2026-12-07 01:53 UTC ($4.35): `{1}` Equipment. "Equipped creature gets +1/-1. Whenever equipped creature dies, draw two cards. Equip {1}."
+
+The argument has two parts: (a) Talent draws without sacrificing anything, and (b) Skullclamp stops working once a lord is down.
+
+**(b) is half right.** Five permanents give other Vampires +1/+1 or more: Legion Lieutenant, Captivating Vampire, Edgar Charmed Groom, Stromkirk Captain and Lord of Lineage (+2/+2). With any of them out, a 1/1 Vampire token is 2/2, so Skullclamp's -1 toughness no longer kills it. The Coat of Arms and Mimic reviews already noted this. But Skullclamp still draws; it just needs the token to die some other way. The 99 has these free sacrifice outlets: Viscera Seer, Carrion Feeder, Bartolomé del Presidio and Phyrexian Tower. Master of Dark Rites (taps), High-Society Hunter and Vampire Gourmand (on attack) also work, and Baron, Indulgent Aristocrat and Edgar Ancient Bloodlord can do it for mana. Skullclamp needs a sacrifice outlet when a lord is out. It still works.
+
+**(a) counts against Talent in this deck.** Sacrificing the clamped token is where the drain comes from: Blood Artist, Vein Ripper, Cruel Celebrant, Bastion, Mirkwood Bats (token) and Grave Pact all trigger on that death. One sacrifice with Skullclamp draws 2 and drains. Talent's draw triggers none of those.
+
+**The rate isn't close.** Skullclamp draws 2 cards per {1}, as many times a turn as you have mana and bodies, and it's colourless. Talent draws 1 card a turn at most, after 3 mana with a white pip. In the turn after a wipe, Skullclamp is the deck's fastest refill. Talent needs a token to enter before it does anything.
+
+**Verdict: NO.** The lord interaction is real, but the deck answers it with the more than 10 sacrifice outlets it already runs. The cut for Talent, if one is ever wanted, is still Idol of Oblivion.
