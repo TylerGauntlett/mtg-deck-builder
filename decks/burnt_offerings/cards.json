@@ -1,7 +1,7 @@
 {
   "deck": "burnt_offerings",
   "source": "https://moxfield.com/decks/RSqiAX4Kx3iri1L_VjPkNg",
-  "moxfield_updated": "2026-12-06T17:38:48.327Z",
+  "moxfield_updated": "2026-12-06T23:40:56.6Z",
   "stats": {
     "cards": 100,
     "distinct": 90,
@@ -171,6 +171,50 @@
       "oracle_id": "a3fb7228-e76b-4e96-a40e-20b5fed75685"
     },
     {
+      "name": "Swamp",
+      "qty": 2,
+      "mana_cost": "",
+      "cmc": 0.0,
+      "type_line": "Basic Land — Swamp",
+      "layout": "normal",
+      "colors": [],
+      "color_identity": [
+        "B"
+      ],
+      "produced_mana": [
+        "B"
+      ],
+      "keywords": [],
+      "power": null,
+      "toughness": null,
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Swamp",
+          "mana_cost": "",
+          "type_line": "Basic Land — Swamp",
+          "oracle_text": "({T}: Add {B}.)",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": []
+        }
+      ],
+      "rarity": "common",
+      "set": "trk",
+      "set_name": "Star Trek",
+      "released_at": "2026-11-13",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": null,
+      "price_usd": null,
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/trk/321/swamp?utm_source=api",
+      "oracle_id": "56719f6a-1a6c-4c0a-8d21-18f7d7350b68"
+    },
+    {
       "name": "Plains",
       "qty": 2,
       "mana_cost": "",
@@ -263,50 +307,6 @@
       ],
       "scryfall_uri": "https://scryfall.com/card/trk/325/forest?utm_source=api",
       "oracle_id": "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6"
-    },
-    {
-      "name": "Swamp",
-      "qty": 2,
-      "mana_cost": "",
-      "cmc": 0.0,
-      "type_line": "Basic Land — Swamp",
-      "layout": "normal",
-      "colors": [],
-      "color_identity": [
-        "B"
-      ],
-      "produced_mana": [
-        "B"
-      ],
-      "keywords": [],
-      "power": null,
-      "toughness": null,
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Swamp",
-          "mana_cost": "",
-          "type_line": "Basic Land — Swamp",
-          "oracle_text": "({T}: Add {B}.)",
-          "power": null,
-          "toughness": null,
-          "loyalty": null,
-          "defense": null,
-          "colors": []
-        }
-      ],
-      "rarity": "common",
-      "set": "trk",
-      "set_name": "Star Trek",
-      "released_at": "2026-11-13",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": null,
-      "price_usd": null,
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/trk/321/swamp?utm_source=api",
-      "oracle_id": "56719f6a-1a6c-4c0a-8d21-18f7d7350b68"
     },
     {
       "name": "Arcane Signet",
@@ -2284,8 +2284,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 5930,
-      "price_usd": "0.29",
+      "edhrec_rank": 5915,
+      "price_usd": "0.28",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecc/94/incandescent-soulstoke?utm_source=api",
       "oracle_id": "934bd9f9-937b-4c6b-a849-012ae6bd3321"
@@ -3211,8 +3211,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 8164,
-      "price_usd": "0.29",
+      "edhrec_rank": 8156,
+      "price_usd": "0.28",
       "all_parts": [
         {
           "name": "Elemental",
@@ -3279,55 +3279,6 @@
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/mh3/244/fell-the-profane-fell-mire?utm_source=api",
       "oracle_id": "053a69d8-2b5e-4f14-8b02-ca405891dc4a"
-    },
-    {
-      "name": "Jenova, Ancient Calamity",
-      "qty": 1,
-      "mana_cost": "{2}{B}{G}",
-      "cmc": 4.0,
-      "type_line": "Legendary Creature — Alien",
-      "layout": "normal",
-      "colors": [
-        "B",
-        "G"
-      ],
-      "color_identity": [
-        "B",
-        "G"
-      ],
-      "produced_mana": [],
-      "keywords": [],
-      "power": "1",
-      "toughness": "5",
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Jenova, Ancient Calamity",
-          "mana_cost": "{2}{B}{G}",
-          "type_line": "Legendary Creature — Alien",
-          "oracle_text": "At the beginning of combat on your turn, put a number of +1/+1 counters equal to Jenova's power on up to one other target creature. That creature becomes a Mutant in addition to its other types.\nWhenever a Mutant you control dies during your turn, you draw cards equal to its power.",
-          "power": "1",
-          "toughness": "5",
-          "loyalty": null,
-          "defense": null,
-          "colors": [
-            "B",
-            "G"
-          ]
-        }
-      ],
-      "rarity": "rare",
-      "set": "fin",
-      "set_name": "Final Fantasy",
-      "released_at": "2025-06-13",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 3990,
-      "price_usd": "0.92",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/fin/228/jenova-ancient-calamity?utm_source=api",
-      "oracle_id": "9370f6bf-d6a0-4c5b-828f-7229f563cc07"
     },
     {
       "name": "Ashling, Rekindled // Ashling, Rimebound",
@@ -3445,74 +3396,6 @@
       "oracle_id": "1b94ee87-a2f4-47f1-9fc7-4a167cad1b3b"
     },
     {
-      "name": "Mass of Mysteries",
-      "qty": 1,
-      "mana_cost": "{W}{U}{B}{R}{G}",
-      "cmc": 5.0,
-      "type_line": "Legendary Creature — Elemental",
-      "layout": "normal",
-      "colors": [
-        "B",
-        "G",
-        "R",
-        "U",
-        "W"
-      ],
-      "color_identity": [
-        "B",
-        "G",
-        "R",
-        "U",
-        "W"
-      ],
-      "produced_mana": [],
-      "keywords": [
-        "Vigilance",
-        "First strike",
-        "Trample"
-      ],
-      "power": "5",
-      "toughness": "5",
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Mass of Mysteries",
-          "mana_cost": "{W}{U}{B}{R}{G}",
-          "type_line": "Legendary Creature — Elemental",
-          "oracle_text": "First strike, vigilance, trample\nAt the beginning of combat on your turn, another target Elemental you control gains myriad until end of turn. (Whenever it attacks, for each opponent other than defending player, you may create a token copy that's tapped and attacking that player or a planeswalker they control. Exile the tokens at end of combat.)",
-          "power": "5",
-          "toughness": "5",
-          "loyalty": null,
-          "defense": null,
-          "colors": [
-            "B",
-            "G",
-            "R",
-            "U",
-            "W"
-          ]
-        }
-      ],
-      "rarity": "mythic",
-      "set": "ecc",
-      "set_name": "Lorwyn Eclipsed Commander",
-      "released_at": "2026-01-23",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 6374,
-      "price_usd": "0.31",
-      "all_parts": [
-        {
-          "name": "Copy",
-          "component": "token",
-          "type_line": "Token"
-        }
-      ],
-      "scryfall_uri": "https://scryfall.com/card/ecc/3/mass-of-mysteries?utm_source=api",
-      "oracle_id": "3ceffadd-c32d-4508-b307-e03bf3c8e7b8"
-    },
-    {
       "name": "Springleaf Parade",
       "qty": 1,
       "mana_cost": "{X}{G}{G}",
@@ -3558,8 +3441,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 1656,
-      "price_usd": "8.70",
+      "edhrec_rank": 1639,
+      "price_usd": "9.04",
       "all_parts": [
         {
           "name": "Shapeshifter",
@@ -3665,8 +3548,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 7066,
-      "price_usd": "0.30",
+      "edhrec_rank": 7029,
+      "price_usd": "0.34",
       "all_parts": [
         {
           "name": "Shapeshifter",
@@ -3719,8 +3602,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 5614,
-      "price_usd": "0.30",
+      "edhrec_rank": 5564,
+      "price_usd": "0.33",
       "all_parts": [
         {
           "name": "Copy",
@@ -3827,8 +3710,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 5654,
-      "price_usd": "0.28",
+      "edhrec_rank": 5625,
+      "price_usd": "0.29",
       "all_parts": [
         {
           "name": "Copy",
@@ -3881,8 +3764,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 5832,
-      "price_usd": "0.32",
+      "edhrec_rank": 5814,
+      "price_usd": "0.31",
       "all_parts": [
         {
           "name": "Copy",
@@ -4031,8 +3914,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 2956,
-      "price_usd": "0.50",
+      "edhrec_rank": 2939,
+      "price_usd": "0.45",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecl/257/gathering-stone?utm_source=api",
       "oracle_id": "9f6d6e90-7462-46e5-bf2f-725b4badc394"
@@ -4184,55 +4067,6 @@
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ecl/252/wistfulness?utm_source=api",
       "oracle_id": "e5e8fce4-c97a-4ae4-9583-003c565e3bd6"
-    },
-    {
-      "name": "Collective Inferno",
-      "qty": 1,
-      "mana_cost": "{3}{R}{R}",
-      "cmc": 5.0,
-      "type_line": "Enchantment",
-      "layout": "normal",
-      "colors": [
-        "R"
-      ],
-      "color_identity": [
-        "R"
-      ],
-      "produced_mana": [],
-      "keywords": [
-        "Double",
-        "Convoke"
-      ],
-      "power": null,
-      "toughness": null,
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Collective Inferno",
-          "mana_cost": "{3}{R}{R}",
-          "type_line": "Enchantment",
-          "oracle_text": "Convoke (Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature's color.)\nAs this enchantment enters, choose a creature type.\nDouble all damage that sources you control of the chosen type would deal.",
-          "power": null,
-          "toughness": null,
-          "loyalty": null,
-          "defense": null,
-          "colors": [
-            "R"
-          ]
-        }
-      ],
-      "rarity": "rare",
-      "set": "ecl",
-      "set_name": "Lorwyn Eclipsed",
-      "released_at": "2026-01-23",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 2811,
-      "price_usd": "1.48",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/ecl/132/collective-inferno?utm_source=api",
-      "oracle_id": "649e4969-71d4-434f-85b0-205ec2c6b24f"
     },
     {
       "name": "Shimmercreep",
@@ -4471,8 +4305,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 9492,
-      "price_usd": "1.06",
+      "edhrec_rank": 9146,
+      "price_usd": "0.95",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/fra/103/gardenize?utm_source=api",
       "oracle_id": "e74a2a4c-ca3c-49e8-9b0f-b4d1bb91fb54"
@@ -4524,6 +4358,172 @@
       ],
       "scryfall_uri": "https://scryfall.com/card/trk/267/replicator?utm_source=api",
       "oracle_id": "a91b8eb4-d4f7-4e24-ae49-1f51e610c7ca"
+    },
+    {
+      "name": "Jenova, Ancient Calamity",
+      "qty": 1,
+      "mana_cost": "{2}{B}{G}",
+      "cmc": 4.0,
+      "type_line": "Legendary Creature — Alien",
+      "layout": "normal",
+      "colors": [
+        "B",
+        "G"
+      ],
+      "color_identity": [
+        "B",
+        "G"
+      ],
+      "produced_mana": [],
+      "keywords": [],
+      "power": "1",
+      "toughness": "5",
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Jenova, Ancient Calamity",
+          "mana_cost": "{2}{B}{G}",
+          "type_line": "Legendary Creature — Alien",
+          "oracle_text": "At the beginning of combat on your turn, put a number of +1/+1 counters equal to Jenova's power on up to one other target creature. That creature becomes a Mutant in addition to its other types.\nWhenever a Mutant you control dies during your turn, you draw cards equal to its power.",
+          "power": "1",
+          "toughness": "5",
+          "loyalty": null,
+          "defense": null,
+          "colors": [
+            "B",
+            "G"
+          ]
+        }
+      ],
+      "rarity": "rare",
+      "set": "fin",
+      "set_name": "Final Fantasy",
+      "released_at": "2025-06-13",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 3990,
+      "price_usd": "0.92",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/fin/228/jenova-ancient-calamity?utm_source=api",
+      "oracle_id": "9370f6bf-d6a0-4c5b-828f-7229f563cc07"
+    },
+    {
+      "name": "Mass of Mysteries",
+      "qty": 1,
+      "mana_cost": "{W}{U}{B}{R}{G}",
+      "cmc": 5.0,
+      "type_line": "Legendary Creature — Elemental",
+      "layout": "normal",
+      "colors": [
+        "B",
+        "G",
+        "R",
+        "U",
+        "W"
+      ],
+      "color_identity": [
+        "B",
+        "G",
+        "R",
+        "U",
+        "W"
+      ],
+      "produced_mana": [],
+      "keywords": [
+        "Vigilance",
+        "First strike",
+        "Trample"
+      ],
+      "power": "5",
+      "toughness": "5",
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Mass of Mysteries",
+          "mana_cost": "{W}{U}{B}{R}{G}",
+          "type_line": "Legendary Creature — Elemental",
+          "oracle_text": "First strike, vigilance, trample\nAt the beginning of combat on your turn, another target Elemental you control gains myriad until end of turn. (Whenever it attacks, for each opponent other than defending player, you may create a token copy that's tapped and attacking that player or a planeswalker they control. Exile the tokens at end of combat.)",
+          "power": "5",
+          "toughness": "5",
+          "loyalty": null,
+          "defense": null,
+          "colors": [
+            "B",
+            "G",
+            "R",
+            "U",
+            "W"
+          ]
+        }
+      ],
+      "rarity": "mythic",
+      "set": "ecc",
+      "set_name": "Lorwyn Eclipsed Commander",
+      "released_at": "2026-01-23",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 6374,
+      "price_usd": "0.31",
+      "all_parts": [
+        {
+          "name": "Copy",
+          "component": "token",
+          "type_line": "Token"
+        }
+      ],
+      "scryfall_uri": "https://scryfall.com/card/ecc/3/mass-of-mysteries?utm_source=api",
+      "oracle_id": "3ceffadd-c32d-4508-b307-e03bf3c8e7b8"
+    },
+    {
+      "name": "Collective Inferno",
+      "qty": 1,
+      "mana_cost": "{3}{R}{R}",
+      "cmc": 5.0,
+      "type_line": "Enchantment",
+      "layout": "normal",
+      "colors": [
+        "R"
+      ],
+      "color_identity": [
+        "R"
+      ],
+      "produced_mana": [],
+      "keywords": [
+        "Double",
+        "Convoke"
+      ],
+      "power": null,
+      "toughness": null,
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Collective Inferno",
+          "mana_cost": "{3}{R}{R}",
+          "type_line": "Enchantment",
+          "oracle_text": "Convoke (Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature's color.)\nAs this enchantment enters, choose a creature type.\nDouble all damage that sources you control of the chosen type would deal.",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": [
+            "R"
+          ]
+        }
+      ],
+      "rarity": "rare",
+      "set": "ecl",
+      "set_name": "Lorwyn Eclipsed",
+      "released_at": "2026-01-23",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 2811,
+      "price_usd": "1.48",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/ecl/132/collective-inferno?utm_source=api",
+      "oracle_id": "649e4969-71d4-434f-85b0-205ec2c6b24f"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "deck": "markov_chains",
   "source": "https://moxfield.com/decks/Sr3op2p6G0m0Msv1n_jLZw",
-  "moxfield_updated": "2026-11-23T18:28:31.793Z",
+  "moxfield_updated": "2026-12-06T19:27:01.323Z",
   "stats": {
     "cards": 100,
     "distinct": 90,
@@ -908,8 +908,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 578,
-      "price_usd": "32.87",
+      "edhrec_rank": 579,
+      "price_usd": "32.93",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/cmm/165/grave-pact?utm_source=api",
       "oracle_id": "6f4ac4a4-53ec-4bc9-8f5c-d4b801d867b2"
@@ -1051,7 +1051,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 159,
-      "price_usd": "5.97",
+      "price_usd": "7.27",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/soc/146/ghostly-prison?utm_source=api",
       "oracle_id": "e828b189-0e8f-43b8-b909-4c23e742e028"
@@ -1965,8 +1965,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 468,
-      "price_usd": "1.85",
+      "edhrec_rank": 470,
+      "price_usd": "1.73",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/tdc/410/vault-of-the-archangel?utm_source=api",
       "oracle_id": "eeaac65a-3480-475a-bb28-e6375d53f487"
@@ -2286,16 +2286,16 @@
         }
       ],
       "rarity": "rare",
-      "set": "lcc",
-      "set_name": "The Lost Caverns of Ixalan Commander",
-      "released_at": "2023-11-17",
+      "set": "trc",
+      "set_name": "Star Trek Commander",
+      "released_at": "2026-11-13",
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 679,
-      "price_usd": "4.11",
+      "edhrec_rank": 687,
+      "price_usd": "0.61",
       "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/lcc/231/shared-animosity?utm_source=api",
+      "scryfall_uri": "https://scryfall.com/card/trc/454/shared-animosity?utm_source=api",
       "oracle_id": "a27445db-33f2-4571-98b5-83206b797484"
     },
     {
@@ -2736,8 +2736,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 2389,
-      "price_usd": "0.32",
+      "edhrec_rank": 2394,
+      "price_usd": "0.31",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/j25/485/sanctum-seeker?utm_source=api",
       "oracle_id": "afb71560-0fc9-4ea5-9d52-d93c17d72519"
@@ -3635,8 +3635,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 870,
-      "price_usd": "38.55",
+      "edhrec_rank": 873,
+      "price_usd": "36.48",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/lci/92/bloodletter-of-aclazotz?utm_source=api",
       "oracle_id": "469956a2-7cd4-4695-b8f4-c841526f160d"
@@ -3683,8 +3683,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 1045,
-      "price_usd": "23.20",
+      "edhrec_rank": 1078,
+      "price_usd": "28.33",
       "all_parts": [
         {
           "name": "Vampire",
@@ -3936,8 +3936,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 7781,
-      "price_usd": "0.26",
+      "edhrec_rank": 7858,
+      "price_usd": "0.30",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/fdn/74/vampire-gourmand?utm_source=api",
       "oracle_id": "3386414c-32fa-40ae-9b30-dab976a158c1"
@@ -4291,8 +4291,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 2918,
-      "price_usd": "7.07",
+      "edhrec_rank": 2963,
+      "price_usd": "5.25",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/lcc/5/carmen-cruel-skymarcher?utm_source=api",
       "oracle_id": "84c24e62-26bd-4ca4-b6b9-d31e2065f13b"
@@ -4388,8 +4388,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 4365,
-      "price_usd": "0.39",
+      "edhrec_rank": 4428,
+      "price_usd": "0.37",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/fdn/61/high-society-hunter?utm_source=api",
       "oracle_id": "0dc158ba-7ec8-4558-91f5-0a87ef8380d4"
