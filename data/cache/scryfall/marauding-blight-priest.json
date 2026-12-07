@@ -116,14 +116,14 @@
   "promo_types": [
     "startercollection"
   ],
-  "edhrec_rank": 1092,
-  "penny_rank": 5495,
+  "edhrec_rank": 1094,
+  "penny_rank": 5582,
   "prices": {
     "usd": "0.31",
-    "usd_foil": "0.46",
+    "usd_foil": "0.47",
     "usd_etched": null,
-    "eur": "0.11",
-    "eur_foil": "0.25",
+    "eur": "0.12",
+    "eur_foil": "0.32",
     "tix": "0.03"
   },
   "related_uris": {
