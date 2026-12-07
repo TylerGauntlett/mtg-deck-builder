@@ -51,3 +51,21 @@ None for draw. The real gap is protection (Heroic Intervention / Lightning Greav
 ## If you want it anyway
 
 The like-for-like cut is **Jenova, Ancient Calamity**. Both are non-Elemental, 3 mana, and draw. Jenova needs a Mutant to die during your turn. Talent needs only a token to enter, which happens far more reliably here. That's the one swap I'd call roughly even, not an upgrade.
+
+## Revision (same day): Living Death and Promise of Loyalty declined
+
+The owner is **not** making the Primal Beyond → Living Death or Time Wipe → Promise of Loyalty swaps. Neither slot is reserved any more, so **reason 5 ("there's no free slot") no longer applies.** I re-ran the cut against those two slots:
+
+- **Time Wipe: don't cut it for Talent.** It's one of the deck's two real wipes, with Blasphemous Act. The 12-02 wipe-count review set two as the floor ("Two real wipes is the normal amount"). Cutting it for a draw engine would leave one wipe to fund a category that is already deep.
+- **Primal Beyond: cuttable.** Its coloured mana is "Spend this mana only to cast an Elemental spell or activate an ability of an Elemental". The move to 36 lands was justified by cost reduction, and Urza's Incubator is now in the list.
+
+**The verdict is still NO.** Reasons 1–3 were never about the slot:
+1. Garruk's Uprising already turns Ashling's power-4+ copies into cards, with no per-turn cap.
+2. Card draw isn't the gap.
+3. Talent isn't an Elemental.
+
+A free slot should go to the gap the 12-06 shape review named: **protection for Ashling (still 1 card, Malakir Rebirth).** Verified 2026-12-07 01:27 UTC:
+- **Heroic Intervention** ($8.88, G, instant): "Permanents you control gain hexproof and indestructible until end of turn." It also saves the board from a wipe.
+- **Lightning Greaves** ($3.43, colourless): "Equipped creature has haste and shroud… Equip {0}". It protects Ashling permanently against targeted removal, but not against wipes.
+
+So: **Primal Beyond → Heroic Intervention** is the swap I'd make, and Greaves is the alternative. Neither card has been through the full rubric yet, so run a review on whichever you pick before adding it.
