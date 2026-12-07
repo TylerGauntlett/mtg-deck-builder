@@ -10,11 +10,11 @@
 | Card | Price | Verdict |
 |---|---|---|
 | **Elspeth, Storm Slayer** | $55.03, **over the $40 cap** | **ADD IF** you waive the cap. Cut **Bastion of Remembrance**. If you only break the cap for one doubler, make it this one, not Anointed Procession. |
-| **Voice of Victory** | $20.10 | **ADD**. Cut **Charismatic Conqueror**. |
+| **Voice of Victory** | $20.10 | **ADD**. Cut **Carrion Feeder** (revised from Charismatic Conqueror; see follow-up). |
 | **Marsh Flats** | $32.66 | **ADD**. Cut **Nomad Outpost**. This is the smallest upgrade in the batch. |
 | **Cori-Steel Cutter** | $4.98 | **NO**. Adds one conditional 1/1 to the deck's deepest category, and it isn't a Vampire. |
 
-Batch delta if all three adds go in: lands 34 → 34, curve flat at 2 (Voice for Conqueror), 3 → 5 for Elspeth (Bastion out), Vampire spells for eminence −1 (Conqueror is a Vampire; Voice is a Human Bard). White pips: +2 for Elspeth, 0 for Voice.
+Batch delta if all three adds go in: lands 34 → 34, 1-drops −1 / 2-drops +1 (Voice for Carrion Feeder), 3 → 5 for Elspeth (Bastion out), Vampire spells for eminence unchanged (neither Feeder nor Voice is a Vampire). White pips: +2 for Elspeth, 0 for Voice.
 
 ---
 
@@ -43,7 +43,7 @@ Batch delta if all three adds go in: lands 34 → 34, curve flat at 2 (Voice for
 
 ---
 
-## 2. Voice of Victory: ADD (cut Charismatic Conqueror)
+## 2. Voice of Victory: ADD (cut Carrion Feeder, revised; see follow-up)
 
 > `{1}{W}` Human Bard 1/3. *Mobilize 2 (whenever this attacks, create two tapped and attacking 1/1 red Warrior tokens; sacrifice them at the beginning of the next end step). Your opponents can't cast spells during your turn.*
 
@@ -116,3 +116,26 @@ The static, "your opponents can't cast spells during your turn", protects every 
 ## Open question
 
 **Will you break the $40 cap for one doubler?** If yes, take Elspeth instead of Procession. This replaces the open Procession ADD IF from 11-02, and the cut is still Bastion.
+
+---
+
+## Follow-up: "Conqueror's tap is the real value, not the token" (cut revised)
+
+**You're right, and it changes the cut.** Re-synced first: the list is unchanged (Moxfield still 2026-12-07T01:37:36.4Z).
+
+Verified text (Scryfall 2026-12-07 04:35 UTC): *"Whenever an artifact or creature an opponent controls enters untapped, they may tap that permanent. If they don't, you create a 1/1 white Vampire creature token with lifelink."* Official ruling: if the permanent is already tapped or gone when the trigger resolves, you get the token anyway.
+
+I read that as "a token, or nothing, at the opponent's choice", and that was the error. **Both outcomes are good for you.** A creature an opponent casts on their own turn and taps stays tapped through your next turn, because it only untaps in their untap step. So it can't block your attack. A tapped artifact (a mana rock, say) can't be used until their next turn. Conqueror is a punisher with two good outcomes, not a coin flip. The tap branch helps the aggro plan directly, since fewer untapped blockers face the go-wide swing. It also leaves that player looking like the open target to the rest of the table. Add vigilance and a Vampire body that triggers eminence, and it's not a weak 2-drop.
+
+**New cut: Carrion Feeder.** It was the first runner-up above. My spare reason was that it's "one of the four free sac outlets Skullclamp leans on when a lord is out". That reason is weaker with Voice in. The other three free outlets stay (Viscera Seer, Bartolomé del Presidio, Phyrexian Tower), along with Master of Dark Rites, Vampire Gourmand, High-Society Hunter, Baron, Indulgent Aristocrat and Edgar Ancient Bloodlord. Voice's Warriors die on their own with no outlet at all. The 11-03 Phyrexian Altar review had already named Feeder as the first outlet to go. Feeder is a Zombie: no eminence token, no lord pump, and "can't block".
+
+**This cut is better than the first one:**
+- Eminence Vampire count is unchanged (Feeder and Voice are both non-Vampires). With Conqueror as the cut, it went down by one.
+- Anowon's non-Vampire math is unchanged, for the same reason.
+- Curve: one 1-drop becomes one 2-drop.
+
+**Runner-up, still spared:** Bartolomé del Presidio (the outlet that makes Grave Pact work, per 11-02). Legion Lieutenant was also considered and stays. It's the cheapest of the five anthems, and recent reviews have used it as the benchmark the alternatives lose to.
+
+**Revised verdict: ADD Voice of Victory, cut Carrion Feeder. Keep Charismatic Conqueror.**
+
+Price, on its own line: Carrion Feeder $3.08, Charismatic Conqueror $28.33, Legion Lieutenant $0.50 (Scryfall 2026-12-07 04:35 UTC). Price played no part in the revision.
