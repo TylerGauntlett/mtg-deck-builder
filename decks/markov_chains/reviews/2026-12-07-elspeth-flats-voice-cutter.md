@@ -9,9 +9,9 @@
 
 | Card | Price | Verdict |
 |---|---|---|
-| **Elspeth, Storm Slayer** | $55.03, **over the $40 cap** | **ADD IF** you waive the cap, instead of Exalted Sunborn. Cut **Anowon** (revised from Bastion; see follow-up 2). If you only break the cap for one doubler, make it this one, not Anointed Procession. |
+| **Elspeth, Storm Slayer** | $55.03 (**already owned**, see follow-up 3) | **ADD**. Cut **Anowon** (revised from Bastion; see follow-up 2). If you only break the cap for one doubler, make it this one, not Anointed Procession. |
 | **Voice of Victory** | $20.10 | **ADD**. Cut **Carrion Feeder** (revised from Charismatic Conqueror; see follow-up). |
-| **Exalted Sunborn** (found in follow-up 2) | $25.92 | **ADD**. Cut **Anowon, the Ruin Sage**. The within-cap doubler. |
+| **Exalted Sunborn** (found in follow-up 2) | $25.92 | **ADD IF** you want a creature doubler over Elspeth (follow-up 3). Elspeth takes the slot. |
 | **Marsh Flats** | $32.66 | **ADD**. Cut **Nomad Outpost**. This is the smallest upgrade in the batch. |
 | **Cori-Steel Cutter** | $4.98 | **NO**. Adds one conditional 1/1 to the deck's deepest category, and it isn't a Vampire. |
 
@@ -175,3 +175,17 @@ Re-checked: Bastion reads *"Whenever a creature you control dies"* and mobilize 
 - **Elspeth, Storm Slayer: ADD IF you waive the cap**, in place of Sunborn (same cut). The deck wants one doubler, not two. That replaces the 11-02 Anointed Procession ADD IF.
 
 Price, on its own line: Exalted Sunborn $25.92 · Elspeth $55.03 · Kaya $0.35 · Anowon $2.44 · High-Society Hunter $0.37 · Bloodthirsty Conqueror $40.61 (Scryfall 2026-12-07 04:59 UTC). Edgar isn't among Sunborn's top commanders on EDHREC. It's a 2025 card, and nothing in its EDHREC data argues for or against it here.
+
+---
+
+## Follow-up 3: "I already own Elspeth" (Elspeth ADD, cut Anowon; Sunborn not needed)
+
+Re-synced: the list is unchanged (Moxfield 2026-12-07T01:37:36.4Z), and Anowon and Bastion are both still in it.
+
+The budget cap was the only thing between Elspeth and a plain ADD. Price was never part of the card-vs-card reasoning, and follow-up 2 already ranked Elspeth above Exalted Sunborn on the cards alone (she survives creature wipes, makes her own tokens, and adds the 0 finisher and the −3 removal). Since you own her, the cap doesn't apply.
+
+**Final: ADD Elspeth, Storm Slayer, cut Anowon, the Ruin Sage.** The cut reasoning from follow-up 2 doesn't change with the doubler: Voice takes over Anowon's "3+ deaths" job, and Anowon's symmetric non-Vampire sacrifice hits Voice and Mirkwood Bats. With Elspeth in, her Soldier tokens would have softened that, but Anowon's role is still duplicated.
+
+**Exalted Sunborn: no longer recommended.** The deck wants one doubler, and Elspeth is it. Sunborn is now an ADD IF: only if you'd rather keep a doubler on a creature body than on a planeswalker, which I wouldn't.
+
+Runners-up for the cut, unchanged: Olivia's Wrath (the only one-sided wipe), High-Society Hunter, then Bastion (now spared because Voice feeds it).
