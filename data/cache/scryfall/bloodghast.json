@@ -27,7 +27,8 @@
     "grid": "https://cards.scryfall.io/grid/front/c/e/cee85485-598f-4dfc-aa0b-7b1de86c7788.webp?1783903786",
     "display": "https://cards.scryfall.io/display/front/c/e/cee85485-598f-4dfc-aa0b-7b1de86c7788.webp?1783903786",
     "art": "https://cards.scryfall.io/art/front/c/e/cee85485-598f-4dfc-aa0b-7b1de86c7788.webp?1783903786",
-    "crop": "https://cards.scryfall.io/crop/front/c/e/cee85485-598f-4dfc-aa0b-7b1de86c7788.webp?1783903786"
+    "crop": "https://cards.scryfall.io/crop/front/c/e/cee85485-598f-4dfc-aa0b-7b1de86c7788.webp?1783903786",
+    "jpeg": "https://cards.scryfall.io/normal/front/c/e/cee85485-598f-4dfc-aa0b-7b1de86c7788.jpg?1783903786"
   },
   "mana_cost": "{B}{B}",
   "cmc": 2.0,
@@ -109,15 +110,15 @@
   "textless": false,
   "booster": false,
   "story_spotlight": false,
-  "edhrec_rank": 1030,
-  "penny_rank": 398,
+  "edhrec_rank": 982,
+  "penny_rank": 405,
   "prices": {
-    "usd": "0.84",
+    "usd": "1.17",
     "usd_foil": null,
     "usd_etched": null,
-    "eur": "1.18",
+    "eur": "1.72",
     "eur_foil": null,
-    "tix": "0.02"
+    "tix": "0.03"
   },
   "related_uris": {
     "tcgplayer_infinite_articles": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Farticles&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Farticles%3FproductLineName%3Dmagic%26q%3DBloodghast",
