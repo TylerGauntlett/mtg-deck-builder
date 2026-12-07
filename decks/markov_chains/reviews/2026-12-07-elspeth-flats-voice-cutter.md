@@ -9,8 +9,9 @@
 
 | Card | Price | Verdict |
 |---|---|---|
-| **Elspeth, Storm Slayer** | $55.03, **over the $40 cap** | **ADD IF** you waive the cap. Cut **Bastion of Remembrance**. If you only break the cap for one doubler, make it this one, not Anointed Procession. |
+| **Elspeth, Storm Slayer** | $55.03, **over the $40 cap** | **ADD IF** you waive the cap, instead of Exalted Sunborn. Cut **Anowon** (revised from Bastion; see follow-up 2). If you only break the cap for one doubler, make it this one, not Anointed Procession. |
 | **Voice of Victory** | $20.10 | **ADD**. Cut **Carrion Feeder** (revised from Charismatic Conqueror; see follow-up). |
+| **Exalted Sunborn** (found in follow-up 2) | $25.92 | **ADD**. Cut **Anowon, the Ruin Sage**. The within-cap doubler. |
 | **Marsh Flats** | $32.66 | **ADD**. Cut **Nomad Outpost**. This is the smallest upgrade in the batch. |
 | **Cori-Steel Cutter** | $4.98 | **NO**. Adds one conditional 1/1 to the deck's deepest category, and it isn't a Vampire. |
 
@@ -139,3 +140,38 @@ I read that as "a token, or nothing, at the opponent's choice", and that was the
 **Revised verdict: ADD Voice of Victory, cut Carrion Feeder. Keep Charismatic Conqueror.**
 
 Price, on its own line: Carrion Feeder $3.08, Charismatic Conqueror $28.33, Legion Lieutenant $0.50 (Scryfall 2026-12-07 04:35 UTC). Price played no part in the revision.
+
+---
+
+## Follow-up 2: "With Voice in, is Bastion still the right cut for the doubler?" (cut revised to Anowon; Exalted Sunborn found)
+
+Re-checked: Bastion reads *"Whenever a creature you control dies"* and mobilize *"Sacrifice[s] them at the beginning of the next end step"*, so each Voice attack is two Bastion triggers. That's four with a doubler out.
+
+**Bastion is no longer the cut.** On 11-02 it was cut as one drain among several. With Voice in, it's fed two deaths every turn without a sac outlet. That puts its rate in a different class.
+
+**New cut: Anowon, the Ruin Sage.** It was spared on 11-02 and 11-16 for one reason: the 10-09 Recollector review counted it as a "one card → 3+ deaths" enabler. **Voice now does that job.** Two Warriors die every end step, so one more death prepares Bloodline Recollector, and that happens on your turn with no symmetric cost. Anowon's text also turns against the new adds. *"Each player sacrifices a non-Vampire creature of their choice"*, and once Carrion Feeder is out your non-Vampires are Voice of Victory, Mirkwood Bats and any doubler that's a creature. The Warriors are gone by your upkeep, so they don't protect you. The edict role stays covered by Grave Pact (now fed twice a turn by Voice), Soul Shatter and Henrika. Anowon was the 09-03 cut for a doubler before it was spared, so this goes back to the original call for a reason that didn't exist on 11-02.
+
+**Runners-up:** Bastion (spared, see above). Olivia's Wrath (the only one-sided wipe). High-Society Hunter (draws on nontoken deaths, and is part of the 13-card draw category).
+
+### The doubler itself: Exalted Sunborn, within the cap
+
+`card_facts.py search` for token doublers in Mardu (2026-12-07 04:59 UTC) found two I hadn't evaluated:
+
+> **Exalted Sunborn** `{3}{W}{W}` Angel Wizard 4/5 — *Flying, lifelink. If one or more tokens would be created under your control, twice that many of those tokens are created instead. Warp `{1}{W}`* (cast it for warp, it's exiled at the next end step, and you can cast it from exile later). **$25.92**, under the cap. Not a Game Changer. 0 new combos (near-miss: Devastating Onslaught, not in the deck).
+
+> **Kaya, Geist Hunter** `{1}{W}{B}`: the doubling is a −2 that lasts until end of turn, from 3 loyalty. That's one doubled turn, then a deathtouch planeswalker. **NO.** It's a one-shot, not an engine.
+
+**Sunborn and the reasons Mondrak lost on 11-02:**
+1. *Olivia's Wrath kills it.* Only partly true here. The −X/−X is your Vampire count, and Sunborn has 5 toughness, so it survives a Wrath cast with 4 or fewer Vampires out. Mondrak (4/4) didn't.
+2. *It's non-Vampire, so it's Anowon fodder.* Cutting Anowon removes this problem.
+3. *`{W}{W}`.* Still true, the same cost as Elspeth. But warp is `{1}{W}`, one white pip.
+
+**What it adds:** warp lets you double a single big turn for 2 mana, then cast it for real later. The 4/5 flying lifelinker is the deck's kind of body: each hit is 4 life gained, which Vito and Marauding Blight-Priest turn into drain. With Voice, each attack makes **four** Warriors, which means four Bastion triggers and four Grave Pact edicts at end step.
+
+**What it lacks compared with Elspeth:** it's a creature, so a creature wipe takes the doubler. Elspeth survives that, rebuilds two tokens a turn, and has the 0 finisher and the −3 removal. If both cost the same, Elspeth is still the better card.
+
+**Revised doubler verdicts:**
+- **Exalted Sunborn: ADD, cut Anowon.** It's within the cap, so it's the default.
+- **Elspeth, Storm Slayer: ADD IF you waive the cap**, in place of Sunborn (same cut). The deck wants one doubler, not two. That replaces the 11-02 Anointed Procession ADD IF.
+
+Price, on its own line: Exalted Sunborn $25.92 · Elspeth $55.03 · Kaya $0.35 · Anowon $2.44 · High-Society Hunter $0.37 · Bloodthirsty Conqueror $40.61 (Scryfall 2026-12-07 04:59 UTC). Edgar isn't among Sunborn's top commanders on EDHREC. It's a 2025 card, and nothing in its EDHREC data argues for or against it here.
