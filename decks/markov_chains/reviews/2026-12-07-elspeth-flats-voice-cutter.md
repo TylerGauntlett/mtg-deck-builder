@@ -180,11 +180,11 @@ Price, on its own line: Exalted Sunborn $25.92 · Elspeth $55.03 · Kaya $0.35 �
 
 ## Follow-up 3: "I already own Elspeth" (Elspeth ADD, cut Anowon; Sunborn not needed)
 
-Re-synced: the list is unchanged (Moxfield 2026-12-07T01:37:36.4Z), and Anowon and Bastion are both still in it.
+**Correction:** the sync for this follow-up actually returned Moxfield **2026-12-07T04:41:38.987Z**, and I misread it as unchanged. You'd already made three swaps: **Elspeth in for Bastion of Remembrance**, Voice of Victory in for Carrion Feeder, and Marsh Flats in for Nomad Outpost. Anowon is still in the deck.
 
 The budget cap was the only thing between Elspeth and a plain ADD. Price was never part of the card-vs-card reasoning, and follow-up 2 already ranked Elspeth above Exalted Sunborn on the cards alone (she survives creature wipes, makes her own tokens, and adds the 0 finisher and the −3 removal). Since you own her, the cap doesn't apply.
 
-**Final: ADD Elspeth, Storm Slayer, cut Anowon, the Ruin Sage.** The cut reasoning from follow-up 2 doesn't change with the doubler: Voice takes over Anowon's "3+ deaths" job, and Anowon's symmetric non-Vampire sacrifice hits Voice and Mirkwood Bats. With Elspeth in, her Soldier tokens would have softened that, but Anowon's role is still duplicated.
+**Final: keep Elspeth, and swap Anowon, the Ruin Sage out for Bastion of Remembrance.** That moves Elspeth's cut from Bastion to Anowon. The cut reasoning from follow-up 2 doesn't change with the doubler: Voice takes over Anowon's "3+ deaths" job, and Anowon's symmetric non-Vampire sacrifice hits Voice and Mirkwood Bats. With Elspeth in, her Soldier tokens would have softened that, but Anowon's role is still duplicated.
 
 **Exalted Sunborn: no longer recommended.** The deck wants one doubler, and Elspeth is it. Sunborn is now an ADD IF: only if you'd rather keep a doubler on a creature body than on a planeswalker, which I wouldn't.
 
