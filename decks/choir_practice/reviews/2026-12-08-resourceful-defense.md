@@ -110,3 +110,41 @@ These verdicts were conditioned on game length, which has now been confirmed. Ea
 - Scryfall prices fetched 2026-12-08 17:22–17:24 UTC
 - EDHREC card page `resourceful-defense`, overall rank 1511. Giada not in its top commanders.
 - Commander Spellbook (`combos.py --add --near`): 0 new combos, 1 near-combo (Delaying Shield)
+
+## Revision (same day): compared with The Ozolith
+
+The user asked how this compares with The Ozolith.
+
+> The Ozolith {1}, Legendary Artifact
+> Whenever a creature you control leaves the battlefield, if it had counters on it, put those counters on The Ozolith.
+> At the beginning of combat on your turn, if The Ozolith has counters on it, you may move all counters from The Ozolith onto target creature.
+
+Colourless. Commander legal. Not flagged as a Game Changer. Commander Spellbook: 0 new combos, 0 near-combos. EDHREC overall rank 310, but Giada is not among its top commanders. **Price $56.81** (Scryfall, fetched 2026-12-08 18:30 UTC).
+
+**Hard veto: over the $40 per-card cap.** The comparison on merit below is for the record, and so you can decide whether to break the cap.
+
+### Head to head
+
+| | Resourceful Defense | The Ozolith |
+|---|---|---|
+| Cost to cast | {2}{W} | {1} |
+| What triggers it | any **permanent** you control with counters | only **creatures** you control |
+| Where counters go | target permanent you control, right away | onto The Ozolith |
+| Putting them back on a creature | free if the trigger can target a creature that's still there. Otherwise {4}{W}, any time, any split | **free**, at the start of combat on your turn, all or nothing, onto one target creature |
+| Removed by | enchantment removal | artifact removal (keep Farewell's artifact mode off) |
+
+**Where The Ozolith is better.** It costs 2 less, and **re-deploying is free.** That matters most after a wipe, which is now confirmed to be this pod's normal game. Resourceful Defense has to put the counters on a land and then pay {4}{W} to get them onto your next creature. The Ozolith moves them onto that creature at your next combat for nothing.
+
+**Where Resourceful Defense is better:**
+- **Timing.** If a creature survives, counters move immediately and at instant speed. A blocker dying mid-combat can make another creature bigger in the same combat. Myriad copies exiled at end of combat put their counters on a creature before opponents' turns, so it can block bigger. The Ozolith only pays out at your next combat.
+- **Splitting.** It can split the pile across creatures, while The Ozolith puts everything on one creature. Both get the counters back if the big creature is removed (The Ozolith ruling: it receives the same counters again).
+- **Non-creatures.** It also covers planeswalkers (Serra, The Wandering Emperor). That is minor.
+
+**On merit, The Ozolith is the better card in this slot.** The free re-deploy beats instant timing in a pod where the board gets wiped. The edge is mana efficiency, not a new effect: both cards do the same job with the same supporting cards.
+
+**Both together?** No. The rulings say each card *puts* the same number of counters rather than moving them, so running both doubles every pile. But that spends two slots on one role, and Tome of Legends is the only agreed cut.
+
+### Verdict
+
+- **The Ozolith: NO (over budget).** If you own it, or choose to break the $40 cap for it, **play The Ozolith instead of Resourceful Defense** with the same cut (Tome of Legends). This is the budget veto at work, not a judgement that it's weaker.
+- **Resourceful Defense: still ADD, cut Tome of Legends.** It does about 80% of The Ozolith's job for under 1% of the price.
