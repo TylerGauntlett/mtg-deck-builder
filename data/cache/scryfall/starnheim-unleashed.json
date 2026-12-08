@@ -139,19 +139,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": true,
-  "edhrec_rank": 9189,
-  "penny_rank": 6920,
+  "edhrec_rank": 9336,
+  "penny_rank": 7296,
   "preview": {
     "source": "Wizards of the Coast",
     "source_uri": "https://magic.wizards.com/en/articles/archive/card-preview/starnheim-unleashed-2021-01-12",
     "previewed_at": "2021-01-12"
   },
   "prices": {
-    "usd": "1.81",
-    "usd_foil": "1.28",
+    "usd": "1.49",
+    "usd_foil": "1.26",
     "usd_etched": null,
-    "eur": "1.92",
-    "eur_foil": "2.00",
+    "eur": "2.05",
+    "eur_foil": "2.07",
     "tix": "0.02"
   },
   "related_uris": {

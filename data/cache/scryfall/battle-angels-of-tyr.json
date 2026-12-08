@@ -5,6 +5,7 @@
   "multiverse_ids": [
     562892
   ],
+  "resource_id": "3D1751FB84A8CFDFE852DB00F1D1E8A7EE606DDE0CD045B3E07EB24D984C95C4",
   "tcgplayer_id": 272599,
   "cardmarket_id": 658448,
   "name": "Battle Angels of Tyr",
@@ -138,18 +139,18 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 1790,
+  "edhrec_rank": 1807,
   "preview": {
     "source": "Wizards of the Coast",
     "source_uri": "https://www.twitch.tv/videos/1486418408",
     "previewed_at": "2022-05-17"
   },
   "prices": {
-    "usd": "31.26",
-    "usd_foil": "31.93",
+    "usd": "22.00",
+    "usd_foil": "32.62",
     "usd_etched": null,
-    "eur": "34.64",
-    "eur_foil": "34.19",
+    "eur": "28.37",
+    "eur_foil": "42.33",
     "tix": null
   },
   "related_uris": {
