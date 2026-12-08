@@ -48,11 +48,11 @@
   "all_parts": [
     {
       "object": "related_card",
-      "id": "4b976756-e988-4211-95c2-0e3587118488",
+      "id": "2115c141-f2fb-4bfd-a8b5-2943bad9f418",
       "component": "token",
       "name": "Copy",
       "type_line": "Token",
-      "uri": "https://api.scryfall.com/cards/4b976756-e988-4211-95c2-0e3587118488"
+      "uri": "https://api.scryfall.com/cards/2115c141-f2fb-4bfd-a8b5-2943bad9f418"
     },
     {
       "object": "related_card",
@@ -133,19 +133,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 1734,
-  "penny_rank": 15049,
+  "edhrec_rank": 1756,
+  "penny_rank": 15179,
   "preview": {
     "source": "Wizards of the Coast",
     "source_uri": "https://www.twitch.tv/videos/1277767538",
     "previewed_at": "2022-01-27"
   },
   "prices": {
-    "usd": "10.58",
-    "usd_foil": "10.98",
+    "usd": "12.40",
+    "usd_foil": "12.21",
     "usd_etched": null,
-    "eur": "8.13",
-    "eur_foil": "9.73",
+    "eur": "8.80",
+    "eur_foil": "10.21",
     "tix": "0.02"
   },
   "related_uris": {

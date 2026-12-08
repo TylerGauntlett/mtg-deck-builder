@@ -123,19 +123,19 @@
   "promo_types": [
     "startercollection"
   ],
-  "edhrec_rank": 483,
-  "penny_rank": 2007,
+  "edhrec_rank": 485,
+  "penny_rank": 2052,
   "preview": {
     "source": "jellboi",
     "source_uri": "https://x.com/jellboi/status/1851296224852541563",
     "previewed_at": "2024-10-29"
   },
   "prices": {
-    "usd": "0.29",
-    "usd_foil": "0.34",
+    "usd": "0.31",
+    "usd_foil": "0.37",
     "usd_etched": null,
-    "eur": "0.10",
-    "eur_foil": "0.24",
+    "eur": "0.13",
+    "eur_foil": "0.31",
     "tix": "0.03"
   },
   "related_uris": {
