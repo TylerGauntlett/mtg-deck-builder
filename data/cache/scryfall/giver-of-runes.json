@@ -111,19 +111,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 1384,
+  "edhrec_rank": 1374,
   "preview": {
     "source": "Kotaku",
     "source_uri": "https://www.kotaku.com.au/2019/05/magic-the-gathering-modern-horizons-giver-of-runes-exclusive-reveal/",
     "previewed_at": "2019-05-21"
   },
   "prices": {
-    "usd": "9.55",
-    "usd_foil": "14.97",
+    "usd": "9.41",
+    "usd_foil": "14.65",
     "usd_etched": null,
-    "eur": "10.22",
-    "eur_foil": "11.06",
-    "tix": "1.59"
+    "eur": "9.66",
+    "eur_foil": "12.42",
+    "tix": "1.41"
   },
   "related_uris": {
     "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=463962&printed=false",

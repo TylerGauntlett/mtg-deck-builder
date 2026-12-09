@@ -5,6 +5,7 @@
   "multiverse_ids": [
     622621
   ],
+  "resource_id": "341767B23486D8662C2CD1233586379AA54CF7DDCD61BB7953B6DBB7D59B8F88",
   "mtgo_id": 115125,
   "tcgplayer_id": 503543,
   "cardmarket_id": 721894,
@@ -114,19 +115,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 4262,
+  "edhrec_rank": 4206,
   "preview": {
     "source": "Press Start",
     "source_uri": "https://press-start.com.au/news/2023/07/13/heres-an-exclusive-magic-the-gathering-commander-masters-card-preview/",
     "previewed_at": "2023-07-12"
   },
   "prices": {
-    "usd": "2.22",
-    "usd_foil": "3.92",
+    "usd": "1.42",
+    "usd_foil": "3.74",
     "usd_etched": null,
-    "eur": "1.36",
-    "eur_foil": "1.96",
-    "tix": "1.72"
+    "eur": "1.42",
+    "eur_foil": "1.91",
+    "tix": "1.71"
   },
   "related_uris": {
     "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=622621&printed=false",
