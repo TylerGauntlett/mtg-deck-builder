@@ -1,4 +1,4 @@
-# Coat of Arms (2026-12-10): NO
+# Coat of Arms (2026-12-10): NO, revised the same day to ADD, cut Vanquisher's Banner
 
 **STALE SYNC.** Moxfield returned HTTP 403. The last sync is from Moxfield updated **2026-11-16T22:56:16.937Z**. This review also uses the changes the user pasted on 2026-12-09: Smile at Death, Resourceful Defense and The Book of Exalted Deeds are in; Urza's Incubator is out; Tome of Legends and Grasp of Fate are in the sideboard. The cut named below is hypothetical, but **confirm it is still in the deck** before you act on it.
 
@@ -83,3 +83,51 @@ $18.33 (Scryfall, 2026-12-10 20:22 UTC). Within the $40 cap. Not a factor in the
 - Scryfall `card_facts.py lookup`, 2026-12-10 20:22–20:23 UTC (Coat of Arms, Book of Exalted Deeds, Smile at Death, Kindred Judgment, Vanquisher's Banner).
 - EDHREC `coat-of-arms.json` and `giada-font-of-hope.json`, fetched 2026-12-10.
 - Commander Spellbook via `combos.py`, 2026-12-10.
+
+---
+
+## Revision (same day): swap for Vanquisher's Banner. **Verdict changes to ADD, cut Vanquisher's Banner**
+
+The user proposed this swap, arguing the deck already has plenty of card draw. That challenged the one reason this review gave for keeping the Banner. I checked it and it holds. Then one new pod fact removed the main objection.
+
+**1. The Banner's draw is mostly redundant (verified 2026-12-10 22:41 UTC).** The draw sources in the list:
+- Folk Hero: "Whenever you cast a spell that shares a creature type with this creature, draw a card. This ability triggers only once each turn." This goes on Giada, so it draws on Angel casts, which is the **same trigger as the Banner's**.
+- Exemplar of Light: draws when it gets counters, once per turn.
+- Wojek Investigator: Clues each upkeep.
+- Inspiring Overseer: draws when it enters.
+- Herald's Horn: an Angel to hand each upkeep.
+- Battle Angels of Tyr: conditional draw.
+- Court of Grace: the monarch.
+- Three draw lands: Minas Tirith, War Room, Bonders' Enclave.
+
+Vanquisher's Banner ("Whenever you cast a creature spell of the chosen type, draw a card") only adds a card beyond Folk Hero on turns when you cast a second Angel, or when Giada isn't on the battlefield. The reason I gave for sparing the Banner, both here and in the 12-08 Resourceful Defense review ("In long games the draw matters more"), was overstated. The user was right about this.
+
+**2. New pod fact (recorded in `meta.json`).** The user reports that the opponents' decks **rarely or never** go wide with one creature type, one-type tokens or changelings. That was attack point 1, the main reason for the NO. With it gone, Coat's symmetry is mostly a cost on paper.
+
+**Re-scored head to head:**
+
+| | Coat of Arms | Vanquisher's Banner |
+|---|---|---|
+| Cost | {5} colourless artifact | {5} colourless artifact |
+| Pump with 3 / 5 / 7 Angels | +2 / +4 / +6 each | +1 each |
+| One-sided | no (small leaks remain: see below) | yes |
+| Survives a creature wipe | yes | yes |
+| Draw | none | mostly overlaps Folk Hero |
+| Lost to your own Farewell's artifact mode | yes | yes |
+
+Both are equally weak right after a wipe: with 2 Angels back, each gives +1/+1. From 3 Angels up, Coat is strictly bigger, and in turn-10+ games the board usually gets there. This is a like-for-like swap, so the shape's board-wide pump count stays at 8.
+
+**Leaks that remain (minor):**
+- Your Angels pump any opposing Angel.
+- Your Humans (Bishop, Drannith Magistrate, Magus of the Moat, Metastatic Evangel, Starnheim Aspirant, Castle Ardenvale tokens) pump opposing Humans. Human is the most common creature type, so any opponent's incidental pair of Humans each get +1 or more.
+- Spirits pump opposing Spirits.
+
+None of these scales the way an opponent's tribal board would.
+
+**Steel-man of keeping the Banner:** it's one-sided, so it can never backfire, and it does draw a little extra on two-Angel turns. That isn't enough to beat a +3 to +5 difference per Angel on the boards this deck actually builds.
+
+**Verdict: ADD Coat of Arms, cut Vanquisher's Banner.**
+- **Reverts if** an opponent starts playing a tribal, token or changeling deck regularly. Coat is then the first thing to come out.
+- Vanquisher's Banner was also one of the two "finisher slots" named as next cuts (12-01, 12-06, 12-08, 12-09). **Kindred Judgment is now the standing next cut.**
+
+**Price:** Coat of Arms $18.33, Vanquisher's Banner $5.21 (Scryfall, 2026-12-10 22:41 UTC). Coat is within the $40 single-card cap. Price played no part in either verdict.
