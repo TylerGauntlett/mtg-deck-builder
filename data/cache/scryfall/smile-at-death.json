@@ -116,19 +116,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 3498,
-  "penny_rank": 12415,
+  "edhrec_rank": 3497,
+  "penny_rank": 12427,
   "preview": {
     "source": "Wizards of the Coast",
     "source_uri": "https://magic.wizards.com/en/news/feature/collecting-tarkir-dragonstorm",
     "previewed_at": "2025-02-21"
   },
   "prices": {
-    "usd": "3.47",
-    "usd_foil": "3.67",
+    "usd": "3.31",
+    "usd_foil": "3.70",
     "usd_etched": null,
-    "eur": "2.67",
-    "eur_foil": "3.34",
+    "eur": "2.68",
+    "eur_foil": "3.40",
     "tix": "0.25"
   },
   "related_uris": {

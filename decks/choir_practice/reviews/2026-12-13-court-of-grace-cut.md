@@ -113,3 +113,9 @@ Moxfield still returns 403, so the user pasted the current 100-card list. Compar
 - **Out:** Urza's Incubator, Tome of Legends, Grasp of Fate and Vanquisher's Banner.
 
 Emeria's Call appears under its front-face name only, which is the same card. Court of Grace and Kindred Judgment, the two cuts named in today's reviews, are both in the deck. Basilisk Collar, Angelic Accord and Ajani's Welcome are not. **No verdict changes.** `cards.json` was not hand-edited; the next successful Moxfield sync will update it.
+
+---
+
+## Superseded by the shape review (same day): **ADD Well of Lost Dreams, cut Court of Grace**
+
+`2026-12-13-shape.md` found that card advantage has halved since October (8 → 4) while generators grew (9 → 12). Refilling Court's slot with another generator, as the "same role" argument above did, was the wrong premise. **Cutting Court of Grace still stands. The add changes to Well of Lost Dreams** ($5.13, fetched 23:23 UTC). Dawn of Hope is the runner-up, and Angelic Accord drops to third. Full reasoning is in the shape review.
