@@ -8,7 +8,7 @@
 
 | Card | Price | Verdict |
 |---|---|---|
-| **Legion's Landing** | $2.34 | **ADD IF** you've passed on the 12-06 All-Out Assault swap. Then cut **Shared Animosity** (confirm this is still in the deck). If you still want Assault, the two compete for the same slot, and Assault should get it. |
+| **Legion's Landing** | $2.34 | **NO** (revised; see follow-up). The ADD IF needed Shared Animosity's slot, and All-Out Assault has already taken it. |
 | **Accursed Duneyard** | $0.41 | **NO**. A colourless land in a deck with 62 black pips, bought for regeneration that stops one destroy effect on one creature for `{2}`. Same verdict as 2026-09-03, and nothing has changed. |
 
 ---
@@ -97,3 +97,34 @@ Verified payoffs, by trigger scope:
 ## Open question
 
 **Did you pass on All-Out Assault?** If yes: Legion's Landing in, Shared Animosity out. If you still plan to add Assault, Landing has no slot.
+
+---
+
+## Follow-up: "I already took All-Out Assault" (Legion's Landing → NO)
+
+**New facts.** Moxfield still returns 403 (exit 3). You pasted the current list instead. Compared with the 12-07 sync:
+
+- **Out:** Anowon, the Ruin Sage · Clever Concealment · Herald's Horn (moved to the sideboard) · Shared Animosity
+- **In:** All-Out Assault · Bastion of Remembrance · Caretaker's Talent · Rebuff the Wicked
+
+`cards.json` was not hand-edited. The next successful sync will pick these changes up.
+
+**What this changes.** The ADD IF depended on Shared Animosity's slot being free, and Assault has taken it. Above, I said that in that case *"Landing is a NO, because there's no second cut"*, and that still holds.
+
+**The new list, checked for anything that rescues it:**
+
+- **Caretaker's Talent** (*"Whenever one or more tokens you control enter, draw a card. This ability triggers only once each turn."*) does improve Landing. Adanto's `{2}{W}`, `{T}` has no timing restriction. If you activate it on an opponent's turn, you get a token and a card on a turn your sorcery-speed makers don't cover. But Bloodline Keeper's `{T}: Create a 2/2 black Vampire creature token with flying` already does this, for free and with a bigger token. That makes Adanto the second instant-speed Talent enabler, so the gain is additive, not new.
+- **Bastion of Remembrance** is one more payoff for fodder. The deck already has plenty of fodder.
+- **Cut candidates, re-checked:**
+  - **Charismatic Conqueror:** spared 12-07 for its tap-or-token punisher.
+  - **Olivia's Wrath:** the only one-sided wipe.
+  - **Stromkirk Captain, Captivating Vampire, Legion Lieutenant:** spared 12-06.
+  - **Rebuff the Wicked:** replaced Clever Concealment as the deck's protection. It's 1 mana and it's what keeps Grave Pact alive (09-04 review).
+  - **Lands:** Adanto only counts as a land after it flips, so cutting a land for it lowers the deck's real land count from 34 to 33.
+  - **Ghostly Prison:** the only card I'd seriously consider. The 10-02 shape review left an open question: does it send attacks away from you or toward you? I don't have that data. It's also a different role (deterrence, which Assault now shares).
+
+**Verdict: Legion's Landing NO.** This is a slot problem, not a card problem: it's a good card with no card worse than it to replace. **What would change it:** if your games show Ghostly Prison isn't redirecting attacks, Landing is a reasonable swap for it. You can judge that better than I can.
+
+**Accursed Duneyard: still NO.** Nothing in the new list affects it.
+
+Prices re-fetched for this follow-up: Bloodline Keeper $9.14 and All-Out Assault $3.60 (Scryfall, 2026-12-13 22:11 UTC). Legion's Landing is unchanged from above, and price plays no part in either verdict.

@@ -52,7 +52,8 @@
         "grid": "https://cards.scryfall.io/grid/front/6/0/60658907-dd63-478d-a66a-123e4e9d2a00.webp?1783908156",
         "display": "https://cards.scryfall.io/display/front/6/0/60658907-dd63-478d-a66a-123e4e9d2a00.webp?1783908156",
         "art": "https://cards.scryfall.io/art/front/6/0/60658907-dd63-478d-a66a-123e4e9d2a00.webp?1783908156",
-        "crop": "https://cards.scryfall.io/crop/front/6/0/60658907-dd63-478d-a66a-123e4e9d2a00.webp?1783908156"
+        "crop": "https://cards.scryfall.io/crop/front/6/0/60658907-dd63-478d-a66a-123e4e9d2a00.webp?1783908156",
+        "jpeg": "https://cards.scryfall.io/normal/front/6/0/60658907-dd63-478d-a66a-123e4e9d2a00.jpg?1783908156"
       }
     },
     {
@@ -83,7 +84,8 @@
         "grid": "https://cards.scryfall.io/grid/back/6/0/60658907-dd63-478d-a66a-123e4e9d2a00.webp?1783908156",
         "display": "https://cards.scryfall.io/display/back/6/0/60658907-dd63-478d-a66a-123e4e9d2a00.webp?1783908156",
         "art": "https://cards.scryfall.io/art/back/6/0/60658907-dd63-478d-a66a-123e4e9d2a00.webp?1783908156",
-        "crop": "https://cards.scryfall.io/crop/back/6/0/60658907-dd63-478d-a66a-123e4e9d2a00.webp?1783908156"
+        "crop": "https://cards.scryfall.io/crop/back/6/0/60658907-dd63-478d-a66a-123e4e9d2a00.webp?1783908156",
+        "jpeg": "https://cards.scryfall.io/normal/back/6/0/60658907-dd63-478d-a66a-123e4e9d2a00.jpg?1783908156"
       }
     }
   ],
@@ -177,19 +179,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 2533,
-  "penny_rank": 2861,
+  "edhrec_rank": 2576,
+  "penny_rank": 2951,
   "preview": {
     "source": "Wizards of the Coast",
     "source_uri": "",
     "previewed_at": "2025-01-07"
   },
   "prices": {
-    "usd": "8.17",
-    "usd_foil": "9.42",
+    "usd": "9.14",
+    "usd_foil": "9.20",
     "usd_etched": null,
-    "eur": "5.84",
-    "eur_foil": "6.14",
+    "eur": "6.06",
+    "eur_foil": "6.53",
     "tix": "0.03"
   },
   "related_uris": {
