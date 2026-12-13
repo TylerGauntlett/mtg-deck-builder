@@ -103,3 +103,13 @@ The user asked whether Ajani's Welcome or Basilisk Collar would fit Court's slot
 
 **Verdict: Angelic Accord, cut Court of Grace. Ajani's Welcome: NO for this slot.** Basilisk Collar: NO (unchanged).
 - **What would change this:** you want an extra slot for lifegain amplification, and Kindred Judgment is cut. Welcome would then compete with the Collar for that slot. Welcome is the better fit there, because it triggers on every creature and token rather than once per combat.
+
+---
+
+## List confirmed (user paste, 2026-12-13)
+
+Moxfield still returns 403, so the user pasted the current 100-card list. Compared with the last sync (2026-11-16), it differs **exactly** by the changes this review already assumed:
+- **In:** Smile at Death, Resourceful Defense, The Book of Exalted Deeds and Coat of Arms.
+- **Out:** Urza's Incubator, Tome of Legends, Grasp of Fate and Vanquisher's Banner.
+
+Emeria's Call appears under its front-face name only, which is the same card. Court of Grace and Kindred Judgment, the two cuts named in today's reviews, are both in the deck. Basilisk Collar, Angelic Accord and Ajani's Welcome are not. **No verdict changes.** `cards.json` was not hand-edited; the next successful Moxfield sync will update it.

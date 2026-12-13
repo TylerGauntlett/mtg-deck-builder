@@ -89,3 +89,13 @@ It also meets Ob Nixilis's end-step condition ("if you gained life this turn"). 
 
 **Verdict: NO, narrower.** The Collar is now a real candidate, not a filler card.
 - **What would change it:** you find Kindred Judgment stuck in hand or never cast, or you cut it for any other reason. Then the Collar on Giada is a fair pick for that slot.
+
+---
+
+## List confirmed (user paste, 2026-12-13)
+
+Moxfield still returns 403, so the user pasted the current 100-card list. Compared with the last sync (2026-11-16), it differs **exactly** by the changes this review already assumed:
+- **In:** Smile at Death, Resourceful Defense, The Book of Exalted Deeds and Coat of Arms.
+- **Out:** Urza's Incubator, Tome of Legends, Grasp of Fate and Vanquisher's Banner.
+
+Emeria's Call appears under its front-face name only, which is the same card. Court of Grace and Kindred Judgment, the two cuts named in today's reviews, are both in the deck. Basilisk Collar, Angelic Accord and Ajani's Welcome are not. **No verdict changes.** `cards.json` was not hand-edited; the next successful Moxfield sync will update it.
