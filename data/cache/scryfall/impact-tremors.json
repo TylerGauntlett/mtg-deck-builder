@@ -5,6 +5,7 @@
   "multiverse_ids": [
     680856
   ],
+  "resource_id": "27A37E9DA8FCAB8900CD6D5FA9A9AD237B0A2AC7BA22668A4781E953EE83C544",
   "mtgo_id": 134444,
   "arena_id": 94145,
   "tcgplayer_id": 591030,
@@ -29,7 +30,8 @@
     "grid": "https://cards.scryfall.io/grid/front/d/0/d0b7cecf-b51b-4d30-b7e9-cd7976271e07.webp?1783908891",
     "display": "https://cards.scryfall.io/display/front/d/0/d0b7cecf-b51b-4d30-b7e9-cd7976271e07.webp?1783908891",
     "art": "https://cards.scryfall.io/art/front/d/0/d0b7cecf-b51b-4d30-b7e9-cd7976271e07.webp?1783908891",
-    "crop": "https://cards.scryfall.io/crop/front/d/0/d0b7cecf-b51b-4d30-b7e9-cd7976271e07.webp?1783908891"
+    "crop": "https://cards.scryfall.io/crop/front/d/0/d0b7cecf-b51b-4d30-b7e9-cd7976271e07.webp?1783908891",
+    "jpeg": "https://cards.scryfall.io/normal/front/d/0/d0b7cecf-b51b-4d30-b7e9-cd7976271e07.jpg?1783908891"
   },
   "mana_cost": "{1}{R}",
   "cmc": 2.0,
@@ -53,7 +55,7 @@
     "legacy": "legal",
     "pauper": "legal",
     "vintage": "legal",
-    "penny": "legal",
+    "penny": "not_legal",
     "commander": "legal",
     "oathbreaker": "legal",
     "standardbrawl": "legal",
@@ -114,14 +116,14 @@
   "promo_types": [
     "startercollection"
   ],
-  "edhrec_rank": 197,
-  "penny_rank": 3752,
+  "edhrec_rank": 206,
+  "penny_rank": 3690,
   "prices": {
     "usd": null,
-    "usd_foil": "2.26",
+    "usd_foil": "3.13",
     "usd_etched": null,
     "eur": null,
-    "eur_foil": "2.24",
+    "eur_foil": "2.40",
     "tix": "0.03"
   },
   "related_uris": {
