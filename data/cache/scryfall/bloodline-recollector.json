@@ -5,6 +5,7 @@
   "multiverse_ids": [],
   "resource_id": "39C5441811F0CD692068F354591F2B01A539F03E3757276B50A1199E5F976FC8",
   "mtgo_id": 155804,
+  "arena_id": 106277,
   "tcgplayer_id": 692994,
   "cardmarket_id": 905779,
   "name": "Bloodline Recollector // Ancestral Craving",
@@ -134,14 +135,14 @@
   "textless": false,
   "booster": false,
   "story_spotlight": false,
-  "edhrec_rank": 11691,
+  "edhrec_rank": 9288,
   "prices": {
-    "usd": "3.59",
-    "usd_foil": "6.06",
+    "usd": "2.12",
+    "usd_foil": "3.42",
     "usd_etched": null,
-    "eur": "5.29",
-    "eur_foil": "5.45",
-    "tix": "0.44"
+    "eur": "3.90",
+    "eur_foil": "4.18",
+    "tix": "0.71"
   },
   "related_uris": {
     "tcgplayer_infinite_articles": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Farticles&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Farticles%3FproductLineName%3Dmagic%26q%3DBloodline%2BRecollector%2B%252F%252F%2BAncestral%2BCraving",

@@ -8,7 +8,7 @@
 
 | Card | Price | Verdict |
 |---|---|---|
-| **Legion's Landing** | $2.34 | **NO** (revised; see follow-up). The ADD IF needed Shared Animosity's slot, and All-Out Assault has already taken it. |
+| **Legion's Landing** | $2.34 | **ADD IF** Bloodline Recollector is rarely prepared in your games; then cut Recollector (see follow-up 2). Otherwise NO: All-Out Assault took the Shared Animosity slot (follow-up 1). |
 | **Accursed Duneyard** | $0.41 | **NO**. A colourless land in a deck with 62 black pips, bought for regeneration that stops one destroy effect on one creature for `{2}`. Same verdict as 2026-09-03, and nothing has changed. |
 
 ---
@@ -128,3 +128,46 @@ Verified payoffs, by trigger scope:
 **Accursed Duneyard: still NO.** Nothing in the new list affects it.
 
 Prices re-fetched for this follow-up: Bloodline Keeper $9.14 and All-Out Assault $3.60 (Scryfall, 2026-12-13 22:11 UTC). Legion's Landing is unchanged from above, and price plays no part in either verdict.
+
+---
+
+## Follow-up 2: "How about swapping Bloodline Recollector?" (ADD IF it rarely gets prepared)
+
+Bloodline Recollector was re-fetched this session (Scryfall, 2026-12-13 22:15 UTC, $2.12):
+
+> `{1}{B}` Vampire Warlock 2/2. *At the beginning of each end step, if three or more creatures died this turn, this creature becomes prepared.* Its prepare spell is **Ancestral Craving** `{B}`: *Target player draws three cards and loses 3 life.*
+
+### The cards on their own
+
+**Recollector's case (10-09 review, still true):**
+- It's the deck's only converter from deaths to cards that counts **token deaths and opponents' creature deaths** with no mana per death.
+- Three cards for `{B}`, at instant speed, on **any** player's end step.
+- It works in both modes. Combat deaths on both sides prepare it. It's a Vampire, so it triggers eminence.
+- Carmen can bring it back from the graveyard (MV 2).
+
+**Landing's case:** a token source and a conditional ramp piece. Both categories are already deep, so it adds to them rather than multiplying anything.
+
+**Roles.** The cut isn't in the same role. Recollector is card advantage and Landing is tokens plus ramp. Herald's Horn left and Caretaker's Talent came in, so card draw is flat since 12-07. Cutting Recollector would drop it by one. The category is still deep (about 13), so that alone doesn't rule the swap out.
+
+### A correction that weakens Recollector
+
+On 12-07, I wrote *"Two Warriors plus one more death prepares Bloodline Recollector."* **That's wrong as written.** Recollector's trigger uses an intervening "if" clause (rule 603.4), so the game checks the death count at the moment the end step begins. Mobilize sacrifices the Warriors *"at the beginning of the next end step"*, which is **the same moment**. When the condition is checked, the Warriors are still alive. Left to die on their own, Voice's Warriors never count toward that turn's end step.
+
+They count only if you sacrifice them **before** the end step. The free outlets that can do that are:
+- Viscera Seer
+- Bartolomé del Presidio
+- Phyrexian Tower (once per turn)
+- Master of Dark Rites (tap)
+
+So Voice prepares Recollector only when one of those is also on the battlefield. That's still common, but it's less often than the 12-07 review assumed. The same review used that claim to cut Anowon. Elspeth's add stands on its own merits, so that verdict doesn't change. But Anowon was one of the "one card → 3+ deaths" enablers that Recollector relied on, and he's gone now. **Recollector's switch-on density is lower than it was on 10-09.**
+
+### Verdict: ADD IF Recollector is rarely prepared in your games
+
+The 10-09 review named the test that should decide this: *"If you rarely see three deaths before end step, the community is right and the card should come back out."* EDHREC still leans that way: 8.8% of Edgar decks (1,781 / 20,185), up from 4.4%.
+
+- **If Recollector gets prepared once or more in most games:** keep it. Three cards for `{B}` beats an additive token source, and the answer is NO.
+- **If it mostly sits on the battlefield as a 2/2:** cut it for Legion's Landing. A 2/2 is all Landing's front face also gives you, and Landing reliably adds a mana source and a mana sink that survives creature wipes.
+
+Without that data, I lean toward keeping Recollector, because its payoff when it works is bigger. The Voice timing correction and Anowon's departure are both reasons to doubt it fires as often as the 10-09 review expected.
+
+Prices are listed separately: Recollector $2.12, Landing $2.34. Neither affects the verdict.
