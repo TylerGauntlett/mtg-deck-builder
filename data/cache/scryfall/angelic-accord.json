@@ -29,7 +29,8 @@
     "grid": "https://cards.scryfall.io/grid/front/3/4/349e8190-15fd-44ed-a821-9a5f3615d2d9.webp?1783935560",
     "display": "https://cards.scryfall.io/display/front/3/4/349e8190-15fd-44ed-a821-9a5f3615d2d9.webp?1783935560",
     "art": "https://cards.scryfall.io/art/front/3/4/349e8190-15fd-44ed-a821-9a5f3615d2d9.webp?1783935560",
-    "crop": "https://cards.scryfall.io/crop/front/3/4/349e8190-15fd-44ed-a821-9a5f3615d2d9.webp?1783935560"
+    "crop": "https://cards.scryfall.io/crop/front/3/4/349e8190-15fd-44ed-a821-9a5f3615d2d9.webp?1783935560",
+    "jpeg": "https://cards.scryfall.io/normal/front/3/4/349e8190-15fd-44ed-a821-9a5f3615d2d9.jpg?1783935560"
   },
   "mana_cost": "{3}{W}",
   "cmc": 4.0,
@@ -126,14 +127,14 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 3383,
-  "penny_rank": 6126,
+  "edhrec_rank": 3378,
+  "penny_rank": 6301,
   "prices": {
-    "usd": "2.54",
-    "usd_foil": "4.46",
+    "usd": "2.45",
+    "usd_foil": "6.27",
     "usd_etched": null,
-    "eur": "1.37",
-    "eur_foil": "4.95",
+    "eur": "1.45",
+    "eur_foil": "5.37",
     "tix": "0.04"
   },
   "related_uris": {

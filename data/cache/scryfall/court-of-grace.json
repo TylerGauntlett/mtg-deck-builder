@@ -143,19 +143,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 1631,
+  "edhrec_rank": 1630,
   "preview": {
     "source": "iYingdi",
     "source_uri": "https://www.iyingdi.com/web/bbspost/detail/2312853",
     "previewed_at": "2020-10-29"
   },
   "prices": {
-    "usd": "2.50",
-    "usd_foil": "3.08",
+    "usd": "2.39",
+    "usd_foil": "3.06",
     "usd_etched": null,
-    "eur": "1.71",
-    "eur_foil": "1.75",
-    "tix": "4.87"
+    "eur": "1.57",
+    "eur_foil": "1.81",
+    "tix": "4.80"
   },
   "related_uris": {
     "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=497536&printed=false",
