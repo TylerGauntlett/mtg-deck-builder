@@ -1,4 +1,4 @@
-# Basilisk Collar (2026-12-13): NO
+# Basilisk Collar (2026-12-13): NO (revised same day: still NO, narrower, for the Collar on Giada)
 
 **STALE SYNC.** Moxfield returned HTTP 403, so this review uses the last sync (Moxfield updated **2026-11-16T22:56:16.937Z**). It also includes the changes the user pasted on 12-09 (Smile at Death, Resourceful Defense and The Book of Exalted Deeds in; Urza's Incubator out; Tome of Legends and Grasp of Fate moved to the sideboard) and the 12-10 Coat of Arms swap for Vanquisher's Banner. **Confirm any card named below is still in the deck** before acting on it.
 
@@ -65,3 +65,27 @@ $3.36 (Scryfall, 2026-12-13 23:05 UTC). Within the $40 cap. Not a factor.
 - Scryfall `card_facts.py lookup`, 2026-12-13 23:05 UTC (Basilisk Collar, Kindred Judgment, Magus of the Moat, Lyra Dawnbringer). Other deck text is from `cards.md`, regenerated this session.
 - EDHREC `basilisk-collar.json` and Giada's commander page (`--diff`), fetched 2026-12-13.
 - Commander Spellbook via `combos.py`, 2026-12-13.
+
+---
+
+## Revision (same day): the Collar specifically on Giada. **Verdict stays NO, by a narrower margin**
+
+The user's argument: put it on Giada. Her vigilance means she can attack every turn and still block. Lifelink then triggers every turn, and deathtouch discourages attacks against you.
+
+**What holds. This is a new axis, and it fixes an error in the first pass.** The first pass counted lifelink *sources* and treated more sources as worth nothing. That's wrong for this deck's payoffs. Archangel of Thune ruling (2020-08-07): "Each creature with lifelink dealing combat damage causes a separate life-gaining event ... if two creatures you control with lifelink deal combat damage at the same time, the ability will trigger twice." So a Collared Giada connecting is **one more trigger every combat** for each per-event payoff:
+- Archangel of Thune: "Whenever you gain life, put a +1/+1 counter on each creature you control."
+- Lyra, Archangel of Dawn: "...on each Angel you control." Lyra herself has no lifelink, so with her out and no lifelinker attacking, the Collar on Giada is what turns her on.
+- Exemplar of Light: a counter each time, plus a card once per turn.
+
+It also meets Ob Nixilis's end-step condition ("if you gained life this turn"). Giada is also the one creature the deck always has access to. Deathtouch keeps opponents from blocking her, so she connects. **That argument is better than the one I rejected.**
+
+**What still counts against it (verified 2026-12-13 23:11 UTC):**
+1. **Lyra Dawnbringer already does this.** Giada is a "Legendary Creature — Angel," and Lyra gives "Other Angels you control ... lifelink." Whenever Dawnbringer is out, the Collar adds only deathtouch.
+2. **It depends on a payoff being out.** Without Thune, Lyra of Dawn or Exemplar, it's 2 life a turn. When Thune is out, Thune's own lifelink already triggers it every combat, so the Collar adds the *second* trigger. That's a strong boost to a board that's already winning more than a fix for a losing one.
+3. **Blocking with Giada costs you the commander.** She's a 2/2 without first strike, so a deathtouch block is a trade. Opponents know you'd rather not make it, which weakens the threat. As argued in the first pass, it only stops one attacker anyway.
+4. **The wipe tax.** Wipes are common. Each time, you pay to recast Giada, plus tax, plus {2} to equip. Lightning Greaves gives shroud, so equip the Collar *before* the Greaves, or the Collar can't target her.
+
+**Cut check: consistency with earlier reviews.** The only named cut is Kindred Judgment. The 12-08 Resourceful Defense review spared it for a specific reason: with wipes common, a one-sided wipe that moves your non-Angels' counters onto your Angels is better than it looked. That reason still holds. The Collar is a cheap card that adds triggers when you're ahead. Kindred Judgment is a card that rescues games you're losing. In a pod whose typical loss is a wipe followed by a ground race, the card that rescues those games is the one to keep.
+
+**Verdict: NO, narrower.** The Collar is now a real candidate, not a filler card.
+- **What would change it:** you find Kindred Judgment stuck in hand or never cast, or you cut it for any other reason. Then the Collar on Giada is a fair pick for that slot.
