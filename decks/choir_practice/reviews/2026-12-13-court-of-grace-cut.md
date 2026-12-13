@@ -74,3 +74,32 @@ Angelic Accord $2.45 (Scryfall, 2026-12-13 23:18 UTC). Court of Grace $2.39. Wit
 - Moxfield: 403. Last sync 2026-11-16T22:56:16.937Z, plus the user's pasted changes from 12-09 and the swap from 12-10.
 - Scryfall `card_facts.py lookup` and `search`, 2026-12-13 23:18–23:19 UTC.
 - EDHREC card pages for Court of Grace, Angelic Accord and Moonsilver Spear, with their Giada figures, fetched 2026-12-13.
+
+---
+
+## Follow-up (same day): would a 1-mana card fill the slot better? **No. Angelic Accord stays the pick**
+
+The user asked whether Ajani's Welcome or Basilisk Collar would fit Court's slot better, given that Accord costs 4.
+
+> **Ajani's Welcome** `{W}` Enchantment. "Whenever a creature you control enters, you gain 1 life." (Scryfall, 2026-12-13 23:21 UTC, $3.63, no rulings, 0 new combos in `combos.py --add --near`. EDHREC's card page wouldn't load for this name, so no Giada figure.)
+
+**Mana value checks out as a real factor, but not in this swap.**
+- Accord replaces Court, which also costs 4. The curve doesn't change. The 4-drop slot stays at 12 cards, and the 3.59 average doesn't move.
+- A 1-drop *would* lower the curve. But games run turn 10+ (12-08), so the turns where 3 mana matters are few. The question is what each card does over a long game.
+
+**The slot's role is generating threats that survive wipes, and neither 1-drop makes a body.**
+- **Ajani's Welcome** only amplifies. Its 1 life matters only through the payoffs. Thune, Lyra Archangel of Dawn and Exemplar each trigger on every gain. Book, Harbinger, Resplendent and Ob Nixilis need enough life gained by the end step.
+- **The deck already has three "creature enters → gain life" cards**, each a separate lifegain event:
+  - Bishop of Wings: 4 life per Angel.
+  - Righteous Valkyrie: life equal to toughness, per Angel or Cleric.
+  - Seraph Sanctuary: 1 life per Angel.
+  
+  Welcome would be the fourth. Its only new reach is non-Angel tokens (Servos, Spirits, Samurai, Castle Ardenvale's Humans).
+- With Thune out, Welcome is close to a second Cathars' Crusade. Without a payoff, it's close to blank. After a wipe it does nothing until creatures come back.
+- **Steel-man:** for 1 mana it makes every token a payoff trigger, and it helps meet Accord's and Book's conditions. That's an argument for running it *alongside* Accord, which would need a second slot. It isn't an argument for running it instead.
+- **Basilisk Collar:** same finding as this morning's review. It adds a trigger to an existing creature, but makes nothing.
+
+**Rate:** Accord costs 4 once and then makes a 4/4 flying Angel on most turns, which then gets Giada's counters. Over a turn-10+ game, that's the most output per mana of the three.
+
+**Verdict: Angelic Accord, cut Court of Grace. Ajani's Welcome: NO for this slot.** Basilisk Collar: NO (unchanged).
+- **What would change this:** you want an extra slot for lifegain amplification, and Kindred Judgment is cut. Welcome would then compete with the Collar for that slot. Welcome is the better fit there, because it triggers on every creature and token rather than once per combat.
