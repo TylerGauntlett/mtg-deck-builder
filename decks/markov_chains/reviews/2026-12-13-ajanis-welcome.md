@@ -35,3 +35,21 @@ Edgar's eminence and the token makers mean lots of creatures enter. If either li
 - Scryfall `card_facts.py lookup`, 2026-12-13 23:05–23:06 UTC: Ajani's Welcome, Vito, Marauding Blight-Priest, Impact Tremors.
 - EDHREC: unavailable (HTTP 403).
 - Commander Spellbook via `combos.py`, 2026-12-13.
+
+---
+
+## Revision (same day): the user's rate argument. **Verdict stays NO, with a sharper condition**
+
+**The user's point:** with Edgar out (in the command zone or on the battlefield), every Vampire you cast is **two** creatures entering: the Vampire, plus the 1/1 from eminence ("Whenever you cast another Vampire spell ... create a 1/1 black Vampire creature token", verified 23:09 UTC). The list has **36 Vampire creature cards** (script count), so Welcome gains **2 life per Vampire cast**, not the "1 life per creature" this review led with.
+
+**That's correct, and it doubles everything that follows from it:**
+- About 2 life a turn from the casts alone, which comes to roughly 15–20 life over turns 2–10, before any other token makers.
+- With Vito out: 2 life lost by one opponent per cast. With Blight-Priest out: 2 life lost by **each** opponent per cast.
+- With Necropotence out ("Pay 1 life: Exile the top card ..."), 2 life per cast is 2 extra cards per cast.
+
+**Why the verdict doesn't move:**
+1. **Impact Tremors gets the same doubling.** Each cast is also 2 Tremors triggers, so 2 damage to each opponent, with no second card needed. The rate argument lifts both cards equally, and Tremors stays ahead.
+2. **The real question is whether life is ever the constraint.** The 09-06 Necropotence review counted **21 lifegain sources** against **16 cards that cost life**, and it left one question open: *mid-game life totals in this pod*. Welcome's value as fuel for Necropotence and Black Market Connections rests entirely on that answer. Nothing recorded since says life runs short.
+3. **There's still no slot.** If a slot opens (Ghostly Prison, per today's Legion's Landing review), Landing gets it first. Its token is itself a lifelink Vampire that triggers Welcome-style payoffs, and the card becomes a land.
+
+**What would change it:** if you regularly stop paying Necropotence or skip Black Market Connections' modes because your life total is too low, Welcome is a 1-mana fix for that, and it's worth re-running against Ghostly Prison and Legion's Landing together.
