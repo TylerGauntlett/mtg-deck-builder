@@ -67,7 +67,7 @@
   ],
   "legalities": {
     "standard": "legal",
-    "future": "legal",
+    "future": "not_legal",
     "historic": "legal",
     "timeless": "legal",
     "gladiator": "legal",
@@ -132,19 +132,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 1917,
-  "penny_rank": 843,
+  "edhrec_rank": 1895,
+  "penny_rank": 847,
   "preview": {
     "source": "Wizards of the Coast",
     "source_uri": "https://www.tiktok.com/@mtg/video/7294722757462560046",
     "previewed_at": "2023-10-27"
   },
   "prices": {
-    "usd": "8.67",
-    "usd_foil": "12.60",
+    "usd": "11.24",
+    "usd_foil": "11.90",
     "usd_etched": null,
-    "eur": "7.89",
-    "eur_foil": "8.69",
+    "eur": "9.26",
+    "eur_foil": "10.59",
     "tix": "0.02"
   },
   "related_uris": {
