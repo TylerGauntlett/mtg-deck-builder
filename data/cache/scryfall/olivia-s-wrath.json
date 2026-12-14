@@ -5,6 +5,7 @@
   "multiverse_ids": [
     640501
   ],
+  "resource_id": "2E14AF5A0FE9BC57D5E2909A78F2A2020B44F635C33E9411D30DDE86372394A5",
   "mtgo_id": 118810,
   "tcgplayer_id": 525892,
   "cardmarket_id": 743557,
@@ -108,14 +109,14 @@
   "textless": false,
   "booster": false,
   "story_spotlight": false,
-  "edhrec_rank": 2890,
+  "edhrec_rank": 2951,
   "prices": {
-    "usd": "0.45",
+    "usd": "0.73",
     "usd_foil": null,
     "usd_etched": null,
-    "eur": "1.19",
+    "eur": "1.41",
     "eur_foil": null,
-    "tix": "4.60"
+    "tix": "6.66"
   },
   "related_uris": {
     "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=640501&printed=false",

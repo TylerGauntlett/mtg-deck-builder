@@ -46,3 +46,33 @@ Sorin Markov appears in 7.4% of Edgar Markov decks (4001/53795) and in 21.1% of 
 - Scryfall `card_facts.py lookup`, 2026-12-14 01:54–01:55 UTC: Sorin Markov (with rulings), Bloodletter of Aclazotz, Vito, Bloodthirsty Conqueror, Marauding Blight-Priest, Sorin, Imperious Bloodlord.
 - EDHREC `edhrec.py card "Sorin Markov"`, 2026-12-14.
 - Commander Spellbook via `combos.py --add "Sorin Markov" --near`, 2026-12-14: baseline 2, 0 new, 1 near.
+
+---
+
+## Follow-up: "as a replacement for High-Society Hunter" (still NO)
+
+The user named a cut, which is new information. It answers attack point 6 ("there's no room at the top of the curve") and nothing else. Hunter is a fair card to name. It was third runner-up for the cut on 12-07 ("draws on nontoken deaths, and is part of the 13-card draw category"). So the question is now only Sorin vs. Hunter, head to head.
+
+> **High-Society Hunter** `{3}{B}{B}` Creature — Vampire Noble 5/3 (Scryfall 2026-12-14 02:04 UTC)
+> Flying. Whenever this creature attacks, you may sacrifice another creature. If you do, put a +1/+1 counter on this creature. Whenever another nontoken creature dies, draw a card.
+
+Scope check: the draw trigger is "another **nontoken** creature", and it has no "you control". So it also draws when an **opponent's** nontoken creatures die. **Olivia's Wrath** ("Each non-Vampire creature gets -X/-X…") with Hunter out draws a card for each nontoken non-Vampire creature it kills, on any side of the table.
+
+| | Sorin Markov | High-Society Hunter |
+|---|---|---|
+| Cost | 6, `BBB` | 5, `BB` |
+| Vampire spell? | **No.** No Edgar eminence token, and Voldaren Estate's coloured mana can't pay for it | **Yes.** Eminence token, and Estate mana can pay |
+| Card advantage | none | a card for each nontoken creature that dies, any player's; the draw category goes from 13 to 12 if it leaves |
+| Sac outlet | no | yes, on attack |
+| Aggro mode | none (the −3 is reach against one player) | 5-power evasive attacker that grows from Edgar's attack trigger and its own sacrifice |
+| Aristocrats mode | none | turns deaths into cards, supplies a death |
+| Survives a creature wipe | **yes** | no (but draws off everything that dies with it, when it dies at the same time, per its ruling) |
+| Kill line | −3 + Bloodletter on your turn kills one opponent at ≥ 20 | none |
+
+Sorin wins two rows: it survives wipes, and it has the one-opponent kill with Bloodletter. Hunter wins on cost, on tribal payoffs, on card draw, and by serving **both** of the deck's modes. Sorin serves neither. Swapping them takes a creature that bridges the two plans and turns it into a one-opponent burn spell. Attack points 1–3 above are about Sorin himself, and a named cut doesn't touch them.
+
+**Verdict: still NO.** If Hunter is underperforming in your games, cutting it is a reasonable call. But fill the slot with a card that beats Hunter on the rows above, not one that loses most of them.
+
+Price, on its own line: Sorin Markov $8.52 (2026-12-14 01:54 UTC), High-Society Hunter $0.35 (2026-12-14 02:04 UTC). Price isn't a factor.
+
+Extra sources: `card_facts.py lookup` 2026-12-14 02:04 UTC: High-Society Hunter (with rulings), Edgar Markov, Herald's Horn, Voldaren Estate, Olivia's Wrath.
