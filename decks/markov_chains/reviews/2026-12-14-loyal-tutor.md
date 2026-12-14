@@ -86,3 +86,40 @@ Price was not a factor in the verdict.
   - Top commanders are planeswalker decks, led by Tam, the Possibility (65.4%) and Jace, Multiverse Architect (23.9%).
   - Edgar Markov is not among its listed commanders.
 - **Commander Spellbook `combos.py --add "Loyal Tutor" --near`, 2026-12-14:** baseline 2, 0 new, 0 near.
+
+---
+
+## Follow-up: "Loyal Tutor for Sorin, Imperious Bloodlord, to put a Vampire from hand onto the battlefield for free" (still NO)
+
+**This is a new axis, and part of it holds.** Earlier I called Sorin, Imperious Bloodlord "a slow, card-short way to draw" him once Elspeth is gone. That undersold him. His −3 lets you skip a creature's mana cost, which makes him a strong target in his own right.
+
+**Verified (Scryfall 2026-12-14):**
+- His −3 reads: "You may put a Vampire creature card from your hand onto the battlefield."
+- He enters with 4 loyalty, so he can use the −3 the turn he lands.
+- His official rulings don't cover the −3.
+
+**Correction to the premise: this isn't instant speed.** Loyalty abilities can only be activated at sorcery speed, once per turn (Comprehensive Rules 606.3). That's a general rule, not something on the card. Only the Tutor half is an instant.
+
+**What Sorin can put in from hand** (type lines, `cards.json` filtered to the pasted 99, mana value 4 or more):
+- MV 6: Patron of the Vein, Vein Ripper
+- MV 5: Bloodthirsty Conqueror, Carmen
+- MV 4: Bloodline Keeper, Elenda, Twilight Prophet, Sanctum Seeker, Henrika, Edgar Charmed Groom, Bloodletter, Baron Bertram
+
+Edgar Markov is MV 6 too, but he starts in the command zone, not your hand, so Sorin can't put him in.
+
+### The best version of the line
+1. Cast Loyal Tutor at the end of an opponent's turn 2.
+2. Draw Sorin on turn 3.
+3. Cast Sorin (3 mana) and use the −3 to put in Vein Ripper or Patron.
+
+That's a 6-drop on turn 3, roughly 3 turns early, and Sorin may stay on the battlefield at 1 loyalty. It's a real tempo play.
+
+### Why it still doesn't earn a slot
+1. **The line needs three cards** (Tutor, Sorin, and a big Vampire already in hand), and the Tutor still costs a card. In the first 9 cards, the chance of holding one of the four 5–6 drops is about **32%**: 1 − (90·89·88·87)/(99·98·97·96). Using the −3 on a 4-drop saves 1 mana.
+2. **Putting a creature onto the battlefield isn't casting it.** Edgar's eminence only triggers on "cast another Vampire spell", so the cheated Vampire makes no token. In this deck, casting a Vampire for full price comes with a bonus token that the cheat gives up.
+3. **What it adds is small.** Sorin is already in the 99, so the cheat already happens whenever you draw him. Loyal Tutor only gives you a second chance at it, and only early, when you have a big Vampire in hand. It's mana savings once a game, if conditions line up. By the rubric's effect × frequency test, that's additive, not multiplicative.
+4. **It still has to beat Forerunner of the Legion,** and this axis doesn't change that comparison. Forerunner can find the big Vampire that Sorin would put in. It gives you the eminence token and leaves a body behind.
+
+Adding up the two targets: the Elspeth line was too narrow, and the Sorin cheat line is real but needs three specific cards. Together they still don't beat the cheapest card in the deck.
+
+**Verdict: still NO.** It would move if the deck ran enough Sorin-style effects that put Vampires in from hand, so that finding Sorin is consistently worth a card. One planeswalker with that ability isn't enough.
