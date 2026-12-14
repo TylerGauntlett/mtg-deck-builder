@@ -118,19 +118,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 997,
-  "penny_rank": 6444,
+  "edhrec_rank": 995,
+  "penny_rank": 6456,
   "preview": {
     "source": "ComicBook.com",
     "source_uri": "https://comicbook.com/gaming/news/magic-the-gathering-outlaws-thunder-junction-card-spoilers/",
     "previewed_at": "2024-03-30"
   },
   "prices": {
-    "usd": "3.72",
-    "usd_foil": "4.40",
+    "usd": "3.38",
+    "usd_foil": "4.35",
     "usd_etched": null,
-    "eur": "2.21",
-    "eur_foil": "3.24",
+    "eur": "2.32",
+    "eur_foil": "3.36",
     "tix": "0.02"
   },
   "related_uris": {
