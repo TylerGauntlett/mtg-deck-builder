@@ -4,7 +4,9 @@ Moxfield is where the decklist is edited, so it is the only list that is ever
 right.  ``meta.json`` holds the deck's URL under ``source``.
 
 The API answers 403 to urllib's default User-Agent, so the header here is not
-optional.
+optional.  It also answers 403 to any request from a hosting network (cloud
+machines, CI, most VPNs) that carries no Moxfield API key; that 403's body says
+so, and it is passed on in the error rather than a bare status code.
 """
 
 from __future__ import annotations
@@ -41,6 +43,10 @@ def pull(source: str) -> tuple[list[tuple[int, str]], str]:
     try:
         with urllib.request.urlopen(request, timeout=30) as response:
             deck = json.load(response)
+    except urllib.error.HTTPError as error:
+        body = error.read(500).decode("utf-8", "replace").strip()
+        detail = f"HTTP {error.code}" + (f": {body}" if body else "")
+        raise MoxfieldUnavailable(f"Moxfield refused the request ({detail})") from error
     except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as error:
         raise MoxfieldUnavailable(f"Moxfield unreachable: {error}") from error
 

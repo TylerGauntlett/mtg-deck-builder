@@ -15,6 +15,12 @@ Public decks need no key, but **the API returns 403 to Python's default
 `User-Agent`**. Use `scripts/build_card_details.py`, which goes through
 `scripts/moxfield.py` and sets a descriptive one.
 
+It also returns 403 to **any request from a hosting network** (cloud sessions,
+CI, most VPNs) without a Moxfield API key: the body reads "Requests from hosting
+networks need a Moxfield API key". No User-Agent gets past that. Either sync from
+a home connection, or get a key from support@moxfield.com and have it injected
+for `api2.moxfield.com` (in a cloud session, as an environment network secret).
+
 Shape: `boards.<board>.cards.*` → `{quantity, card: {name, ...}}`, plus top-level
 `lastUpdatedAtUtc`. The deck is `commanders`, `companions` and `mainboard`.
 `sideboard` and `maybeboard` are not in the deck.
