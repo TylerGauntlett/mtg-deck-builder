@@ -113,18 +113,18 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 4612,
+  "edhrec_rank": 4562,
   "preview": {
     "source": "AspirantCCG",
     "source_uri": "https://www.twitch.tv/videos/1038655665",
     "previewed_at": "2021-05-28"
   },
   "prices": {
-    "usd": "0.33",
-    "usd_foil": "0.45",
+    "usd": "0.37",
+    "usd_foil": "0.50",
     "usd_etched": null,
-    "eur": "0.16",
-    "eur_foil": "0.51",
+    "eur": "0.13",
+    "eur_foil": "0.43",
     "tix": "0.03"
   },
   "related_uris": {

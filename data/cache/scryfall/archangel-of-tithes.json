@@ -49,7 +49,7 @@
   ],
   "legalities": {
     "standard": "legal",
-    "future": "legal",
+    "future": "not_legal",
     "historic": "legal",
     "timeless": "legal",
     "gladiator": "legal",
@@ -114,19 +114,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 2087,
-  "penny_rank": 6932,
+  "edhrec_rank": 2041,
+  "penny_rank": 7152,
   "preview": {
     "source": "Wizards of the Coast",
     "source_uri": "https://twitter.com/mtgjp/status/1772949378887557580",
     "previewed_at": "2024-03-27"
   },
   "prices": {
-    "usd": "4.13",
-    "usd_foil": "5.08",
+    "usd": "3.02",
+    "usd_foil": "4.92",
     "usd_etched": null,
-    "eur": "3.28",
-    "eur_foil": "4.03",
+    "eur": "3.44",
+    "eur_foil": "3.26",
     "tix": "0.02"
   },
   "related_uris": {
