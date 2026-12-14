@@ -1,24 +1,24 @@
 {
   "deck": "markov_chains",
   "source": "https://moxfield.com/decks/Sr3op2p6G0m0Msv1n_jLZw",
-  "moxfield_updated": "2026-12-07T04:41:38.987Z",
+  "moxfield_updated": "pasted list 2026-12-14 (Moxfield unreachable)",
   "stats": {
     "cards": 100,
     "distinct": 90,
     "lands": 34,
-    "avg_mana_value_nonland": 2.98,
+    "avg_mana_value_nonland": 2.94,
     "type_counts": {
-      "Creature": 38,
+      "Creature": 35,
       "Land": 34,
-      "Artifact": 9,
+      "Enchantment": 10,
+      "Artifact": 8,
       "Instant": 8,
-      "Enchantment": 7,
-      "Planeswalker": 2,
+      "Planeswalker": 3,
       "Sorcery": 2
     },
     "color_pips": {
-      "B": 62,
-      "W": 22,
+      "B": 61,
+      "W": 23,
       "R": 4
     },
     "game_changers": [
@@ -78,8 +78,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 3206,
-      "price_usd": "41.42",
+      "edhrec_rank": 3211,
+      "price_usd": "42.33",
       "all_parts": [
         {
           "name": "Vampire",
@@ -421,46 +421,6 @@
       "oracle_id": "53f7c868-b03e-4fc2-8dcf-a75bbfa3272b"
     },
     {
-      "name": "Herald's Horn",
-      "qty": 1,
-      "mana_cost": "{3}",
-      "cmc": 3.0,
-      "type_line": "Artifact",
-      "layout": "normal",
-      "colors": [],
-      "color_identity": [],
-      "produced_mana": [],
-      "keywords": [],
-      "power": null,
-      "toughness": null,
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Herald's Horn",
-          "mana_cost": "{3}",
-          "type_line": "Artifact",
-          "oracle_text": "As this artifact enters, choose a creature type.\nCreature spells you cast of the chosen type cost {1} less to cast.\nAt the beginning of your upkeep, look at the top card of your library. If it's a creature card of the chosen type, you may reveal it and put it into your hand.",
-          "power": null,
-          "toughness": null,
-          "loyalty": null,
-          "defense": null,
-          "colors": []
-        }
-      ],
-      "rarity": "uncommon",
-      "set": "trc",
-      "set_name": "Star Trek Commander",
-      "released_at": "2026-11-13",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 156,
-      "price_usd": "2.00",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/trc/493/heralds-horn?utm_source=api",
-      "oracle_id": "c02c5547-b9c9-4b2d-9d12-e87bfba8f2d2"
-    },
-    {
       "name": "Impact Tremors",
       "qty": 1,
       "mana_cost": "{1}{R}",
@@ -500,7 +460,7 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 197,
+      "edhrec_rank": 206,
       "price_usd": null,
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/fdn/717/impact-tremors?utm_source=api",
@@ -770,8 +730,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 4019,
-      "price_usd": "5.95",
+      "edhrec_rank": 4031,
+      "price_usd": "6.13",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/inr/133/sorin-imperious-bloodlord?utm_source=api",
       "oracle_id": "fee680c6-afe2-4321-9d8a-8f81a612a53b"
@@ -1005,7 +965,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 159,
-      "price_usd": "7.27",
+      "price_usd": "6.97",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/soc/146/ghostly-prison?utm_source=api",
       "oracle_id": "e828b189-0e8f-43b8-b909-4c23e742e028"
@@ -1096,8 +1056,8 @@
       "reserved": false,
       "game_changer": true,
       "commander_legal": "legal",
-      "edhrec_rank": 508,
-      "price_usd": "36.97",
+      "edhrec_rank": 528,
+      "price_usd": "33.68",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ima/98/necropotence?utm_source=api",
       "oracle_id": "94a844d2-0574-45a7-b347-e0e329767c42"
@@ -1866,8 +1826,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 3111,
-      "price_usd": "1.45",
+      "edhrec_rank": 3117,
+      "price_usd": "1.56",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/voc/157/stromkirk-captain?utm_source=api",
       "oracle_id": "599c3fd6-3309-4b5d-adec-9c4062848ad5"
@@ -2052,8 +2012,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 995,
-      "price_usd": "2.41",
+      "edhrec_rank": 996,
+      "price_usd": "2.60",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/lcc/267/cruel-celebrant?utm_source=api",
       "oracle_id": "3ee78cfc-0e9e-4737-a7e2-b42f94228040"
@@ -2199,52 +2159,6 @@
       "oracle_id": "b693c3de-2eaf-4850-b405-e79d00adefda"
     },
     {
-      "name": "Shared Animosity",
-      "qty": 1,
-      "mana_cost": "{2}{R}",
-      "cmc": 3.0,
-      "type_line": "Enchantment",
-      "layout": "normal",
-      "colors": [
-        "R"
-      ],
-      "color_identity": [
-        "R"
-      ],
-      "produced_mana": [],
-      "keywords": [],
-      "power": null,
-      "toughness": null,
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Shared Animosity",
-          "mana_cost": "{2}{R}",
-          "type_line": "Enchantment",
-          "oracle_text": "Whenever a creature you control attacks, it gets +1/+0 until end of turn for each other attacking creature that shares a creature type with it.",
-          "power": null,
-          "toughness": null,
-          "loyalty": null,
-          "defense": null,
-          "colors": [
-            "R"
-          ]
-        }
-      ],
-      "rarity": "rare",
-      "set": "trc",
-      "set_name": "Star Trek Commander",
-      "released_at": "2026-11-13",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 687,
-      "price_usd": "0.61",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/trc/454/shared-animosity?utm_source=api",
-      "oracle_id": "a27445db-33f2-4571-98b5-83206b797484"
-    },
-    {
       "name": "Talisman of Indulgence",
       "qty": 1,
       "mana_cost": "{2}",
@@ -2336,52 +2250,6 @@
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/soc/382/isolated-chapel?utm_source=api",
       "oracle_id": "7e5d9efe-48a9-434b-bb09-056e0e09cc9a"
-    },
-    {
-      "name": "Anowon, the Ruin Sage",
-      "qty": 1,
-      "mana_cost": "{3}{B}{B}",
-      "cmc": 5.0,
-      "type_line": "Legendary Creature — Vampire Shaman",
-      "layout": "normal",
-      "colors": [
-        "B"
-      ],
-      "color_identity": [
-        "B"
-      ],
-      "produced_mana": [],
-      "keywords": [],
-      "power": "4",
-      "toughness": "3",
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Anowon, the Ruin Sage",
-          "mana_cost": "{3}{B}{B}",
-          "type_line": "Legendary Creature — Vampire Shaman",
-          "oracle_text": "At the beginning of your upkeep, each player sacrifices a non-Vampire creature of their choice.",
-          "power": "4",
-          "toughness": "3",
-          "loyalty": null,
-          "defense": null,
-          "colors": [
-            "B"
-          ]
-        }
-      ],
-      "rarity": "rare",
-      "set": "voc",
-      "set_name": "Crimson Vow Commander",
-      "released_at": "2021-11-19",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 5386,
-      "price_usd": "2.44",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/voc/118/anowon-the-ruin-sage?utm_source=api",
-      "oracle_id": "0c201f79-9eca-48c8-88ba-a20fa6918a07"
     },
     {
       "name": "Elenda, the Dusk Rose",
@@ -2483,8 +2351,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 1173,
-      "price_usd": "3.43",
+      "edhrec_rank": 1182,
+      "price_usd": "4.22",
       "all_parts": [
         {
           "name": "City's Blessing",
@@ -2535,8 +2403,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 6129,
-      "price_usd": "1.30",
+      "edhrec_rank": 6227,
+      "price_usd": "0.93",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/rix/9/forerunner-of-the-legion?utm_source=api",
       "oracle_id": "439537ca-53c1-47cb-9174-5872c3c46288"
@@ -2584,7 +2452,7 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 3156,
+      "edhrec_rank": 3163,
       "price_usd": "0.50",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/lcc/275/legion-lieutenant?utm_source=api",
@@ -2630,7 +2498,7 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 2394,
+      "edhrec_rank": 2400,
       "price_usd": "0.31",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/j25/485/sanctum-seeker?utm_source=api",
@@ -2868,7 +2736,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 1094,
-      "price_usd": "0.31",
+      "price_usd": "0.32",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/fdn/178/marauding-blight-priest?utm_source=api",
       "oracle_id": "814b87fe-2a75-4ff2-8637-7e69e3fb285b"
@@ -2909,8 +2777,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 139,
-      "price_usd": "3.54",
+      "edhrec_rank": 137,
+      "price_usd": "3.69",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/soc/422/war-room?utm_source=api",
       "oracle_id": "71c52bf5-2a5d-488e-8b15-7ef290e4b77d"
@@ -3048,8 +2916,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 2554,
-      "price_usd": "0.37",
+      "edhrec_rank": 2564,
+      "price_usd": "0.36",
       "all_parts": [
         {
           "name": "Blood",
@@ -3276,8 +3144,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 2890,
-      "price_usd": "0.45",
+      "edhrec_rank": 2951,
+      "price_usd": "0.73",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/lcc/205/olivias-wrath?utm_source=api",
       "oracle_id": "9aebd891-c8c5-4309-a07b-6cab1b204172"
@@ -3374,8 +3242,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 128,
-      "price_usd": "13.43",
+      "edhrec_rank": 126,
+      "price_usd": "15.07",
       "all_parts": [
         {
           "name": "Treasure",
@@ -3390,54 +3258,6 @@
       ],
       "scryfall_uri": "https://scryfall.com/card/msc/155/black-market-connections?utm_source=api",
       "oracle_id": "d2664f28-49e1-46f8-a863-b217e961a57c"
-    },
-    {
-      "name": "Clever Concealment",
-      "qty": 1,
-      "mana_cost": "{2}{W}{W}",
-      "cmc": 4.0,
-      "type_line": "Instant",
-      "layout": "normal",
-      "colors": [
-        "W"
-      ],
-      "color_identity": [
-        "W"
-      ],
-      "produced_mana": [],
-      "keywords": [
-        "Convoke"
-      ],
-      "power": null,
-      "toughness": null,
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Clever Concealment",
-          "mana_cost": "{2}{W}{W}",
-          "type_line": "Instant",
-          "oracle_text": "Convoke (Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature's color.)\nAny number of target nonland permanents you control phase out. (Treat them and anything attached to them as though they don't exist until your next turn.)",
-          "power": null,
-          "toughness": null,
-          "loyalty": null,
-          "defense": null,
-          "colors": [
-            "W"
-          ]
-        }
-      ],
-      "rarity": "rare",
-      "set": "msc",
-      "set_name": "Marvel Super Heroes Commander",
-      "released_at": "2026-06-26",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 529,
-      "price_usd": "4.02",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/msc/125/clever-concealment?utm_source=api",
-      "oracle_id": "42bb7ea9-f6e4-4551-8d93-3b1eae84b865"
     },
     {
       "name": "Mirkwood Bats",
@@ -3482,7 +3302,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 233,
-      "price_usd": "1.92",
+      "price_usd": "1.86",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/ltr/95/mirkwood-bats?utm_source=api",
       "oracle_id": "0636b6c3-0662-420a-b30d-f0a14e7c512d"
@@ -3530,7 +3350,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 873,
-      "price_usd": "36.48",
+      "price_usd": "35.93",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/lci/92/bloodletter-of-aclazotz?utm_source=api",
       "oracle_id": "469956a2-7cd4-4695-b8f4-c841526f160d"
@@ -3680,8 +3500,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 2872,
-      "price_usd": "7.45",
+      "edhrec_rank": 2888,
+      "price_usd": "7.58",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/mkm/110/vein-ripper?utm_source=api",
       "oracle_id": "f83a768c-162d-46f0-8ebd-d9c6b2c69322"
@@ -3784,8 +3604,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 804,
-      "price_usd": "40.61",
+      "edhrec_rank": 807,
+      "price_usd": "40.63",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/fdn/58/bloodthirsty-conqueror?utm_source=api",
       "oracle_id": "fd505c02-c59e-476d-8e88-35da862ddc23"
@@ -3878,8 +3698,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 480,
-      "price_usd": "20.10",
+      "edhrec_rank": 479,
+      "price_usd": "19.24",
       "all_parts": [
         {
           "name": "Warrior",
@@ -3940,67 +3760,6 @@
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/tdm/86/qarsi-revenant?utm_source=api",
       "oracle_id": "bbea79bc-71d4-4100-92f4-783c2c4b46da"
-    },
-    {
-      "name": "Bloodline Recollector // Ancestral Craving",
-      "qty": 1,
-      "mana_cost": "{1}{B} // {B}",
-      "cmc": 2.0,
-      "type_line": "Creature — Vampire Warlock // Instant",
-      "layout": "prepare",
-      "colors": [
-        "B"
-      ],
-      "color_identity": [
-        "B"
-      ],
-      "produced_mana": [],
-      "keywords": [
-        "Prepared"
-      ],
-      "power": "2",
-      "toughness": "2",
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Bloodline Recollector",
-          "mana_cost": "{1}{B}",
-          "type_line": "Creature — Vampire Warlock",
-          "oracle_text": "At the beginning of each end step, if three or more creatures died this turn, this creature becomes prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.)",
-          "power": "2",
-          "toughness": "2",
-          "loyalty": null,
-          "defense": null,
-          "colors": [
-            "B"
-          ]
-        },
-        {
-          "name": "Ancestral Craving",
-          "mana_cost": "{B}",
-          "type_line": "Instant",
-          "oracle_text": "Target player draws three cards and loses 3 life.",
-          "power": null,
-          "toughness": null,
-          "loyalty": null,
-          "defense": null,
-          "colors": [
-            "B"
-          ]
-        }
-      ],
-      "rarity": "mythic",
-      "set": "fra",
-      "set_name": "Reality Fracture",
-      "released_at": "2026-10-02",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 11607,
-      "price_usd": "3.63",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/fra/49/bloodline-recollector-ancestral-craving?utm_source=api",
-      "oracle_id": "c8e9a7e1-28ae-40e3-8715-1bb0aa2057c7"
     },
     {
       "name": "Edgar, Ancient Bloodlord",
@@ -4092,7 +3851,7 @@
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 491,
-      "price_usd": "11.19",
+      "price_usd": "11.86",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/j25/71/vito-thorn-of-the-dusk-rose?utm_source=api",
       "oracle_id": "7336a541-3ae9-4ab2-acb8-f574c0a5b3a9"
@@ -4139,8 +3898,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 432,
-      "price_usd": "3.74",
+      "edhrec_rank": 434,
+      "price_usd": "3.72",
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/tdc/140/welcoming-vampire?utm_source=api",
       "oracle_id": "605c1ee0-5e8a-4e0a-a99b-42a38873f822"
@@ -4295,54 +4054,6 @@
       "oracle_id": "82b6a283-9897-4ce1-8de3-e7579cc9b75b"
     },
     {
-      "name": "High-Society Hunter",
-      "qty": 1,
-      "mana_cost": "{3}{B}{B}",
-      "cmc": 5.0,
-      "type_line": "Creature — Vampire Noble",
-      "layout": "normal",
-      "colors": [
-        "B"
-      ],
-      "color_identity": [
-        "B"
-      ],
-      "produced_mana": [],
-      "keywords": [
-        "Flying"
-      ],
-      "power": "5",
-      "toughness": "3",
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "High-Society Hunter",
-          "mana_cost": "{3}{B}{B}",
-          "type_line": "Creature — Vampire Noble",
-          "oracle_text": "Flying\nWhenever this creature attacks, you may sacrifice another creature. If you do, put a +1/+1 counter on this creature.\nWhenever another nontoken creature dies, draw a card.",
-          "power": "5",
-          "toughness": "3",
-          "loyalty": null,
-          "defense": null,
-          "colors": [
-            "B"
-          ]
-        }
-      ],
-      "rarity": "rare",
-      "set": "fdn",
-      "set_name": "Foundations",
-      "released_at": "2024-11-15",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 4428,
-      "price_usd": "0.37",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/fdn/61/high-society-hunter?utm_source=api",
-      "oracle_id": "0dc158ba-7ec8-4558-91f5-0a87ef8380d4"
-    },
-    {
       "name": "Elspeth, Storm Slayer",
       "qty": 1,
       "mana_cost": "{3}{W}{W}",
@@ -4382,8 +4093,8 @@
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 620,
-      "price_usd": "55.03",
+      "edhrec_rank": 617,
+      "price_usd": "59.05",
       "all_parts": [
         {
           "name": "Soldier",
@@ -4393,6 +4104,318 @@
       ],
       "scryfall_uri": "https://scryfall.com/card/tdm/11/elspeth-storm-slayer?utm_source=api",
       "oracle_id": "f78af825-023a-42e9-8374-5c52303a1417"
+    },
+    {
+      "name": "All-Out Assault",
+      "qty": 1,
+      "mana_cost": "{2}{R}{W}{B}",
+      "cmc": 5.0,
+      "type_line": "Enchantment",
+      "layout": "normal",
+      "colors": [
+        "B",
+        "R",
+        "W"
+      ],
+      "color_identity": [
+        "B",
+        "R",
+        "W"
+      ],
+      "produced_mana": [],
+      "keywords": [],
+      "power": null,
+      "toughness": null,
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "All-Out Assault",
+          "mana_cost": "{2}{R}{W}{B}",
+          "type_line": "Enchantment",
+          "oracle_text": "Creatures you control get +1/+1 and have deathtouch.\nWhen this enchantment enters, if it's your main phase, there is an additional combat phase after this phase followed by an additional main phase. When you next attack this turn, untap each creature you control.",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": [
+            "B",
+            "R",
+            "W"
+          ]
+        }
+      ],
+      "rarity": "mythic",
+      "set": "tdm",
+      "set_name": "Tarkir: Dragonstorm",
+      "released_at": "2025-04-11",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 3434,
+      "price_usd": "3.60",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/tdm/167/all-out-assault?utm_source=api",
+      "oracle_id": "de8c0e2d-3207-4bc6-83ef-91e33b26a981"
+    },
+    {
+      "name": "Bastion of Remembrance",
+      "qty": 1,
+      "mana_cost": "{2}{B}",
+      "cmc": 3.0,
+      "type_line": "Enchantment",
+      "layout": "normal",
+      "colors": [
+        "B"
+      ],
+      "color_identity": [
+        "B"
+      ],
+      "produced_mana": [],
+      "keywords": [],
+      "power": null,
+      "toughness": null,
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Bastion of Remembrance",
+          "mana_cost": "{2}{B}",
+          "type_line": "Enchantment",
+          "oracle_text": "When this enchantment enters, create a 1/1 white Human Soldier creature token.\nWhenever a creature you control dies, each opponent loses 1 life and you gain 1 life.",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": [
+            "B"
+          ]
+        }
+      ],
+      "rarity": "uncommon",
+      "set": "tle",
+      "set_name": "Avatar: The Last Airbender Eternal",
+      "released_at": "2025-11-21",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 324,
+      "price_usd": "0.30",
+      "all_parts": [
+        {
+          "name": "Human Soldier",
+          "component": "token",
+          "type_line": "Token Creature — Human Soldier"
+        }
+      ],
+      "scryfall_uri": "https://scryfall.com/card/tle/160/bastion-of-remembrance?utm_source=api",
+      "oracle_id": "c7f33cea-2ec8-4081-9208-a5b1d86721b3"
+    },
+    {
+      "name": "Caretaker's Talent",
+      "qty": 1,
+      "mana_cost": "{2}{W}",
+      "cmc": 3.0,
+      "type_line": "Enchantment — Class",
+      "layout": "class",
+      "colors": [
+        "W"
+      ],
+      "color_identity": [
+        "W"
+      ],
+      "produced_mana": [],
+      "keywords": [],
+      "power": null,
+      "toughness": null,
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Caretaker's Talent",
+          "mana_cost": "{2}{W}",
+          "type_line": "Enchantment — Class",
+          "oracle_text": "(Gain the next level as a sorcery to add its ability.)\nWhenever one or more tokens you control enter, draw a card. This ability triggers only once each turn.\n{W}: Level 2\nWhen this Class becomes level 2, create a token that's a copy of target token you control.\n{3}{W}: Level 3\nCreature tokens you control get +2/+2.",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": [
+            "W"
+          ]
+        }
+      ],
+      "rarity": "rare",
+      "set": "blb",
+      "set_name": "Bloomburrow",
+      "released_at": "2024-08-02",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 642,
+      "price_usd": "12.43",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/blb/6/caretakers-talent?utm_source=api",
+      "oracle_id": "c97957a2-8310-4cff-8aad-871b7901d124"
+    },
+    {
+      "name": "Legion's Landing // Adanto, the First Fort",
+      "qty": 1,
+      "mana_cost": "",
+      "cmc": 1.0,
+      "type_line": "Legendary Enchantment // Legendary Land",
+      "layout": "transform",
+      "colors": [],
+      "color_identity": [
+        "W"
+      ],
+      "produced_mana": [
+        "W"
+      ],
+      "keywords": [
+        "Transform"
+      ],
+      "power": null,
+      "toughness": null,
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Legion's Landing",
+          "mana_cost": "{W}",
+          "type_line": "Legendary Enchantment",
+          "oracle_text": "When Legion's Landing enters, create a 1/1 white Vampire creature token with lifelink.\nWhen you attack with three or more creatures, transform Legion's Landing.",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": [
+            "W"
+          ]
+        },
+        {
+          "name": "Adanto, the First Fort",
+          "mana_cost": "",
+          "type_line": "Legendary Land",
+          "oracle_text": "(Transforms from Legion's Landing.)\n{T}: Add {W}.\n{2}{W}, {T}: Create a 1/1 white Vampire creature token with lifelink.",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": []
+        }
+      ],
+      "rarity": "rare",
+      "set": "xln",
+      "set_name": "Ixalan",
+      "released_at": "2017-09-29",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 3974,
+      "price_usd": "2.34",
+      "all_parts": [
+        {
+          "name": "Ixalan Checklist",
+          "component": "combo_piece",
+          "type_line": "Card"
+        },
+        {
+          "name": "Vampire",
+          "component": "token",
+          "type_line": "Token Creature — Vampire"
+        }
+      ],
+      "scryfall_uri": "https://scryfall.com/card/xln/22/legions-landing-adanto-the-first-fort?utm_source=api",
+      "oracle_id": "f7d8b91b-6541-4d3e-af51-7e000eac69c1"
+    },
+    {
+      "name": "Rebuff the Wicked",
+      "qty": 1,
+      "mana_cost": "{W}",
+      "cmc": 1.0,
+      "type_line": "Instant",
+      "layout": "normal",
+      "colors": [
+        "W"
+      ],
+      "color_identity": [
+        "W"
+      ],
+      "produced_mana": [],
+      "keywords": [],
+      "power": null,
+      "toughness": null,
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Rebuff the Wicked",
+          "mana_cost": "{W}",
+          "type_line": "Instant",
+          "oracle_text": "Counter target spell that targets a permanent you control.",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": [
+            "W"
+          ]
+        }
+      ],
+      "rarity": "uncommon",
+      "set": "tsr",
+      "set_name": "Time Spiral Remastered",
+      "released_at": "2021-03-19",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 1509,
+      "price_usd": "5.90",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/tsr/35/rebuff-the-wicked?utm_source=api",
+      "oracle_id": "f5822e53-ddec-4c77-bcf4-091e35c1e731"
+    },
+    {
+      "name": "Sorin Markov",
+      "qty": 1,
+      "mana_cost": "{3}{B}{B}{B}",
+      "cmc": 6.0,
+      "type_line": "Legendary Planeswalker — Sorin",
+      "layout": "normal",
+      "colors": [
+        "B"
+      ],
+      "color_identity": [
+        "B"
+      ],
+      "produced_mana": [],
+      "keywords": [],
+      "power": null,
+      "toughness": null,
+      "loyalty": "4",
+      "faces": [
+        {
+          "name": "Sorin Markov",
+          "mana_cost": "{3}{B}{B}{B}",
+          "type_line": "Legendary Planeswalker — Sorin",
+          "oracle_text": "+2: Sorin Markov deals 2 damage to any target and you gain 2 life.\n−3: Target opponent's life total becomes 10.\n−7: You control target player during that player's next turn.",
+          "power": null,
+          "toughness": null,
+          "loyalty": "4",
+          "defense": null,
+          "colors": [
+            "B"
+          ]
+        }
+      ],
+      "rarity": "mythic",
+      "set": "m12",
+      "set_name": "Magic 2012",
+      "released_at": "2011-07-15",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 4325,
+      "price_usd": "8.52",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/m12/109/sorin-markov?utm_source=api",
+      "oracle_id": "c151e8b7-4b28-4f03-8a81-9bf623f893d7"
     }
   ]
 }
