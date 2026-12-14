@@ -1,4 +1,4 @@
-# Sorin Markov (2026-12-14): NO
+# Sorin Markov (2026-12-14): ADD, cut High-Society Hunter (revised from NO, see follow-up 2)
 
 **STALE SYNC.** Moxfield returned HTTP 403. This uses the last sync, Moxfield updated **2026-12-07T04:41:38.987Z**. No cut is named, so nothing here depends on the list being current.
 
@@ -76,3 +76,51 @@ Sorin wins two rows: it survives wipes, and it has the one-opponent kill with Bl
 Price, on its own line: Sorin Markov $8.52 (2026-12-14 01:54 UTC), High-Society Hunter $0.35 (2026-12-14 02:04 UTC). Price isn't a factor.
 
 Extra sources: `card_facts.py lookup` 2026-12-14 02:04 UTC: High-Society Hunter (with rulings), Edgar Markov, Herald's Horn, Voldaren Estate, Olivia's Wrath.
+
+---
+
+## Follow-up 2: "set the runaway leader to 10, then drain the rest" (verdict moves to ADD)
+
+**This is a new axis, and it holds.** I scored the −3 as burn that should hit the whole table, and as a kill that needs Bloodletter. The user is using it differently: to deal with the leader. Target the one player who matters, then point the deck's **targeted** drains at them for the last 10. I hadn't evaluated it that way. I was also wrong to call "one player runs away" meta-tuning. That's a general multiplayer situation, not tuning against a specific opponent.
+
+### Can the deck reasonably do the last 10? Drain sources by scope (Scryfall 2026-12-14)
+
+- **Can be aimed at the leader:**
+  - Blood Artist ("another creature dies, target player loses 1")
+  - Vein Ripper ("Whenever a creature dies, target opponent loses 2 life")
+  - Vito ("Whenever you gain life, target opponent loses that much life")
+- **Hits each opponent, the leader included:**
+  - Cruel Celebrant (your creature or planeswalker dies)
+  - Sanctum Seeker (a Vampire you control attacks)
+  - Impact Tremors (a creature you control enters)
+  - Marauding Blight-Priest (you gain life)
+- **Doubles on your turn:** Bloodletter of Aclazotz, which turns 10 into 5.
+
+That's seven drain sources, three of them targeted, plus a doubler. On an Edgar token board, 10 to one player is realistic. The claim checks out.
+
+### Re-scoring the attack points
+
+1. **"Hits one of three"**: **withdrawn.** Against the leader, one target is the point. The other two weren't going to win anyway.
+2. **"The kill needs Bloodletter"**: **withdrawn.** Any of the seven drain sources finishes the job. Bloodletter just makes it faster.
+3. **"Gets worse as the game goes on"**: **mostly answered.** A player who is running away is usually the one with a high life total, so the −3 is worth the most in the exact spot it's meant for.
+4. **"The +2 is small"**: still true, and it doesn't matter. The +2 is a bonus.
+5. **"Doesn't help either mode"**: **revised.** It amplifies the drain plan. Against a leader at 35, it cuts the drain needed from 35 to 10. No other card in the deck does that.
+6. **Slot**: Hunter, named by the user.
+
+### What still counts against it
+
+- **It doesn't touch the leader's board.** If they're ahead on battlefield, not life, they can still swing at you at 10 life. Sorin turns the game into a race you're set up to win. He doesn't stop their engine. Pair the −3 with removal, or cast it when your drain is already on the battlefield.
+- **Sorin usually dies afterwards.** He drops to 1 loyalty. Treat him as a 6-mana sorcery that may leave a body behind.
+- **Losing Hunter costs real things:** a Vampire spell, a 5-power flier, a card for each nontoken death, and an on-attack sacrifice outlet. Draw goes from 13 cards to 12, and the 5-drop creature count goes down by one. Hunter only draws off **nontoken** deaths, and most of this deck's deaths are tokens, so the draw is smaller than it looks.
+
+### Head to head, re-scored
+
+Hunter is a good value creature that's already been the runner-up cut. Sorin does something no other card in the 99 does. He takes 20–30 life off the most dangerous player in one action, and seven drain sources finish them. The closing filter from the rubric applies: what survives scrutiny is **multiplicative**. Against a high-life leader, the −3 multiplies the effect of every drain source in the deck. Hunter's draw is additive, in a category 13 cards deep.
+
+**Verdict: ADD Sorin Markov, cut High-Society Hunter.** It still holds with Hunter's price at zero and Sorin's at zero.
+
+Price, on its own line: Sorin Markov $8.52 (2026-12-14 01:54 UTC), High-Society Hunter $0.35 (2026-12-14 02:04 UTC). Within the $40 cap.
+
+**Confirm Hunter is still in the deck**: the Moxfield sync is stale (403, last sync 2026-12-07T04:41:38.987Z).
+
+Extra sources: `card_facts.py lookup` 2026-12-14: Cruel Celebrant, Sanctum Seeker, Vein Ripper, Impact Tremors.
