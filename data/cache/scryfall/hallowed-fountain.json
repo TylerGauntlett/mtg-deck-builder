@@ -5,6 +5,7 @@
   "multiverse_ids": [],
   "resource_id": "09D7AA473BA49A26B7226B6FFBABC6649FD33752CA0B652F43410802868221DF",
   "mtgo_id": 158712,
+  "arena_id": 106863,
   "tcgplayer_id": 729643,
   "cardmarket_id": 918004,
   "name": "Hallowed Fountain",
@@ -115,14 +116,14 @@
   "promo_types": [
     "universesbeyond"
   ],
-  "edhrec_rank": 59,
+  "edhrec_rank": 57,
   "penny_rank": 19,
   "prices": {
-    "usd": "7.22",
-    "usd_foil": "8.08",
+    "usd": "5.84",
+    "usd_foil": "6.76",
     "usd_etched": null,
-    "eur": "6.89",
-    "eur_foil": "7.58",
+    "eur": "7.26",
+    "eur_foil": "7.73",
     "tix": "0.02"
   },
   "related_uris": {
