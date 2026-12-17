@@ -163,19 +163,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 7722,
-  "penny_rank": 3700,
+  "edhrec_rank": 7826,
+  "penny_rank": 3838,
   "preview": {
     "source": "Wizards of the Coast",
     "source_uri": "https://magic.wizards.com/en/articles/archive/card-preview/henrika-domnathi-2021-11-02",
     "previewed_at": "2021-11-02"
   },
   "prices": {
-    "usd": "1.23",
-    "usd_foil": "3.71",
+    "usd": "1.35",
+    "usd_foil": "5.73",
     "usd_etched": null,
-    "eur": "1.53",
-    "eur_foil": "2.01",
+    "eur": "1.56",
+    "eur_foil": "2.56",
     "tix": "0.02"
   },
   "related_uris": {

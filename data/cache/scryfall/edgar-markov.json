@@ -139,19 +139,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 3211,
+  "edhrec_rank": 3221,
   "preview": {
     "source": "Wizards of the Coast",
     "source_uri": "",
     "previewed_at": "2024-10-25"
   },
   "prices": {
-    "usd": "42.33",
-    "usd_foil": "47.75",
+    "usd": "43.87",
+    "usd_foil": "47.01",
     "usd_etched": null,
-    "eur": "34.83",
+    "eur": "35.07",
     "eur_foil": "36.89",
-    "tix": "0.67"
+    "tix": "0.69"
   },
   "related_uris": {
     "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=686083&printed=false",
