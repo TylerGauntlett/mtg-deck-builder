@@ -115,19 +115,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 2997,
-  "penny_rank": 10428,
+  "edhrec_rank": 3001,
+  "penny_rank": 10431,
   "preview": {
     "source": "Corocoro",
     "source_uri": "https://corocoro.jp/129663/",
     "previewed_at": "2020-09-03"
   },
   "prices": {
-    "usd": "10.51",
-    "usd_foil": "9.93",
+    "usd": "10.52",
+    "usd_foil": "10.08",
     "usd_etched": null,
-    "eur": "8.78",
-    "eur_foil": "8.59",
+    "eur": "8.65",
+    "eur_foil": "8.63",
     "tix": "0.02"
   },
   "related_uris": {
