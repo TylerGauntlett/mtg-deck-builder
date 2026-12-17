@@ -38,7 +38,7 @@ On 12-07 the deck rejected Kaya in one line: *"the doubling is a −2 that lasts
    - **Vault of the Archangel:** `{2}{W}{B}, {T}`. It works at instant speed, so it can also make your blockers deadly.
    - **Qarsi Revenant:** its renew gives a deathtouch counter to one creature.
 
-   Kaya's is "until end of turn" and you activate it as a sorcery, so it **only works on your turn**. Opponents can attack into your board freely on their turns. Kaya would be the weakest of the team-deathtouch sources, and only the first two above are team-wide.
+   Kaya's is "until end of turn" and you activate it as a sorcery, so it **only works on your turn**. Opponents can attack into your board freely on their turns. Kaya would be the weakest of the three team-wide sources.
 2. **The doubling is the 12-07 problem, and the user's note doesn't change it.** The −2 takes Kaya from 3 loyalty to 1, and it only lasts that one turn. It only pays off if you spend a lot of mana on tokens that same turn, after paying 3 for Kaya. Elspeth already doubles tokens **permanently**. Stacking Kaya on Elspeth for one 4x turn is win-more, because by then the deck is already winning.
 3. **Once you take out the redundant parts, what's left is small.** That's a +1/+1 counter on one token per turn for 3 mana, plus deathtouch when you attack. Five anthems, Edgar's attack counters and Caretaker's Talent level 3 already do that job better.
 4. **The −6 hurts your own graveyard.** It exiles Bloodghast and Qarsi Revenant (which needs its renew), and Bloodline Recollector cares about what's there too. It's mainly useful as graveyard hate against an opponent.
