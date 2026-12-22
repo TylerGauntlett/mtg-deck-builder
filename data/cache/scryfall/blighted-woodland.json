@@ -5,6 +5,7 @@
   "multiverse_ids": [
     567698
   ],
+  "resource_id": "0E0386A3779253B81F00C09AF2BD31DBD5D3C7DAB86EC4D5194677D4EF996B2C",
   "mtgo_id": 101312,
   "tcgplayer_id": 273789,
   "cardmarket_id": 662076,
@@ -28,7 +29,8 @@
     "grid": "https://cards.scryfall.io/grid/front/9/4/94e0ad38-31b3-46ba-9999-9b6ff57906ae.webp?1783922381",
     "display": "https://cards.scryfall.io/display/front/9/4/94e0ad38-31b3-46ba-9999-9b6ff57906ae.webp?1783922381",
     "art": "https://cards.scryfall.io/art/front/9/4/94e0ad38-31b3-46ba-9999-9b6ff57906ae.webp?1783922381",
-    "crop": "https://cards.scryfall.io/crop/front/9/4/94e0ad38-31b3-46ba-9999-9b6ff57906ae.webp?1783922381"
+    "crop": "https://cards.scryfall.io/crop/front/9/4/94e0ad38-31b3-46ba-9999-9b6ff57906ae.webp?1783922381",
+    "jpeg": "https://cards.scryfall.io/normal/front/9/4/94e0ad38-31b3-46ba-9999-9b6ff57906ae.jpg?1783922381"
   },
   "mana_cost": "",
   "cmc": 0.0,
@@ -53,7 +55,7 @@
     "legacy": "legal",
     "pauper": "not_legal",
     "vintage": "legal",
-    "penny": "legal",
+    "penny": "not_legal",
     "commander": "legal",
     "oathbreaker": "legal",
     "standardbrawl": "not_legal",
@@ -106,15 +108,15 @@
   "textless": false,
   "booster": false,
   "story_spotlight": false,
-  "edhrec_rank": 906,
-  "penny_rank": 4579,
+  "edhrec_rank": 999,
+  "penny_rank": 4710,
   "prices": {
-    "usd": "0.40",
+    "usd": "0.36",
     "usd_foil": null,
     "usd_etched": null,
-    "eur": "0.27",
+    "eur": "0.29",
     "eur_foil": null,
-    "tix": "0.04"
+    "tix": "0.07"
   },
   "related_uris": {
     "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=567698&printed=false",

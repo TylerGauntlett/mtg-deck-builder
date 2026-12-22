@@ -5,6 +5,7 @@
   "multiverse_ids": [],
   "resource_id": "25FB7D9917AA09096D7F3EDC6623E073208209534475B2F9F9CD0B58577D2E6C",
   "mtgo_id": 155918,
+  "arena_id": 106341,
   "tcgplayer_id": 715862,
   "cardmarket_id": 907303,
   "name": "Hexhaven Invigorator",
@@ -113,14 +114,14 @@
   "textless": false,
   "booster": false,
   "story_spotlight": false,
-  "edhrec_rank": 6556,
+  "edhrec_rank": 5352,
   "prices": {
-    "usd": "18.57",
-    "usd_foil": "17.94",
+    "usd": "14.71",
+    "usd_foil": "21.85",
     "usd_etched": null,
-    "eur": "16.73",
-    "eur_foil": "20.48",
-    "tix": "2.75"
+    "eur": "15.12",
+    "eur_foil": "18.49",
+    "tix": "5.58"
   },
   "related_uris": {
     "tcgplayer_infinite_articles": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Farticles&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Farticles%3FproductLineName%3Dmagic%26q%3DHexhaven%2BInvigorator",

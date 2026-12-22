@@ -5,6 +5,7 @@
   "multiverse_ids": [
     679893
   ],
+  "resource_id": "4FFDABC6705C3D2DAEF16B84401653DA2F48F39085869BAE2B052B0005B83D1D",
   "mtgo_id": 133328,
   "arena_id": 93864,
   "tcgplayer_id": 591162,
@@ -29,7 +30,8 @@
     "grid": "https://cards.scryfall.io/grid/front/1/e/1e5530fc-0291-4a17-b048-c5d24e6f51d8.webp?1783909087",
     "display": "https://cards.scryfall.io/display/front/1/e/1e5530fc-0291-4a17-b048-c5d24e6f51d8.webp?1783909087",
     "art": "https://cards.scryfall.io/art/front/1/e/1e5530fc-0291-4a17-b048-c5d24e6f51d8.webp?1783909087",
-    "crop": "https://cards.scryfall.io/crop/front/1/e/1e5530fc-0291-4a17-b048-c5d24e6f51d8.webp?1783909087"
+    "crop": "https://cards.scryfall.io/crop/front/1/e/1e5530fc-0291-4a17-b048-c5d24e6f51d8.webp?1783909087",
+    "jpeg": "https://cards.scryfall.io/normal/front/1/e/1e5530fc-0291-4a17-b048-c5d24e6f51d8.jpg?1783909087"
   },
   "mana_cost": "{3}{U}",
   "cmc": 4.0,
@@ -109,19 +111,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 290,
-  "penny_rank": 3018,
+  "edhrec_rank": 284,
+  "penny_rank": 3083,
   "preview": {
     "source": "jellboi",
     "source_uri": "https://x.com/jellboi/status/1851294105701417127",
     "previewed_at": "2024-10-29"
   },
   "prices": {
-    "usd": "0.57",
-    "usd_foil": "0.77",
+    "usd": "2.11",
+    "usd_foil": "0.95",
     "usd_etched": null,
-    "eur": "0.48",
-    "eur_foil": "0.65",
+    "eur": "0.60",
+    "eur_foil": "0.93",
     "tix": "0.03"
   },
   "related_uris": {

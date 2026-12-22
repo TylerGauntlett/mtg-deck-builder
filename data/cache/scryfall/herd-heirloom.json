@@ -118,19 +118,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 1041,
-  "penny_rank": 11645,
+  "edhrec_rank": 1017,
+  "penny_rank": 11995,
   "preview": {
     "source": "ModernSpike",
     "source_uri": "",
     "previewed_at": "2025-03-21"
   },
   "prices": {
-    "usd": "5.20",
-    "usd_foil": "5.68",
+    "usd": "4.48",
+    "usd_foil": "5.63",
     "usd_etched": null,
-    "eur": "4.19",
-    "eur_foil": "4.61",
+    "eur": "4.69",
+    "eur_foil": "4.96",
     "tix": "0.02"
   },
   "related_uris": {

@@ -29,7 +29,8 @@
     "grid": "https://cards.scryfall.io/grid/front/5/4/54a3ea87-005e-4985-b2a5-21711d0b71c0.webp?1783911255",
     "display": "https://cards.scryfall.io/display/front/5/4/54a3ea87-005e-4985-b2a5-21711d0b71c0.webp?1783911255",
     "art": "https://cards.scryfall.io/art/front/5/4/54a3ea87-005e-4985-b2a5-21711d0b71c0.webp?1783911255",
-    "crop": "https://cards.scryfall.io/crop/front/5/4/54a3ea87-005e-4985-b2a5-21711d0b71c0.webp?1783911255"
+    "crop": "https://cards.scryfall.io/crop/front/5/4/54a3ea87-005e-4985-b2a5-21711d0b71c0.webp?1783911255",
+    "jpeg": "https://cards.scryfall.io/normal/front/5/4/54a3ea87-005e-4985-b2a5-21711d0b71c0.jpg?1783911255"
   },
   "mana_cost": "{1}{G}",
   "cmc": 2.0,
@@ -143,19 +144,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 695,
-  "penny_rank": 297,
+  "edhrec_rank": 700,
+  "penny_rank": 319,
   "preview": {
     "source": "AfterOfficeTTV",
     "source_uri": "https://x.com/AfterTtv/status/1795221106913132646",
     "previewed_at": "2024-05-27"
   },
   "prices": {
-    "usd": "5.03",
-    "usd_foil": "6.85",
+    "usd": "6.39",
+    "usd_foil": "7.06",
     "usd_etched": null,
-    "eur": "4.13",
-    "eur_foil": "4.92",
+    "eur": "4.46",
+    "eur_foil": "5.29",
     "tix": "0.02"
   },
   "related_uris": {
