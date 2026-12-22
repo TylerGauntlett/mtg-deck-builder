@@ -38,7 +38,7 @@ The spending restriction decides this, because the keep cost is paid while a tri
 | Faeburrow Elder: one of each colour among your permanents | |
 | Selvala and Springleaf Parade (any colour, but each needs a board) | |
 
-Only one item in the "pays" column comes down before turn 3: none. Guide would be the first card the deck can play on turn 2 that fixes every land.
+Nothing in the "pays" column costs less than 3 mana. Guide would be the first card the deck can play on turn 2 that fixes every land.
 
 ## Attacks on the case
 
