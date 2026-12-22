@@ -5,6 +5,7 @@
   "multiverse_ids": [
     489678
   ],
+  "resource_id": "55FE9832446AAFE0CCFD980BECA284A8F89DA924DAF26A92879AE710ACDF0DE5",
   "mtgo_id": 82044,
   "tcgplayer_id": 218833,
   "cardmarket_id": 484569,
@@ -114,20 +115,20 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 1230,
-  "penny_rank": 5142,
+  "edhrec_rank": 1227,
+  "penny_rank": 5161,
   "preview": {
     "source": "Kotaku",
     "source_uri": "https://www.kotaku.com.au/2020/07/heres-two-exclusive-cards-from-magic-the-gatherings-double-masters-set/",
     "previewed_at": "2020-07-27"
   },
   "prices": {
-    "usd": "51.40",
+    "usd": "51.05",
     "usd_foil": "77.37",
     "usd_etched": null,
     "eur": "38.29",
     "eur_foil": "43.51",
-    "tix": "0.39"
+    "tix": "0.45"
   },
   "related_uris": {
     "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=489678&printed=false",

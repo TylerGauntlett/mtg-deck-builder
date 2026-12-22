@@ -131,19 +131,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 5494,
+  "edhrec_rank": 5514,
   "preview": {
     "source": "Wizards of the Coast",
     "source_uri": "https://www.twitch.tv/videos/1277767538",
     "previewed_at": "2022-01-27"
   },
   "prices": {
-    "usd": "3.95",
-    "usd_foil": "5.03",
+    "usd": "4.38",
+    "usd_foil": "4.97",
     "usd_etched": null,
-    "eur": "6.25",
-    "eur_foil": "7.58",
-    "tix": "1.53"
+    "eur": "6.23",
+    "eur_foil": "8.11",
+    "tix": "1.51"
   },
   "related_uris": {
     "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=548337&printed=false",
