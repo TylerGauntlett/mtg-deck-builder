@@ -1,6 +1,6 @@
 # Cavern of Souls: burnt_offerings, choir_practice or markov_chains? (2026-12-26)
 
-**Verdict: burnt_offerings. ADD, cut Unclaimed Territory.** The owner has one copy.
+**Revised verdict: the one owned copy goes to choir_practice, cutting Radiant Fountain.** See the follow-up at the end. The original verdict was burnt_offerings, cutting Unclaimed Territory; that swap is still correct if a second copy turns up.
 
 **STALE SYNC:** Moxfield returned HTTP 403 for all three decks. Last syncs (Moxfield updated): burnt_offerings 2026-12-06T23:40:56.6Z, choir_practice 2026-11-16T22:56:16.937Z, markov_chains 2026-12-07T04:41:38.987Z. Counts below are adjusted for the lists the owner pasted later (burnt 12-15, choir 12-22, markov 12-14). **Confirm Unclaimed Territory is still in the deck.**
 
@@ -63,3 +63,17 @@ $46.39 (Scryfall, 2026-12-26 04:33 UTC). Already owned, so the $40 caps on the o
 ## What would change this
 
 If Unclaimed Territory has already left the deck, compare against Secluded Courtyard next; Cavern still wins unless you often pay for Elemental abilities.
+
+## Follow-up: should it go to a bracket 3 deck instead? (verdict changed)
+
+The owner pointed out that burnt_offerings is bracket 2 and the cheapest deck. The first pass ranked the decks by where the uncounterable clause is worth most and what the cut costs. It did not ask **which deck improves most**.
+
+- **burnt_offerings** gains only the clause. Unclaimed Territory already does the rest, and a bracket 2 deck does not need the extra edge.
+- **choir_practice** gains the clause and turns a colourless land into a white source for 24 Angels. Four of its five WWW cards are Angels: Avacyn, Sephara, Archangel of Tithes and Herald of Eternal Dawn. The fifth, Emeria's Call, can't use it. The cost is one 2-life gain.
+- **markov_chains** is still third. Eminence softens counterspells, and Voldaren Estate already makes coloured mana for Vampires.
+
+The colour gain alone is available from Secluded Courtyard ($0.38), so it is not unique to Cavern. The clause is also likelier to matter if bracket 3 games bring more counterspells, which is an assumption about the pod, not a recorded fact.
+
+**Arcane Lighthouse (12-19) and Secret Tunnel (12-22)** were both aimed at the Fountain slot. Cavern takes it: coloured mana helps every game, and their abilities are situational. Neither should replace a white source.
+
+The deck's low price is not a reason either way. Cavern is not a Game Changer and moves no deck's bracket.
