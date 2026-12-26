@@ -180,8 +180,8 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 3704,
-  "penny_rank": 5941,
+  "edhrec_rank": 3751,
+  "penny_rank": 5979,
   "preview": {
     "source": "TCGplayer",
     "source_uri": "https://infinite.tcgplayer.com/article/EXCLUSIVE-Innistrad-Crimson-Vow-Preview-Card/899f2fba-f70d-4e9d-9667-a2f29d0e345f",
@@ -189,10 +189,10 @@
   },
   "prices": {
     "usd": "3.08",
-    "usd_foil": "4.32",
+    "usd_foil": "4.33",
     "usd_etched": null,
-    "eur": "4.05",
-    "eur_foil": "5.23",
+    "eur": "4.74",
+    "eur_foil": "5.55",
     "tix": "0.02"
   },
   "related_uris": {

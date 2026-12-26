@@ -111,15 +111,15 @@
   "textless": false,
   "booster": false,
   "story_spotlight": false,
-  "edhrec_rank": 1921,
-  "penny_rank": 3444,
+  "edhrec_rank": 1931,
+  "penny_rank": 3446,
   "prices": {
-    "usd": "3.00",
+    "usd": "2.68",
     "usd_foil": null,
     "usd_etched": null,
-    "eur": "2.03",
+    "eur": "2.40",
     "eur_foil": null,
-    "tix": "0.29"
+    "tix": "0.30"
   },
   "related_uris": {
     "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=640485&printed=false",

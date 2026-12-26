@@ -5,6 +5,7 @@
   "multiverse_ids": [
     616925
   ],
+  "resource_id": "B537E60F65ADD07F3126F13B9CFA62883000311AAD67B6B686D5611944603399",
   "mtgo_id": 112100,
   "arena_id": 84787,
   "tcgplayer_id": 498352,
@@ -118,13 +119,13 @@
   "promo_types": [
     "universesbeyond"
   ],
-  "edhrec_rank": 233,
+  "edhrec_rank": 235,
   "prices": {
-    "usd": "1.92",
-    "usd_foil": "2.22",
+    "usd": "1.43",
+    "usd_foil": "4.28",
     "usd_etched": null,
-    "eur": "0.48",
-    "eur_foil": "0.69",
+    "eur": "0.59",
+    "eur_foil": "0.59",
     "tix": "0.03"
   },
   "related_uris": {

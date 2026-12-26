@@ -117,19 +117,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 193,
+  "edhrec_rank": 191,
   "preview": {
     "source": "Aspiringspike",
     "source_uri": "https://twitter.com/Aspiringspike/status/1794032831544614944",
     "previewed_at": "2024-05-24"
   },
   "prices": {
-    "usd": "30.49",
-    "usd_foil": "35.21",
+    "usd": "32.88",
+    "usd_foil": "35.18",
     "usd_etched": null,
-    "eur": "28.76",
-    "eur_foil": "33.13",
-    "tix": "0.50"
+    "eur": "29.87",
+    "eur_foil": "32.46",
+    "tix": "0.47"
   },
   "related_uris": {
     "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=664082&printed=false",

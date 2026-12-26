@@ -5,6 +5,7 @@
   "multiverse_ids": [
     640043
   ],
+  "resource_id": "15E61C91DD144531F8872E69D2D332EE481607C68B319BD36FDA43E0D9A6ACC5",
   "mtgo_id": 119170,
   "tcgplayer_id": 525716,
   "cardmarket_id": 743460,
@@ -28,7 +29,8 @@
     "grid": "https://cards.scryfall.io/grid/front/6/3/6394a522-37bb-4cf3-b434-5121c8000ac6.webp?1783913910",
     "display": "https://cards.scryfall.io/display/front/6/3/6394a522-37bb-4cf3-b434-5121c8000ac6.webp?1783913910",
     "art": "https://cards.scryfall.io/art/front/6/3/6394a522-37bb-4cf3-b434-5121c8000ac6.webp?1783913910",
-    "crop": "https://cards.scryfall.io/crop/front/6/3/6394a522-37bb-4cf3-b434-5121c8000ac6.webp?1783913910"
+    "crop": "https://cards.scryfall.io/crop/front/6/3/6394a522-37bb-4cf3-b434-5121c8000ac6.webp?1783913910",
+    "jpeg": "https://cards.scryfall.io/normal/front/6/3/6394a522-37bb-4cf3-b434-5121c8000ac6.jpg?1783913910"
   },
   "mana_cost": "{B}",
   "cmc": 1.0,
@@ -112,17 +114,17 @@
   "textless": false,
   "booster": false,
   "story_spotlight": false,
-  "edhrec_rank": 2718,
+  "edhrec_rank": 2820,
   "preview": {
     "source": "The Command Zone",
     "source_uri": "https://www.youtube.com/watch?v=MTbT-2xYfAU",
     "previewed_at": "2023-11-01"
   },
   "prices": {
-    "usd": "5.51",
+    "usd": "5.02",
     "usd_foil": null,
     "usd_etched": null,
-    "eur": "3.58",
+    "eur": "5.22",
     "eur_foil": null,
     "tix": null
   },
