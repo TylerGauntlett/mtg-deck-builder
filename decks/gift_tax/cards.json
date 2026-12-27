@@ -1287,16 +1287,16 @@
         }
       ],
       "rarity": "rare",
-      "set": "trc",
-      "set_name": "Star Trek Commander",
-      "released_at": "2026-11-13",
+      "set": "msc",
+      "set_name": "Marvel Super Heroes Commander",
+      "released_at": "2026-06-26",
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 98,
-      "price_usd": "0.37",
+      "price_usd": "0.32",
       "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/trc/537/hinterland-harbor?utm_source=api",
+      "scryfall_uri": "https://scryfall.com/card/msc/250/hinterland-harbor?utm_source=api",
       "oracle_id": "fb5a3403-7f0b-406c-8c4f-d693be010ca6"
     },
     {
@@ -4079,20 +4079,18 @@
       "oracle_id": "d1946630-e224-40db-8f0d-388b09622288"
     },
     {
-      "name": "Thriving Isle",
+      "name": "Hallowed Fountain",
       "qty": 1,
       "mana_cost": "",
       "cmc": 0.0,
-      "type_line": "Land",
+      "type_line": "Land — Plains Island",
       "layout": "normal",
       "colors": [],
       "color_identity": [
-        "U"
+        "U",
+        "W"
       ],
       "produced_mana": [
-        "B",
-        "G",
-        "R",
         "U",
         "W"
       ],
@@ -4102,10 +4100,10 @@
       "loyalty": null,
       "faces": [
         {
-          "name": "Thriving Isle",
+          "name": "Hallowed Fountain",
           "mana_cost": "",
-          "type_line": "Land",
-          "oracle_text": "This land enters tapped. As it enters, choose a color other than blue.\n{T}: Add {U} or one mana of the chosen color.",
+          "type_line": "Land — Plains Island",
+          "oracle_text": "({T}: Add {W} or {U}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
           "power": null,
           "toughness": null,
           "loyalty": null,
@@ -4113,18 +4111,18 @@
           "colors": []
         }
       ],
-      "rarity": "common",
-      "set": "msc",
-      "set_name": "Marvel Super Heroes Commander",
-      "released_at": "2026-06-26",
+      "rarity": "rare",
+      "set": "trk",
+      "set_name": "Star Trek",
+      "released_at": "2026-11-13",
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 1017,
-      "price_usd": "0.22",
+      "edhrec_rank": 57,
+      "price_usd": "6.50",
       "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/msc/581/thriving-isle?utm_source=api",
-      "oracle_id": "69fc70b8-b143-4662-ac95-e2743037239d"
+      "scryfall_uri": "https://scryfall.com/card/trk/286/hallowed-fountain?utm_source=api",
+      "oracle_id": "f1750962-a87c-49f6-b731-02ae971ac6ea"
     },
     {
       "name": "Triskaidekaphile",
