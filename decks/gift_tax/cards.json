@@ -6,7 +6,7 @@
     "cards": 100,
     "distinct": 91,
     "lands": 38,
-    "avg_mana_value_nonland": 3.02,
+    "avg_mana_value_nonland": 3.0,
     "type_counts": {
       "Land": 38,
       "Creature": 24,
@@ -17,9 +17,9 @@
       "Planeswalker": 1
     },
     "color_pips": {
-      "W": 31,
+      "W": 32,
       "G": 28,
-      "U": 22
+      "U": 21
     },
     "game_changers": []
   },
@@ -3213,52 +3213,63 @@
       "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487"
     },
     {
-      "name": "Sphinx of Enlightenment",
+      "name": "Shabraz, the Skyshark",
       "qty": 1,
-      "mana_cost": "{4}{U}{U}",
-      "cmc": 6.0,
-      "type_line": "Creature — Sphinx",
+      "mana_cost": "{3}{W}{U}",
+      "cmc": 5.0,
+      "type_line": "Legendary Creature — Shark Bird",
       "layout": "normal",
       "colors": [
-        "U"
+        "U",
+        "W"
       ],
       "color_identity": [
-        "U"
+        "U",
+        "W"
       ],
       "produced_mana": [],
       "keywords": [
-        "Flying"
+        "Flying",
+        "Partner with",
+        "Partner"
       ],
-      "power": "5",
-      "toughness": "5",
+      "power": "3",
+      "toughness": "3",
       "loyalty": null,
       "faces": [
         {
-          "name": "Sphinx of Enlightenment",
-          "mana_cost": "{4}{U}{U}",
-          "type_line": "Creature — Sphinx",
-          "oracle_text": "Flying\nWhen this creature enters, target opponent draws a card and you draw three cards.",
-          "power": "5",
-          "toughness": "5",
+          "name": "Shabraz, the Skyshark",
+          "mana_cost": "{3}{W}{U}",
+          "type_line": "Legendary Creature — Shark Bird",
+          "oracle_text": "Partner with Brallin, Skyshark Rider\nFlying\nWhenever you draw a card, put a +1/+1 counter on Shabraz and you gain 1 life.\n{W/U}: Target Human gains flying until end of turn.",
+          "power": "3",
+          "toughness": "3",
           "loyalty": null,
           "defense": null,
           "colors": [
-            "U"
+            "U",
+            "W"
           ]
         }
       ],
       "rarity": "mythic",
-      "set": "j25",
-      "set_name": "Foundations Jumpstart",
-      "released_at": "2024-11-15",
+      "set": "c20",
+      "set_name": "Commander 2020",
+      "released_at": "2020-04-17",
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 8825,
-      "price_usd": "0.35",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/j25/364/sphinx-of-enlightenment?utm_source=api",
-      "oracle_id": "e6284fb3-7cf8-4730-b156-10085b70b0e8"
+      "edhrec_rank": 6660,
+      "price_usd": "4.89",
+      "all_parts": [
+        {
+          "name": "Brallin, Skyshark Rider",
+          "component": "combo_piece",
+          "type_line": "Legendary Creature — Human Shaman"
+        }
+      ],
+      "scryfall_uri": "https://scryfall.com/card/c20/14/shabraz-the-skyshark?utm_source=api",
+      "oracle_id": "7599fe9a-b6a5-491b-a308-aef3bf1e9daf"
     },
     {
       "name": "Spore Frog",
