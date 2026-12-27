@@ -1488,11 +1488,11 @@
       "oracle_id": "b2c6aa39-2d2a-459c-a555-fb48ba993373"
     },
     {
-      "name": "Jolly Gerbils",
+      "name": "Archivist of Oghma",
       "qty": 1,
       "mana_cost": "{1}{W}",
       "cmc": 2.0,
-      "type_line": "Creature — Hamster Citizen",
+      "type_line": "Creature — Halfling Cleric",
       "layout": "normal",
       "colors": [
         "W"
@@ -1501,18 +1501,20 @@
         "W"
       ],
       "produced_mana": [],
-      "keywords": [],
+      "keywords": [
+        "Flash"
+      ],
       "power": "2",
-      "toughness": "3",
+      "toughness": "2",
       "loyalty": null,
       "faces": [
         {
-          "name": "Jolly Gerbils",
+          "name": "Archivist of Oghma",
           "mana_cost": "{1}{W}",
-          "type_line": "Creature — Hamster Citizen",
-          "oracle_text": "Whenever you give a gift, draw a card.",
+          "type_line": "Creature — Halfling Cleric",
+          "oracle_text": "Flash\nWhenever an opponent searches their library, you gain 1 life and draw a card.",
           "power": "2",
-          "toughness": "3",
+          "toughness": "2",
           "loyalty": null,
           "defense": null,
           "colors": [
@@ -1520,18 +1522,18 @@
           ]
         }
       ],
-      "rarity": "uncommon",
-      "set": "blb",
-      "set_name": "Bloomburrow",
-      "released_at": "2024-08-02",
+      "rarity": "rare",
+      "set": "clb",
+      "set_name": "Commander Legends: Battle for Baldur's Gate",
+      "released_at": "2022-06-10",
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 14713,
-      "price_usd": "0.19",
+      "edhrec_rank": 722,
+      "price_usd": "6.33",
       "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/blb/19/jolly-gerbils?utm_source=api",
-      "oracle_id": "8e22bf51-1b1b-459b-af78-91188b6e3f09"
+      "scryfall_uri": "https://scryfall.com/card/clb/4/archivist-of-oghma?utm_source=api",
+      "oracle_id": "08b13e1f-27ca-40a8-b5ed-88ac933d24bf"
     },
     {
       "name": "Jolrael, Mwonvuli Recluse",
