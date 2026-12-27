@@ -114,19 +114,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 709,
+  "edhrec_rank": 722,
   "preview": {
     "source": "Magic Noobz",
     "source_uri": "https://www.youtube.com/watch?v=hXX5Ycmr0WQ",
     "previewed_at": "2022-05-20"
   },
   "prices": {
-    "usd": "6.36",
-    "usd_foil": "6.64",
+    "usd": "6.33",
+    "usd_foil": "6.87",
     "usd_etched": null,
-    "eur": "8.03",
-    "eur_foil": "8.70",
-    "tix": "11.56"
+    "eur": "7.58",
+    "eur_foil": "8.08",
+    "tix": "11.94"
   },
   "related_uris": {
     "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=562887&printed=false",
