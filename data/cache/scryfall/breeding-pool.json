@@ -5,6 +5,7 @@
   "multiverse_ids": [],
   "resource_id": "040541FF89B96F9A27909F1142D600631D1566E9BDBB1A29D870BBD514EDD9AF",
   "mtgo_id": 158698,
+  "arena_id": 106856,
   "tcgplayer_id": 729641,
   "cardmarket_id": 918002,
   "name": "Breeding Pool",
@@ -115,14 +116,14 @@
   "promo_types": [
     "universesbeyond"
   ],
-  "edhrec_rank": 61,
-  "penny_rank": 30,
+  "edhrec_rank": 59,
+  "penny_rank": 26,
   "prices": {
-    "usd": "7.00",
-    "usd_foil": "7.61",
+    "usd": "7.15",
+    "usd_foil": "8.46",
     "usd_etched": null,
-    "eur": "6.07",
-    "eur_foil": "7.22",
+    "eur": "7.51",
+    "eur_foil": "7.83",
     "tix": "0.01"
   },
   "related_uris": {

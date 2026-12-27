@@ -5,6 +5,7 @@
   "multiverse_ids": [],
   "resource_id": "4C1497F5C06547F2CC53FB584A6061A01356A0F6355B37EB62C1DD2F285BFEF8",
   "mtgo_id": 158742,
+  "arena_id": 106878,
   "tcgplayer_id": 729648,
   "cardmarket_id": 918009,
   "name": "Temple Garden",
@@ -115,14 +116,14 @@
   "promo_types": [
     "universesbeyond"
   ],
-  "edhrec_rank": 80,
+  "edhrec_rank": 79,
   "penny_rank": 56,
   "prices": {
-    "usd": "5.56",
-    "usd_foil": "6.05",
+    "usd": "4.81",
+    "usd_foil": "5.35",
     "usd_etched": null,
-    "eur": "5.15",
-    "eur_foil": "5.03",
+    "eur": "5.65",
+    "eur_foil": "6.28",
     "tix": "0.01"
   },
   "related_uris": {
