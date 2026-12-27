@@ -6,20 +6,20 @@
     "cards": 100,
     "distinct": 91,
     "lands": 38,
-    "avg_mana_value_nonland": 3.23,
+    "avg_mana_value_nonland": 3.02,
     "type_counts": {
       "Land": 38,
-      "Creature": 27,
-      "Instant": 11,
-      "Artifact": 8,
-      "Enchantment": 8,
-      "Sorcery": 7,
+      "Creature": 24,
+      "Instant": 12,
+      "Sorcery": 12,
+      "Enchantment": 7,
+      "Artifact": 6,
       "Planeswalker": 1
     },
     "color_pips": {
-      "W": 30,
-      "G": 25,
-      "U": 24
+      "W": 31,
+      "G": 28,
+      "U": 22
     },
     "game_changers": []
   },
@@ -279,158 +279,6 @@
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/cmm/15/baird-steward-of-argive?utm_source=api",
       "oracle_id": "69aa6809-5468-413a-94c9-562e6de93957"
-    },
-    {
-      "name": "Bloodroot Apothecary",
-      "qty": 1,
-      "mana_cost": "{2}{G}",
-      "cmc": 3.0,
-      "type_line": "Creature — Squirrel Druid",
-      "layout": "normal",
-      "colors": [
-        "G"
-      ],
-      "color_identity": [
-        "G"
-      ],
-      "produced_mana": [],
-      "keywords": [
-        "Toxic",
-        "Treasure"
-      ],
-      "power": "3",
-      "toughness": "3",
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Bloodroot Apothecary",
-          "mana_cost": "{2}{G}",
-          "type_line": "Creature — Squirrel Druid",
-          "oracle_text": "Toxic 2 (Players dealt combat damage by this creature also get two poison counters. A player with ten or more poison counters loses the game.)\nWhen this creature enters, you and target opponent each create a Treasure token.\nWhenever an opponent sacrifices a noncreature token, that player gets two poison counters.",
-          "power": "3",
-          "toughness": "3",
-          "loyalty": null,
-          "defense": null,
-          "colors": [
-            "G"
-          ]
-        }
-      ],
-      "rarity": "rare",
-      "set": "blc",
-      "set_name": "Bloomburrow Commander",
-      "released_at": "2024-08-02",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 3928,
-      "price_usd": "4.43",
-      "all_parts": [
-        {
-          "name": "Treasure",
-          "component": "token",
-          "type_line": "Token Artifact — Treasure"
-        },
-        {
-          "name": "Poison Counter",
-          "component": "combo_piece",
-          "type_line": "Card"
-        }
-      ],
-      "scryfall_uri": "https://scryfall.com/card/blc/27/bloodroot-apothecary?utm_source=api",
-      "oracle_id": "09ecb8df-2a17-4e5a-814c-474bce54794d"
-    },
-    {
-      "name": "Body of Knowledge",
-      "qty": 1,
-      "mana_cost": "{3}{U}{U}",
-      "cmc": 5.0,
-      "type_line": "Creature — Avatar",
-      "layout": "normal",
-      "colors": [
-        "U"
-      ],
-      "color_identity": [
-        "U"
-      ],
-      "produced_mana": [],
-      "keywords": [],
-      "power": "*",
-      "toughness": "*",
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Body of Knowledge",
-          "mana_cost": "{3}{U}{U}",
-          "type_line": "Creature — Avatar",
-          "oracle_text": "Body of Knowledge's power and toughness are each equal to the number of cards in your hand.\nYou have no maximum hand size.\nWhenever this creature is dealt damage, draw that many cards.",
-          "power": "*",
-          "toughness": "*",
-          "loyalty": null,
-          "defense": null,
-          "colors": [
-            "U"
-          ]
-        }
-      ],
-      "rarity": "rare",
-      "set": "dsc",
-      "set_name": "Duskmourn: House of Horror Commander",
-      "released_at": "2024-09-27",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 2146,
-      "price_usd": "0.30",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/dsc/112/body-of-knowledge?utm_source=api",
-      "oracle_id": "7fc6a5c1-f0da-42f6-93d0-6d94467e2ac0"
-    },
-    {
-      "name": "Broken Wings",
-      "qty": 1,
-      "mana_cost": "{2}{G}",
-      "cmc": 3.0,
-      "type_line": "Instant",
-      "layout": "normal",
-      "colors": [
-        "G"
-      ],
-      "color_identity": [
-        "G"
-      ],
-      "produced_mana": [],
-      "keywords": [],
-      "power": null,
-      "toughness": null,
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Broken Wings",
-          "mana_cost": "{2}{G}",
-          "type_line": "Instant",
-          "oracle_text": "Destroy target artifact, enchantment, or creature with flying.",
-          "power": null,
-          "toughness": null,
-          "loyalty": null,
-          "defense": null,
-          "colors": [
-            "G"
-          ]
-        }
-      ],
-      "rarity": "common",
-      "set": "dft",
-      "set_name": "Aetherdrift",
-      "released_at": "2025-02-14",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 4099,
-      "price_usd": "0.13",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/dft/156/broken-wings?utm_source=api",
-      "oracle_id": "5e316864-d55c-496f-8f46-773567896864"
     },
     {
       "name": "Brushland",
@@ -725,52 +573,6 @@
       "oracle_id": "99deac41-584b-43f2-804e-c56ae0fef047"
     },
     {
-      "name": "Coveted Jewel",
-      "qty": 1,
-      "mana_cost": "{6}",
-      "cmc": 6.0,
-      "type_line": "Artifact",
-      "layout": "normal",
-      "colors": [],
-      "color_identity": [],
-      "produced_mana": [
-        "B",
-        "G",
-        "R",
-        "U",
-        "W"
-      ],
-      "keywords": [],
-      "power": null,
-      "toughness": null,
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Coveted Jewel",
-          "mana_cost": "{6}",
-          "type_line": "Artifact",
-          "oracle_text": "When this artifact enters, draw three cards.\n{T}: Add three mana of any one color.\nWhenever one or more creatures an opponent controls attack you and aren't blocked, that player draws three cards and gains control of this artifact. Untap it.",
-          "power": null,
-          "toughness": null,
-          "loyalty": null,
-          "defense": null,
-          "colors": []
-        }
-      ],
-      "rarity": "rare",
-      "set": "msc",
-      "set_name": "Marvel Super Heroes Commander",
-      "released_at": "2026-06-26",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 1260,
-      "price_usd": "0.29",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/msc/196/coveted-jewel?utm_source=api",
-      "oracle_id": "98492d7d-3b9e-4ae1-ac45-1b508d6d2670"
-    },
-    {
       "name": "Cultivate",
       "qty": 1,
       "mana_cost": "{2}{G}",
@@ -815,6 +617,52 @@
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/msc/172/cultivate?utm_source=api",
       "oracle_id": "8b755881-a72d-4e21-a369-d2924eb4585a"
+    },
+    {
+      "name": "Dreamroot Cascade",
+      "qty": 1,
+      "mana_cost": "",
+      "cmc": 0.0,
+      "type_line": "Land",
+      "layout": "normal",
+      "colors": [],
+      "color_identity": [
+        "G",
+        "U"
+      ],
+      "produced_mana": [
+        "G",
+        "U"
+      ],
+      "keywords": [],
+      "power": null,
+      "toughness": null,
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Dreamroot Cascade",
+          "mana_cost": "",
+          "type_line": "Land",
+          "oracle_text": "This land enters tapped unless you control two or more other lands.\n{T}: Add {G} or {U}.",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": []
+        }
+      ],
+      "rarity": "rare",
+      "set": "sos",
+      "set_name": "Secrets of Strixhaven",
+      "released_at": "2026-04-24",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 172,
+      "price_usd": "1.52",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/sos/254/dreamroot-cascade?utm_source=api",
+      "oracle_id": "dd8538e6-cd5f-4a88-aff5-eb5e76ce8ddb"
     },
     {
       "name": "Evolving Wilds",
@@ -993,16 +841,16 @@
         }
       ],
       "rarity": "common",
-      "set": "trc",
-      "set_name": "Star Trek Commander",
-      "released_at": "2026-11-13",
+      "set": "msc",
+      "set_name": "Marvel Super Heroes Commander",
+      "released_at": "2026-06-26",
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 23,
-      "price_usd": "0.50",
+      "price_usd": "0.46",
       "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/trc/462/farseek?utm_source=api",
+      "scryfall_uri": "https://scryfall.com/card/msc/173/farseek?utm_source=api",
       "oracle_id": "495e52e6-4c2b-4574-9474-eadbdcc8b4ac"
     },
     {
@@ -1312,44 +1160,52 @@
       "oracle_id": "fae37e28-e137-4177-b973-fa8b4dd8f409"
     },
     {
-      "name": "Ghirapur Orrery",
+      "name": "Germination Practicum",
       "qty": 1,
-      "mana_cost": "{4}",
-      "cmc": 4.0,
-      "type_line": "Artifact",
+      "mana_cost": "{3}{G}{G}",
+      "cmc": 5.0,
+      "type_line": "Sorcery — Lesson",
       "layout": "normal",
-      "colors": [],
-      "color_identity": [],
+      "colors": [
+        "G"
+      ],
+      "color_identity": [
+        "G"
+      ],
       "produced_mana": [],
-      "keywords": [],
+      "keywords": [
+        "Paradigm"
+      ],
       "power": null,
       "toughness": null,
       "loyalty": null,
       "faces": [
         {
-          "name": "Ghirapur Orrery",
-          "mana_cost": "{4}",
-          "type_line": "Artifact",
-          "oracle_text": "Each player may play an additional land on each of their turns.\nAt the beginning of each player's upkeep, if that player has no cards in hand, that player draws three cards.",
+          "name": "Germination Practicum",
+          "mana_cost": "{3}{G}{G}",
+          "type_line": "Sorcery — Lesson",
+          "oracle_text": "Put two +1/+1 counters on each creature you control.\nParadigm (Then exile this spell. After you first resolve a spell with this name, you may cast a copy of it from exile without paying its mana cost at the beginning of each of your first main phases.)",
           "power": null,
           "toughness": null,
           "loyalty": null,
           "defense": null,
-          "colors": []
+          "colors": [
+            "G"
+          ]
         }
       ],
-      "rarity": "rare",
-      "set": "kld",
-      "set_name": "Kaladesh",
-      "released_at": "2016-09-30",
+      "rarity": "mythic",
+      "set": "sos",
+      "set_name": "Secrets of Strixhaven",
+      "released_at": "2026-04-24",
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 2632,
-      "price_usd": "0.39",
+      "edhrec_rank": 2701,
+      "price_usd": "6.65",
       "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/kld/216/ghirapur-orrery?utm_source=api",
-      "oracle_id": "c6bb3a58-131a-4d7b-8c07-173a7de23b06"
+      "scryfall_uri": "https://scryfall.com/card/sos/149/germination-practicum?utm_source=api",
+      "oracle_id": "c8d22139-7b25-4bb1-b0d9-d4c622401edf"
     },
     {
       "name": "Glacial Fortress",
@@ -2020,55 +1876,6 @@
       "oracle_id": "cbcb6d9a-6ae5-4bcd-8013-2b657553764a"
     },
     {
-      "name": "Martial Impetus",
-      "qty": 1,
-      "mana_cost": "{2}{W}",
-      "cmc": 3.0,
-      "type_line": "Enchantment — Aura",
-      "layout": "normal",
-      "colors": [
-        "W"
-      ],
-      "color_identity": [
-        "W"
-      ],
-      "produced_mana": [],
-      "keywords": [
-        "Goad",
-        "Enchant"
-      ],
-      "power": null,
-      "toughness": null,
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Martial Impetus",
-          "mana_cost": "{2}{W}",
-          "type_line": "Enchantment — Aura",
-          "oracle_text": "Enchant creature\nEnchanted creature gets +1/+1 and is goaded. (It attacks each combat if able and attacks a player other than you if able.)\nWhenever enchanted creature attacks, each other creature that's attacking one of your opponents gets +1/+1 until end of turn.",
-          "power": null,
-          "toughness": null,
-          "loyalty": null,
-          "defense": null,
-          "colors": [
-            "W"
-          ]
-        }
-      ],
-      "rarity": "common",
-      "set": "soc",
-      "set_name": "Secrets of Strixhaven Commander",
-      "released_at": "2026-04-24",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 3841,
-      "price_usd": "0.30",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/soc/156/martial-impetus?utm_source=api",
-      "oracle_id": "c8decfdf-1421-4649-acde-5215e7f08bb9"
-    },
-    {
       "name": "Mind Stone",
       "qty": 1,
       "mana_cost": "{2}",
@@ -2169,63 +1976,6 @@
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/plst/BLC-6/mr-foxglove?utm_source=api",
       "oracle_id": "c2008ba9-00df-4607-ba0c-189af52033eb"
-    },
-    {
-      "name": "Octomancer",
-      "qty": 1,
-      "mana_cost": "{3}{G}{U}",
-      "cmc": 5.0,
-      "type_line": "Creature — Frog Druid",
-      "layout": "normal",
-      "colors": [
-        "G",
-        "U"
-      ],
-      "color_identity": [
-        "G",
-        "U"
-      ],
-      "produced_mana": [],
-      "keywords": [
-        "Gift"
-      ],
-      "power": "3",
-      "toughness": "3",
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Octomancer",
-          "mana_cost": "{3}{G}{U}",
-          "type_line": "Creature — Frog Druid",
-          "oracle_text": "Gift an Octopus (You may promise an opponent a gift as you cast this spell. If you do, when it enters, they create an 8/8 blue Octopus creature token.)\nAt the beginning of each end step, create a token that's a copy of target creature token that entered the battlefield this turn.",
-          "power": "3",
-          "toughness": "3",
-          "loyalty": null,
-          "defense": null,
-          "colors": [
-            "G",
-            "U"
-          ]
-        }
-      ],
-      "rarity": "rare",
-      "set": "blc",
-      "set_name": "Bloomburrow Commander",
-      "released_at": "2024-08-02",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 4801,
-      "price_usd": "0.32",
-      "all_parts": [
-        {
-          "name": "Octopus",
-          "component": "token",
-          "type_line": "Token Creature — Octopus"
-        }
-      ],
-      "scryfall_uri": "https://scryfall.com/card/blc/37/octomancer?utm_source=api",
-      "oracle_id": "1cf7e5a0-cc8f-4bf7-9767-2f3bcae26339"
     },
     {
       "name": "Overflowing Basin",
@@ -2422,6 +2172,52 @@
       "oracle_id": "8682266c-2b0f-496e-b1c6-1fb338feac24"
     },
     {
+      "name": "Pick Your Poison",
+      "qty": 1,
+      "mana_cost": "{G}",
+      "cmc": 1.0,
+      "type_line": "Sorcery",
+      "layout": "normal",
+      "colors": [
+        "G"
+      ],
+      "color_identity": [
+        "G"
+      ],
+      "produced_mana": [],
+      "keywords": [],
+      "power": null,
+      "toughness": null,
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Pick Your Poison",
+          "mana_cost": "{G}",
+          "type_line": "Sorcery",
+          "oracle_text": "Choose one —\n• Each opponent sacrifices an artifact of their choice.\n• Each opponent sacrifices an enchantment of their choice.\n• Each opponent sacrifices a creature with flying of their choice.",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": [
+            "G"
+          ]
+        }
+      ],
+      "rarity": "common",
+      "set": "mkm",
+      "set_name": "Murders at Karlov Manor",
+      "released_at": "2024-02-09",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 3131,
+      "price_usd": "0.28",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/mkm/170/pick-your-poison?utm_source=api",
+      "oracle_id": "9af4a832-d634-47aa-91ed-79d44fe08864"
+    },
+    {
       "name": "Plains",
       "qty": 4,
       "mana_cost": "",
@@ -2464,6 +2260,54 @@
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/mdd/292/plains?utm_source=api",
       "oracle_id": "bc71ebf6-2056-41f7-be35-b2e5c34afa99"
+    },
+    {
+      "name": "Practiced Offense",
+      "qty": 1,
+      "mana_cost": "{2}{W}",
+      "cmc": 3.0,
+      "type_line": "Sorcery",
+      "layout": "normal",
+      "colors": [
+        "W"
+      ],
+      "color_identity": [
+        "W"
+      ],
+      "produced_mana": [],
+      "keywords": [
+        "Flashback"
+      ],
+      "power": null,
+      "toughness": null,
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Practiced Offense",
+          "mana_cost": "{2}{W}",
+          "type_line": "Sorcery",
+          "oracle_text": "Put a +1/+1 counter on each creature target player controls. Target creature gains your choice of double strike or lifelink until end of turn.\nFlashback {1}{W} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": [
+            "W"
+          ]
+        }
+      ],
+      "rarity": "rare",
+      "set": "sos",
+      "set_name": "Secrets of Strixhaven",
+      "released_at": "2026-04-24",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 8311,
+      "price_usd": "2.17",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/sos/25/practiced-offense?utm_source=api",
+      "oracle_id": "99678cc9-59c8-4358-b847-8c38ffb4a050"
     },
     {
       "name": "Prairie Stream",
@@ -2545,16 +2389,16 @@
         }
       ],
       "rarity": "rare",
-      "set": "trc",
-      "set_name": "Star Trek Commander",
-      "released_at": "2026-11-13",
+      "set": "msc",
+      "set_name": "Marvel Super Heroes Commander",
+      "released_at": "2026-06-26",
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 912,
-      "price_usd": "0.25",
+      "edhrec_rank": 909,
+      "price_usd": "0.28",
       "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/trc/426/promise-of-loyalty?utm_source=api",
+      "scryfall_uri": "https://scryfall.com/card/msc/142/promise-of-loyalty?utm_source=api",
       "oracle_id": "e1d294e8-67b1-4a4a-86b8-f98f28a327d9"
     },
     {
@@ -2753,10 +2597,10 @@
       "oracle_id": "c23e5b80-08d2-4e24-9908-fe2aa4f30f6f"
     },
     {
-      "name": "Riot Control",
+      "name": "Repel Calamity",
       "qty": 1,
-      "mana_cost": "{2}{W}",
-      "cmc": 3.0,
+      "mana_cost": "{1}{W}",
+      "cmc": 2.0,
       "type_line": "Instant",
       "layout": "normal",
       "colors": [
@@ -2772,10 +2616,10 @@
       "loyalty": null,
       "faces": [
         {
-          "name": "Riot Control",
-          "mana_cost": "{2}{W}",
+          "name": "Repel Calamity",
+          "mana_cost": "{1}{W}",
           "type_line": "Instant",
-          "oracle_text": "You gain 1 life for each creature your opponents control. Prevent all damage that would be dealt to you this turn.",
+          "oracle_text": "Destroy target creature with power or toughness 4 or greater.",
           "power": null,
           "toughness": null,
           "loyalty": null,
@@ -2785,18 +2629,64 @@
           ]
         }
       ],
-      "rarity": "common",
-      "set": "dgm",
-      "set_name": "Dragon's Maze",
-      "released_at": "2013-05-03",
+      "rarity": "uncommon",
+      "set": "blb",
+      "set_name": "Bloomburrow",
+      "released_at": "2024-08-02",
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 2252,
-      "price_usd": "0.39",
+      "edhrec_rank": 7003,
+      "price_usd": "0.23",
       "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/dgm/6/riot-control?utm_source=api",
-      "oracle_id": "a189e20f-1072-4608-9e50-da2a9d7a7ee3"
+      "scryfall_uri": "https://scryfall.com/card/blb/27/repel-calamity?utm_source=api",
+      "oracle_id": "ba58f508-8036-496c-8a2f-c1e410165e93"
+    },
+    {
+      "name": "Reprieve",
+      "qty": 1,
+      "mana_cost": "{1}{W}",
+      "cmc": 2.0,
+      "type_line": "Instant",
+      "layout": "normal",
+      "colors": [
+        "W"
+      ],
+      "color_identity": [
+        "W"
+      ],
+      "produced_mana": [],
+      "keywords": [],
+      "power": null,
+      "toughness": null,
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Reprieve",
+          "mana_cost": "{1}{W}",
+          "type_line": "Instant",
+          "oracle_text": "Return target spell to its owner's hand.\nDraw a card.",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": [
+            "W"
+          ]
+        }
+      ],
+      "rarity": "uncommon",
+      "set": "ltr",
+      "set_name": "The Lord of the Rings: Tales of Middle-earth",
+      "released_at": "2023-06-23",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 577,
+      "price_usd": "1.62",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/ltr/26/reprieve?utm_source=api",
+      "oracle_id": "f0449cbd-855c-4c20-a1f5-f76a395d8d39"
     },
     {
       "name": "Rishkar, Peema Renegade",
@@ -2891,6 +2781,60 @@
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/znc/80/rites-of-flourishing?utm_source=api",
       "oracle_id": "7080fb43-5d93-41f5-87d3-bc1801805ea0"
+    },
+    {
+      "name": "Royal Treatment",
+      "qty": 1,
+      "mana_cost": "{G}",
+      "cmc": 1.0,
+      "type_line": "Instant",
+      "layout": "normal",
+      "colors": [
+        "G"
+      ],
+      "color_identity": [
+        "G"
+      ],
+      "produced_mana": [],
+      "keywords": [
+        "Role token"
+      ],
+      "power": null,
+      "toughness": null,
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Royal Treatment",
+          "mana_cost": "{G}",
+          "type_line": "Instant",
+          "oracle_text": "Target creature you control gains hexproof until end of turn. Create a Royal Role token attached to that creature. (If you control another Role on it, put that one into the graveyard. Enchanted creature gets +1/+1 and has ward {1}.)",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": [
+            "G"
+          ]
+        }
+      ],
+      "rarity": "uncommon",
+      "set": "woe",
+      "set_name": "Wilds of Eldraine",
+      "released_at": "2023-09-08",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 2973,
+      "price_usd": "0.36",
+      "all_parts": [
+        {
+          "name": "Royal // Young Hero",
+          "component": "token",
+          "type_line": "Token Enchantment — Aura Role // Token Enchantment — Aura Role"
+        }
+      ],
+      "scryfall_uri": "https://scryfall.com/card/woe/183/royal-treatment?utm_source=api",
+      "oracle_id": "fd0f8fdc-4065-41f4-b8fb-ecb8f185774d"
     },
     {
       "name": "Seachrome Coast",
@@ -3179,6 +3123,52 @@
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/eoc/181/skycloud-expanse?utm_source=api",
       "oracle_id": "76f335d0-7f71-4b1a-b60d-73de954cbe2c"
+    },
+    {
+      "name": "Sleight of Hand",
+      "qty": 1,
+      "mana_cost": "{U}",
+      "cmc": 1.0,
+      "type_line": "Sorcery",
+      "layout": "normal",
+      "colors": [
+        "U"
+      ],
+      "color_identity": [
+        "U"
+      ],
+      "produced_mana": [],
+      "keywords": [],
+      "power": null,
+      "toughness": null,
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Sleight of Hand",
+          "mana_cost": "{U}",
+          "type_line": "Sorcery",
+          "oracle_text": "Look at the top two cards of your library. Put one of them into your hand and the other on the bottom of your library.",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": [
+            "U"
+          ]
+        }
+      ],
+      "rarity": "common",
+      "set": "woe",
+      "set_name": "Wilds of Eldraine",
+      "released_at": "2023-09-08",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 2738,
+      "price_usd": "0.29",
+      "all_parts": [],
+      "scryfall_uri": "https://scryfall.com/card/woe/67/sleight-of-hand?utm_source=api",
+      "oracle_id": "05a039ad-1689-4d13-b393-6c1219583b5d"
     },
     {
       "name": "Sol Ring",
@@ -3535,16 +3525,16 @@
         }
       ],
       "rarity": "uncommon",
-      "set": "trc",
-      "set_name": "Star Trek Commander",
-      "released_at": "2026-11-13",
+      "set": "msc",
+      "set_name": "Marvel Super Heroes Commander",
+      "released_at": "2026-06-26",
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
       "edhrec_rank": 12,
-      "price_usd": "1.98",
+      "price_usd": "3.29",
       "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/trc/501/swiftfoot-boots?utm_source=api",
+      "scryfall_uri": "https://scryfall.com/card/msc/216/swiftfoot-boots?utm_source=api",
       "oracle_id": "c8b143ad-43ec-4e0d-a440-e348daa31391"
     },
     {
@@ -4028,54 +4018,6 @@
       "oracle_id": "9965d9c5-2ebf-4a6c-930e-55c5890979be"
     },
     {
-      "name": "Thriving Grove",
-      "qty": 1,
-      "mana_cost": "",
-      "cmc": 0.0,
-      "type_line": "Land",
-      "layout": "normal",
-      "colors": [],
-      "color_identity": [
-        "G"
-      ],
-      "produced_mana": [
-        "B",
-        "G",
-        "R",
-        "U",
-        "W"
-      ],
-      "keywords": [],
-      "power": null,
-      "toughness": null,
-      "loyalty": null,
-      "faces": [
-        {
-          "name": "Thriving Grove",
-          "mana_cost": "",
-          "type_line": "Land",
-          "oracle_text": "This land enters tapped. As it enters, choose a color other than green.\n{T}: Add {G} or one mana of the chosen color.",
-          "power": null,
-          "toughness": null,
-          "loyalty": null,
-          "defense": null,
-          "colors": []
-        }
-      ],
-      "rarity": "common",
-      "set": "msc",
-      "set_name": "Marvel Super Heroes Commander",
-      "released_at": "2026-06-26",
-      "reserved": false,
-      "game_changer": false,
-      "commander_legal": "legal",
-      "edhrec_rank": 1176,
-      "price_usd": "0.32",
-      "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/msc/579/thriving-grove?utm_source=api",
-      "oracle_id": "a8052556-8962-4130-86a8-6fb7b6a324f7"
-    },
-    {
       "name": "Thriving Heath",
       "qty": 1,
       "mana_cost": "",
@@ -4216,6 +4158,58 @@
       "all_parts": [],
       "scryfall_uri": "https://scryfall.com/card/mid/81/triskaidekaphile?utm_source=api",
       "oracle_id": "ef238ba8-acf0-4e62-9abd-5291886a32e8"
+    },
+    {
+      "name": "Triumph of the Hordes",
+      "qty": 1,
+      "mana_cost": "{2}{G}{G}",
+      "cmc": 4.0,
+      "type_line": "Sorcery",
+      "layout": "normal",
+      "colors": [
+        "G"
+      ],
+      "color_identity": [
+        "G"
+      ],
+      "produced_mana": [],
+      "keywords": [],
+      "power": null,
+      "toughness": null,
+      "loyalty": null,
+      "faces": [
+        {
+          "name": "Triumph of the Hordes",
+          "mana_cost": "{2}{G}{G}",
+          "type_line": "Sorcery",
+          "oracle_text": "Until end of turn, creatures you control get +1/+1 and gain trample and infect. (Creatures with infect deal damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)",
+          "power": null,
+          "toughness": null,
+          "loyalty": null,
+          "defense": null,
+          "colors": [
+            "G"
+          ]
+        }
+      ],
+      "rarity": "uncommon",
+      "set": "td2",
+      "set_name": "Duel Decks: Mirrodin Pure vs. New Phyrexia",
+      "released_at": "2011-05-14",
+      "reserved": false,
+      "game_changer": false,
+      "commander_legal": "legal",
+      "edhrec_rank": 1183,
+      "price_usd": null,
+      "all_parts": [
+        {
+          "name": "Poison Counter",
+          "component": "combo_piece",
+          "type_line": "Card"
+        }
+      ],
+      "scryfall_uri": "https://scryfall.com/card/td2/78/triumph-of-the-hordes?utm_source=api",
+      "oracle_id": "3ded0c0c-40ce-4d14-a9a6-b023bc19ee0e"
     },
     {
       "name": "Twenty-Toed Toad",
