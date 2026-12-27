@@ -5,6 +5,7 @@
   "multiverse_ids": [
     622665
   ],
+  "resource_id": "67B7B4363A03EFE49D4579EF0BBF3A4724B0B053100C512980E36836CE07C4E3",
   "mtgo_id": 115213,
   "tcgplayer_id": 504559,
   "cardmarket_id": 722408,
@@ -16,20 +17,20 @@
   "layout": "normal",
   "highres_image": true,
   "image_status": "highres_scan",
-  "image_updated_at": "2026-07-13T04:08:32Z",
+  "image_updated_at": "2026-12-14T11:56:45Z",
   "image_uris": {
-    "small": "https://cards.scryfall.io/small/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.jpg?1783915712",
-    "normal": "https://cards.scryfall.io/normal/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.jpg?1783915712",
-    "large": "https://cards.scryfall.io/large/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.jpg?1783915712",
-    "png": "https://cards.scryfall.io/png/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.png?1783915712",
-    "art_crop": "https://cards.scryfall.io/art_crop/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.jpg?1783915712",
-    "border_crop": "https://cards.scryfall.io/border_crop/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.jpg?1783915712",
-    "thumb": "https://cards.scryfall.io/thumb/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.webp?1783915712",
-    "grid": "https://cards.scryfall.io/grid/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.webp?1783915712",
-    "display": "https://cards.scryfall.io/display/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.webp?1783915712",
-    "art": "https://cards.scryfall.io/art/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.webp?1783915712",
-    "crop": "https://cards.scryfall.io/crop/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.webp?1783915712",
-    "jpeg": "https://cards.scryfall.io/normal/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.jpg?1783915712"
+    "small": "https://cards.scryfall.io/small/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.jpg?1797249405",
+    "normal": "https://cards.scryfall.io/normal/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.jpg?1797249405",
+    "large": "https://cards.scryfall.io/large/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.jpg?1797249405",
+    "png": "https://cards.scryfall.io/png/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.png?1797249405",
+    "art_crop": "https://cards.scryfall.io/art_crop/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.jpg?1797249405",
+    "border_crop": "https://cards.scryfall.io/border_crop/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.jpg?1797249405",
+    "thumb": "https://cards.scryfall.io/thumb/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.webp?1797249405",
+    "grid": "https://cards.scryfall.io/grid/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.webp?1797249405",
+    "display": "https://cards.scryfall.io/display/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.webp?1797249405",
+    "art": "https://cards.scryfall.io/art/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.webp?1797249405",
+    "crop": "https://cards.scryfall.io/crop/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.webp?1797249405",
+    "jpeg": "https://cards.scryfall.io/normal/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.jpg?1797249405"
   },
   "mana_cost": "{3}{W}",
   "cmc": 4.0,
@@ -100,6 +101,7 @@
   ],
   "reserved": false,
   "game_changer": true,
+  "game_changer_category": "advantage",
   "foil": true,
   "nonfoil": true,
   "finishes": [
@@ -136,15 +138,15 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 68,
-  "penny_rank": 6005,
+  "edhrec_rank": 70,
+  "penny_rank": 6193,
   "prices": {
-    "usd": "58.63",
-    "usd_foil": "63.71",
+    "usd": "63.16",
+    "usd_foil": "64.29",
     "usd_etched": null,
-    "eur": "41.29",
-    "eur_foil": "48.97",
-    "tix": "1.38"
+    "eur": "43.70",
+    "eur_foil": "50.36",
+    "tix": "1.52"
   },
   "related_uris": {
     "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=622665&printed=false",
