@@ -73,6 +73,7 @@
   ],
   "reserved": false,
   "game_changer": true,
+  "game_changer_category": "tutor",
   "foil": true,
   "nonfoil": true,
   "finishes": [
@@ -109,13 +110,13 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 165,
+  "edhrec_rank": 167,
   "prices": {
-    "usd": "17.60",
-    "usd_foil": "18.55",
+    "usd": "18.52",
+    "usd_foil": "19.19",
     "usd_etched": null,
-    "eur": "11.72",
-    "eur_foil": "12.55",
+    "eur": "12.97",
+    "eur_foil": "13.15",
     "tix": "0.20"
   },
   "related_uris": {

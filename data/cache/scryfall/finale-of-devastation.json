@@ -110,19 +110,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 297,
+  "edhrec_rank": 296,
   "preview": {
     "source": "Dorasuta",
     "source_uri": "https://dorasuta.jp/column/detail?aid=10806",
     "previewed_at": "2023-07-12"
   },
   "prices": {
-    "usd": "30.07",
-    "usd_foil": "48.73",
+    "usd": "33.46",
+    "usd_foil": "39.28",
     "usd_etched": null,
-    "eur": "29.19",
-    "eur_foil": "33.24",
-    "tix": "3.04"
+    "eur": "30.53",
+    "eur_foil": "33.42",
+    "tix": "2.93"
   },
   "related_uris": {
     "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=627753&printed=false",
