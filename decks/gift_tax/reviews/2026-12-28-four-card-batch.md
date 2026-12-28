@@ -38,3 +38,6 @@ The Stardates (SDS 6) name for **Empress Galina**: "{U}{U}, {T}: Gain control of
 
 ## Purchases affected
 Faerie Mastermind had Tenuous Truce's slot; it would now replace **Archivist of Oghma**. Shrieking Drake would then replace **Steelburr Champion**.
+
+## Owner's decision (same day)
+All three adds applied. The owner kept **Perplexing Test**, so Empress Sato replaces **Illusionist's Gambit** instead. Remaining defence against one big attack: Baird, Spore Frog and Perch Protection. `cards.json` lists Empress Sato under its rules name, Empress Galina.

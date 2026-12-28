@@ -6,19 +6,19 @@
     "cards": 100,
     "distinct": 91,
     "lands": 38,
-    "avg_mana_value_nonland": 3.02,
+    "avg_mana_value_nonland": 3.03,
     "type_counts": {
       "Land": 38,
-      "Creature": 25,
+      "Creature": 27,
       "Sorcery": 12,
-      "Instant": 11,
-      "Enchantment": 7,
+      "Instant": 10,
       "Artifact": 6,
+      "Enchantment": 6,
       "Planeswalker": 1
     },
     "color_pips": {
-      "W": 33,
-      "G": 28,
+      "W": 32,
+      "G": 29,
       "U": 21
     },
     "game_changers": []
@@ -1352,11 +1352,11 @@
       "oracle_id": "17739f55-486b-46ea-8785-70cc2bd2d872"
     },
     {
-      "name": "Illusionist's Gambit",
+      "name": "Empress Galina",
       "qty": 1,
-      "mana_cost": "{2}{U}{U}",
-      "cmc": 4.0,
-      "type_line": "Instant",
+      "mana_cost": "{3}{U}{U}",
+      "cmc": 5.0,
+      "type_line": "Legendary Creature — Merfolk Noble",
       "layout": "normal",
       "colors": [
         "U"
@@ -1366,17 +1366,17 @@
       ],
       "produced_mana": [],
       "keywords": [],
-      "power": null,
-      "toughness": null,
+      "power": "1",
+      "toughness": "3",
       "loyalty": null,
       "faces": [
         {
-          "name": "Illusionist's Gambit",
-          "mana_cost": "{2}{U}{U}",
-          "type_line": "Instant",
-          "oracle_text": "Cast this spell only during the declare blockers step on an opponent's turn.\nRemove all attacking creatures from combat and untap them. After this phase, there is an additional combat phase. Each of those creatures attacks that combat if able. They can't attack you or planeswalkers you control that combat.",
-          "power": null,
-          "toughness": null,
+          "name": "Empress Galina",
+          "mana_cost": "{3}{U}{U}",
+          "type_line": "Legendary Creature — Merfolk Noble",
+          "oracle_text": "{U}{U}, {T}: Gain control of target legendary permanent. (This effect lasts indefinitely.)",
+          "power": "1",
+          "toughness": "3",
           "loyalty": null,
           "defense": null,
           "colors": [
@@ -1385,17 +1385,17 @@
         }
       ],
       "rarity": "rare",
-      "set": "c13",
-      "set_name": "Commander 2013",
-      "released_at": "2013-11-01",
+      "set": "inv",
+      "set_name": "Invasion",
+      "released_at": "2000-10-02",
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 3946,
-      "price_usd": "0.32",
+      "edhrec_rank": 9772,
+      "price_usd": "14.31",
       "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/c13/47/illusionists-gambit?utm_source=api",
-      "oracle_id": "333745d9-e930-439b-94d6-3aeea2877f69"
+      "scryfall_uri": "https://scryfall.com/card/inv/54/empress-galina?utm_source=api",
+      "oracle_id": "ea2614bc-00ad-4859-98f5-689f33357fe6"
     },
     {
       "name": "Bard, King of Dale",
@@ -3907,52 +3907,58 @@
       "oracle_id": "4baa6145-216e-476b-b178-aaaa1e633701"
     },
     {
-      "name": "Tenuous Truce",
+      "name": "Tender Wildguide",
       "qty": 1,
-      "mana_cost": "{1}{W}",
+      "mana_cost": "{1}{G}",
       "cmc": 2.0,
-      "type_line": "Enchantment — Aura",
+      "type_line": "Creature — Possum Druid",
       "layout": "normal",
       "colors": [
-        "W"
+        "G"
       ],
       "color_identity": [
+        "G"
+      ],
+      "produced_mana": [
+        "B",
+        "G",
+        "R",
+        "U",
         "W"
       ],
-      "produced_mana": [],
       "keywords": [
-        "Enchant"
+        "Offspring"
       ],
-      "power": null,
-      "toughness": null,
+      "power": "2",
+      "toughness": "2",
       "loyalty": null,
       "faces": [
         {
-          "name": "Tenuous Truce",
-          "mana_cost": "{1}{W}",
-          "type_line": "Enchantment — Aura",
-          "oracle_text": "Enchant opponent\nAt the beginning of enchanted opponent's end step, you and that player each draw a card.\nWhen you attack enchanted opponent or a planeswalker they control or when they attack you or a planeswalker you control, sacrifice this Aura.",
-          "power": null,
-          "toughness": null,
+          "name": "Tender Wildguide",
+          "mana_cost": "{1}{G}",
+          "type_line": "Creature — Possum Druid",
+          "oracle_text": "Offspring {2} (You may pay an additional {2} as you cast this spell. If you do, when this creature enters, create a 1/1 token copy of it.)\n{T}: Add one mana of any color.\n{T}: Put a +1/+1 counter on this creature.",
+          "power": "2",
+          "toughness": "2",
           "loyalty": null,
           "defense": null,
           "colors": [
-            "W"
+            "G"
           ]
         }
       ],
       "rarity": "rare",
-      "set": "ncc",
-      "set_name": "New Capenna Commander",
-      "released_at": "2022-04-29",
+      "set": "blb",
+      "set_name": "Bloomburrow",
+      "released_at": "2024-08-02",
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 3285,
-      "price_usd": "0.51",
+      "edhrec_rank": 4380,
+      "price_usd": "0.54",
       "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/ncc/87/tenuous-truce?utm_source=api",
-      "oracle_id": "f0bf2923-aea2-4bac-b061-64bc84437ef1"
+      "scryfall_uri": "https://scryfall.com/card/blb/196/tender-wildguide?utm_source=api",
+      "oracle_id": "74868bc0-6081-4f46-a2c6-9521cd5465aa"
     },
     {
       "name": "Terramorphic Expanse",
@@ -4037,7 +4043,7 @@
       "oracle_id": "9965d9c5-2ebf-4a6c-930e-55c5890979be"
     },
     {
-      "name": "Thriving Heath",
+      "name": "Overgrown Farmland",
       "qty": 1,
       "mana_cost": "",
       "cmc": 0.0,
@@ -4045,13 +4051,11 @@
       "layout": "normal",
       "colors": [],
       "color_identity": [
+        "G",
         "W"
       ],
       "produced_mana": [
-        "B",
         "G",
-        "R",
-        "U",
         "W"
       ],
       "keywords": [],
@@ -4060,10 +4064,10 @@
       "loyalty": null,
       "faces": [
         {
-          "name": "Thriving Heath",
+          "name": "Overgrown Farmland",
           "mana_cost": "",
           "type_line": "Land",
-          "oracle_text": "This land enters tapped. As it enters, choose a color other than white.\n{T}: Add {W} or one mana of the chosen color.",
+          "oracle_text": "This land enters tapped unless you control two or more other lands.\n{T}: Add {G} or {W}.",
           "power": null,
           "toughness": null,
           "loyalty": null,
@@ -4071,18 +4075,18 @@
           "colors": []
         }
       ],
-      "rarity": "common",
-      "set": "msc",
-      "set_name": "Marvel Super Heroes Commander",
-      "released_at": "2026-06-26",
+      "rarity": "rare",
+      "set": "fra",
+      "set_name": "Reality Fracture",
+      "released_at": "2026-10-02",
       "reserved": false,
       "game_changer": false,
       "commander_legal": "legal",
-      "edhrec_rank": 1109,
-      "price_usd": "0.24",
+      "edhrec_rank": 270,
+      "price_usd": "1.11",
       "all_parts": [],
-      "scryfall_uri": "https://scryfall.com/card/msc/580/thriving-heath?utm_source=api",
-      "oracle_id": "d1946630-e224-40db-8f0d-388b09622288"
+      "scryfall_uri": "https://scryfall.com/card/fra/185/overgrown-farmland?utm_source=api",
+      "oracle_id": "709d2f10-1585-48c3-9058-ddd5f62f0452"
     },
     {
       "name": "Hallowed Fountain",
