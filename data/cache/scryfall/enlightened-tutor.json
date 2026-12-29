@@ -73,6 +73,7 @@
   ],
   "reserved": false,
   "game_changer": true,
+  "game_changer_category": "tutor",
   "foil": true,
   "nonfoil": true,
   "finishes": [
@@ -109,14 +110,14 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 125,
+  "edhrec_rank": 127,
   "prices": {
-    "usd": "37.10",
-    "usd_foil": "39.20",
+    "usd": "41.02",
+    "usd_foil": "40.98",
     "usd_etched": null,
-    "eur": "28.64",
-    "eur_foil": "32.69",
-    "tix": "13.79"
+    "eur": "30.55",
+    "eur_foil": "31.06",
+    "tix": "13.27"
   },
   "related_uris": {
     "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=598880&printed=false",

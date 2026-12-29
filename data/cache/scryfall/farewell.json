@@ -73,6 +73,7 @@
   ],
   "reserved": false,
   "game_changer": true,
+  "game_changer_category": "disruption",
   "foil": false,
   "nonfoil": true,
   "finishes": [
@@ -107,14 +108,14 @@
   "textless": false,
   "booster": false,
   "story_spotlight": false,
-  "edhrec_rank": 184,
+  "edhrec_rank": 186,
   "prices": {
-    "usd": "5.45",
+    "usd": "5.76",
     "usd_foil": null,
     "usd_etched": null,
-    "eur": "5.02",
+    "eur": "4.81",
     "eur_foil": null,
-    "tix": "3.20"
+    "tix": "3.29"
   },
   "related_uris": {
     "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=650158&printed=false",
