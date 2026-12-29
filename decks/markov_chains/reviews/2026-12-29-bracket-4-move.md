@@ -15,7 +15,7 @@ Source: Wizards, "Commander Brackets Beta Update, December 14, 2026".
 | Expected setup | around seven turns | around five turns |
 
 - **Vito or Blight-Priest alone makes this a bracket 4 deck.** Either one is a two-card combo with Bloodthirsty Conqueror, already in the list. The `meta.json` note that late-game loops are fine at bracket 3 no longer matches the rules.
-- Today's list assembles **0** combos and runs 2 Game Changers (Necropotence, Teferi's Protection), so it fits bracket 3 on both counts.
+- Today's list runs 2 Game Changers (Necropotence, Teferi's Protection) and Commander Spellbook finds **0** combos in it. Spellbook does not list Sorin Markov + Bloodletter, a two-card kill on one opponent (see the follow-up), so whether today's list fits the new bracket 3 wording is arguable.
 - The proposed list runs **5 of 6**. With Farewell it would be 6 of 6.
 
 ## Constraints this overrides
@@ -71,7 +71,7 @@ Test: does it help assemble, protect or survive to the combo within about five t
 | # | Cut | MV | Why it is a bad bracket 4 fit |
 |---|---|---|---|
 | 1 | Anowon, the Ruin Sage | 5 | Does nothing until your next upkeep, then the opponent picks their worst creature |
-| 2 | Sorin Markov | 6 | Resets one opponent to 10; the combo beats all three for 8 mana over two turns. Not a Vampire. The 12-14 ADD was for bringing down a leader in a longer game |
+| 2, **moved to last** (see follow-up) | Sorin Markov | 6 | With Bloodletter, kills one opponent at 20+ life for 10 mana total; the drain combo beats all three for 8. Not a Vampire |
 | 3 | High-Society Hunter | 5 | Draws only on nontoken deaths, and most deaths here are tokens |
 | 4 | Patron of the Vein | 6 | One removal spell and slow counters at the top of the curve |
 | 5 | Ghostly Prison | 3 | Taxes attackers only; does nothing against combo decks |
@@ -98,7 +98,7 @@ If only six cards go in (no Diabolic Intent), keep Blade.
 | Average nonland MV | 2.95 | 2.78 |
 | Nonland cards at MV 5+ (in the 99) | 10 | 6 |
 | Vampire creatures (in the 99) | 32 | 31 |
-| Two-card combos | 0 | 4 |
+| Two-card combos that beat the table (Spellbook) | 0 | 4 |
 | Any-card tutors | 0 | 3 (+ Forerunner for Vampires) |
 | Game Changers | 2 | 5 of 6 |
 
@@ -126,3 +126,18 @@ Scryfall, 2026-12-29 13:37-13:38 UTC. The cap is $40 per card; three adds are ov
 - EDHREC all Edgar decks (n = 54,558): Vito 64.4%, Exquisite Blood 50.7%, Demonic Tutor 29.2%, Vampiric Tutor 29.2%, Blight-Priest 28.5%, Smothering Tithe 22.9%, Diabolic Intent 22.9%, Farewell 8.4%.
 - EDHREC `edgar-markov/optimized`: Vito 83%, Conqueror 73%, Exquisite Blood 72%, Vampiric Tutor 54%, Demonic Tutor 53%, Smothering Tithe 39%, Blight-Priest 36%, Diabolic Intent 36%, Farewell 10%.
 - Game Changer flags: live Scryfall lookup of every card in the pasted list and every add.
+
+---
+
+## Follow-up: "Sorin Markov is a combo piece with Bloodletter"
+
+**Correct, and the cut table above originally left it out.** The 12-14 Sorin review had already worked it out. Sorin's -3 sets a life total to 10, which counts as life loss. Bloodletter: "If an opponent would lose life during your turn, they lose twice that much life instead." An opponent at L loses 2 x (L - 10), which kills at **L = 20 or more**, including exactly 20. At 19 they survive on 1.
+
+What moves:
+
+- **Sorin goes from second cut to last cut.** The new tutors find either half, so with Bloodletter out a tutor can become a kill on the most dangerous player.
+- It is a backup that shares no pieces with the drain combo, so losing Conqueror or Vito does not stop it. Sorin's +2 can also start the drain loop.
+
+What does not move: **still a cut, now a close one.** It costs 10 mana (4 + 6) and removes one opponent; the drain pairs cost 8 and beat all three. A tutor that could complete either should complete the drain pair. It also stops killing once a player is under 20.
+
+**To keep Sorin, leave out Smothering Tithe**, already named as the first add to drop. That gives 4 of 6 Game Changers and an average nonland MV of 2.82.
