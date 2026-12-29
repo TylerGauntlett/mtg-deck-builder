@@ -5,7 +5,6 @@
   "multiverse_ids": [
     489773
   ],
-  "resource_id": "2C0E2DD4744185A6E20D2F725F4C8B9B9AF51FC3722EFECF3B8466AC2550D7C8",
   "mtgo_id": 82234,
   "tcgplayer_id": 218925,
   "cardmarket_id": 486089,
@@ -108,18 +107,18 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 3995,
+  "edhrec_rank": 3987,
   "preview": {
     "source": "Tolarian Community College",
     "source_uri": "https://www.youtube.com/watch?v=ruEzqA8gqf0",
     "previewed_at": "2020-07-28"
   },
   "prices": {
-    "usd": "1.48",
-    "usd_foil": "3.08",
+    "usd": "1.72",
+    "usd_foil": "3.25",
     "usd_etched": null,
-    "eur": "1.86",
-    "eur_foil": "1.93",
+    "eur": "1.56",
+    "eur_foil": "1.85",
     "tix": "0.04"
   },
   "related_uris": {

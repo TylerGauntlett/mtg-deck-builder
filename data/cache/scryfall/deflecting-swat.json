@@ -5,7 +5,6 @@
   "multiverse_ids": [
     627678
   ],
-  "resource_id": "71EEDF25C78B618685128A18C3090FB991BF57F8083E8BE2DE4818E8B824D647",
   "mtgo_id": 114655,
   "tcgplayer_id": 504494,
   "cardmarket_id": 722423,
@@ -29,8 +28,7 @@
     "grid": "https://cards.scryfall.io/grid/front/b/4/b4b36435-55b3-4615-8812-af41d4fc64d9.webp?1783915656",
     "display": "https://cards.scryfall.io/display/front/b/4/b4b36435-55b3-4615-8812-af41d4fc64d9.webp?1783915656",
     "art": "https://cards.scryfall.io/art/front/b/4/b4b36435-55b3-4615-8812-af41d4fc64d9.webp?1783915656",
-    "crop": "https://cards.scryfall.io/crop/front/b/4/b4b36435-55b3-4615-8812-af41d4fc64d9.webp?1783915656",
-    "jpeg": "https://cards.scryfall.io/normal/front/b/4/b4b36435-55b3-4615-8812-af41d4fc64d9.jpg?1783915656"
+    "crop": "https://cards.scryfall.io/crop/front/b/4/b4b36435-55b3-4615-8812-af41d4fc64d9.webp?1783915656"
   },
   "mana_cost": "{2}{R}",
   "cmc": 3.0,
@@ -110,19 +108,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 74,
+  "edhrec_rank": 75,
   "preview": {
     "source": "PC Gamer",
     "source_uri": "https://www.pcgamer.com/expect-dramatic-spells-and-creatures-of-unusual-size-in-magics-next-set/",
     "previewed_at": "2023-07-14"
   },
   "prices": {
-    "usd": "86.06",
-    "usd_foil": "97.13",
+    "usd": "71.36",
+    "usd_foil": "86.09",
     "usd_etched": null,
-    "eur": "69.84",
-    "eur_foil": "83.23",
-    "tix": "17.65"
+    "eur": "60.92",
+    "eur_foil": "71.70",
+    "tix": "19.15"
   },
   "related_uris": {
     "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=627678&printed=false",
