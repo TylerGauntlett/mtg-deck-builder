@@ -5,6 +5,7 @@
   "multiverse_ids": [
     567720
   ],
+  "resource_id": "BC84465C57A88D68753544E21E2A79CADAD45992F65C13D646FA6835E047D53C",
   "mtgo_id": 101356,
   "tcgplayer_id": 273750,
   "cardmarket_id": 662097,
@@ -28,7 +29,8 @@
     "grid": "https://cards.scryfall.io/grid/front/5/2/52cc2f10-142d-4e6a-984e-b25f566cc960.webp?1783922371",
     "display": "https://cards.scryfall.io/display/front/5/2/52cc2f10-142d-4e6a-984e-b25f566cc960.webp?1783922371",
     "art": "https://cards.scryfall.io/art/front/5/2/52cc2f10-142d-4e6a-984e-b25f566cc960.webp?1783922371",
-    "crop": "https://cards.scryfall.io/crop/front/5/2/52cc2f10-142d-4e6a-984e-b25f566cc960.webp?1783922371"
+    "crop": "https://cards.scryfall.io/crop/front/5/2/52cc2f10-142d-4e6a-984e-b25f566cc960.webp?1783922371",
+    "jpeg": "https://cards.scryfall.io/normal/front/5/2/52cc2f10-142d-4e6a-984e-b25f566cc960.jpg?1783922371"
   },
   "mana_cost": "",
   "cmc": 0.0,
@@ -106,14 +108,14 @@
   "textless": false,
   "booster": false,
   "story_spotlight": false,
-  "edhrec_rank": 1898,
+  "edhrec_rank": 1881,
   "prices": {
-    "usd": "3.98",
+    "usd": "3.73",
     "usd_foil": null,
     "usd_etched": null,
-    "eur": "4.42",
+    "eur": "3.43",
     "eur_foil": null,
-    "tix": "1.20"
+    "tix": "1.23"
   },
   "related_uris": {
     "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=567720&printed=false",

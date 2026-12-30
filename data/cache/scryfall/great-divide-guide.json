@@ -123,19 +123,19 @@
   "promo_types": [
     "universesbeyond"
   ],
-  "edhrec_rank": 2528,
-  "penny_rank": 4697,
+  "edhrec_rank": 2510,
+  "penny_rank": 4758,
   "preview": {
     "source": "MTGGoldfish",
     "source_uri": "https://www.mtggoldfish.com/articles/the-lore-of-avatar-the-last-airbender-an-episode-guide-featuring-exclusive-spoiler",
     "previewed_at": "2025-11-05"
   },
   "prices": {
-    "usd": "1.17",
-    "usd_foil": "1.71",
+    "usd": "1.50",
+    "usd_foil": "1.64",
     "usd_etched": null,
-    "eur": "1.08",
-    "eur_foil": "1.05",
+    "eur": "1.21",
+    "eur_foil": "0.83",
     "tix": "0.02"
   },
   "related_uris": {
