@@ -5,7 +5,7 @@
 - **In:** All-Out Assault, Bastion of Remembrance, Caretaker's Talent, Legion's Landing, Rebuff the Wicked, Sorin Markov
 - **Out:** Clever Concealment, Edgar Ancient Bloodlord, Herald's Horn, Marauding Blight-Priest, Shared Animosity, Vito
 
-**Confirm Anowon is still in the deck.**
+**Confirmed 2026-12-31:** the user pasted the current 100 cards after this review. They match the list used here exactly, and Anowon is in.
 
 ## The card (Scryfall, 2026-12-31 04:56 UTC)
 
@@ -55,7 +55,7 @@ Teferi's can't do step 3, because your permanents are phased out.
 1. **No creatures, no spell.** It is a dead draw on an empty board and does nothing to rebuild. It prevents the wipe; it doesn't recover from one.
 2. **Gaps in coverage.** Exile, -X/-X and sacrifice effects still get through. This is why it doesn't replace Teferi's.
 3. **If Duty is countered, the sacrificed creature is still gone.**
-4. **You must hold up two mana, one white, on opponents' turns.** 14 lands can make white for it (Exotic Orchard depends on opponents; Voldaren Estate is excluded, being Vampire-only), plus Arcane Signet and two Talismans. Manageable, but it is a habit change for a deck that likes to tap out.
+4. **You must hold up two mana, one white, on opponents' turns.** 15 lands can provide white for it (counting Marsh Flats, which fetches a Plains or Godless Shrine; Exotic Orchard depends on opponents; Voldaren Estate is excluded, being Vampire-only), plus Arcane Signet and two Talismans. Manageable, but it is a habit change for a deck that likes to tap out.
 5. **EDHREC is low:** 1,388 / 48,222 Edgar decks (2.9%). It is a real disagreement. The likely difference is slot competition: more of those lists use Teferi's Protection (30.9%), Boros Charm (28.0%) or Akroma's Will (20.9%) for this job. Duty is popular where creatures are fodder and counters matter: Zurgo, Thunder's Decree 40.0%, Felothar 38.5%, Sephiroth 35.5%.
 
 None of these sinks it. It helps most in games the deck currently loses.
