@@ -5,6 +5,7 @@
   "multiverse_ids": [],
   "resource_id": "94E4E8DD1098B9845D5B1AB28A555D5C695C6D887E82B780C7A67630568D7DF2",
   "mtgo_id": 158190,
+  "arena_id": 106602,
   "tcgplayer_id": 726688,
   "cardmarket_id": 919793,
   "name": "The Needs of the Many",
@@ -111,13 +112,13 @@
   "promo_types": [
     "universesbeyond"
   ],
-  "edhrec_rank": 16884,
+  "edhrec_rank": 11715,
   "prices": {
-    "usd": "4.10",
-    "usd_foil": "5.30",
+    "usd": "3.69",
+    "usd_foil": "6.05",
     "usd_etched": null,
-    "eur": "2.45",
-    "eur_foil": "2.75",
+    "eur": "3.51",
+    "eur_foil": "3.86",
     "tix": "0.01"
   },
   "related_uris": {

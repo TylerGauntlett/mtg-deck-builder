@@ -110,20 +110,20 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 647,
-  "penny_rank": 2728,
+  "edhrec_rank": 649,
+  "penny_rank": 2727,
   "preview": {
     "source": "IGN",
     "source_uri": "https://es.ign.com/magic-the-gathering-6/205528/news/exclusiva-revelamos-cartas-de-bloomburrow-la-nueva-expansion-de-magic-the-gathering",
     "previewed_at": "2024-07-17"
   },
   "prices": {
-    "usd": "12.38",
-    "usd_foil": "15.33",
+    "usd": "12.57",
+    "usd_foil": "15.17",
     "usd_etched": null,
-    "eur": "10.29",
-    "eur_foil": "11.23",
-    "tix": "0.09"
+    "eur": "10.27",
+    "eur_foil": "11.39",
+    "tix": "0.13"
   },
   "related_uris": {
     "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=668920&printed=false",

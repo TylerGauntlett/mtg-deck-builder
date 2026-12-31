@@ -73,6 +73,7 @@
   ],
   "reserved": false,
   "game_changer": true,
+  "game_changer_category": "disruption",
   "foil": true,
   "nonfoil": true,
   "finishes": [
@@ -108,19 +109,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 110,
+  "edhrec_rank": 112,
   "preview": {
     "source": "Wizards of the Coast",
     "source_uri": "https://magic.wizards.com/en/articles/archive/card-image-gallery/double-masters-2022",
     "previewed_at": "2022-06-16"
   },
   "prices": {
-    "usd": "47.16",
-    "usd_foil": "54.81",
+    "usd": "51.49",
+    "usd_foil": "52.60",
     "usd_etched": null,
-    "eur": "37.46",
-    "eur_foil": "40.70",
-    "tix": "3.96"
+    "eur": "38.46",
+    "eur_foil": "41.96",
+    "tix": "4.03"
   },
   "related_uris": {
     "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=571365&printed=false",
