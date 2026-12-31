@@ -121,19 +121,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 5432,
-  "penny_rank": 5318,
+  "edhrec_rank": 5331,
+  "penny_rank": 5676,
   "preview": {
     "source": "Mark Rosewater",
     "source_uri": "https://magic.wizards.com/en/news/making-magic/you-get-the-aetherdrift-part-1",
     "previewed_at": "2025-01-21"
   },
   "prices": {
-    "usd": "1.96",
-    "usd_foil": "2.93",
+    "usd": "1.67",
+    "usd_foil": "2.52",
     "usd_etched": null,
-    "eur": "2.32",
-    "eur_foil": "2.30",
+    "eur": "2.26",
+    "eur_foil": "2.25",
     "tix": "0.02"
   },
   "related_uris": {
