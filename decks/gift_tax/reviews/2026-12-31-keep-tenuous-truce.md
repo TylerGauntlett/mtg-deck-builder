@@ -20,3 +20,13 @@
 
 ## Purchases affected
 Scrawling Crawler had Triskaidekaphile's slot. It would now replace Communal Brewing. It drains the ally too, so it may strain a truce; Faerie Mastermind doesn't.
+
+## Revision (same day): cut Archivist of Oghma, keep Triskaidekaphile
+The owner disagrees with cutting Triskaidekaphile: it is a second way to win and a cheap source of draws. That holds. The review above undersold "{3}{U}: Draw a card": it works at instant speed, needs no other card, draws two with Bard, and can be used to climb toward thirteen. The exact-thirteen condition is still awkward with burst draws, but the card is useful without it.
+
+**New cut: Archivist of Oghma**, the first runner-up.
+- Same cost, {1}{W}, so the curve and colours don't change.
+- Tenuous Truce draws every turn cycle while it lasts. Archivist draws only when an opponent searches, which the owner reported is rare in this pod.
+- What is lost: the deck's only flash creature.
+
+Purchases: Faerie Mastermind had Archivist's slot and would now replace Communal Brewing. Scrawling Crawler has no slot assigned.
