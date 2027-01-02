@@ -5,6 +5,7 @@
   "multiverse_ids": [
     559927
   ],
+  "resource_id": "2CBBE4CF03625BDD27E285A0D5C6800072CB531310B5AB9079D8D7471A68D743",
   "tcgplayer_id": 269399,
   "cardmarket_id": 652939,
   "name": "Urban Evolution",
@@ -27,7 +28,8 @@
     "grid": "https://cards.scryfall.io/grid/front/8/5/85df7b1b-7cd6-499d-aa9d-5599a79a3512.webp?1783923221",
     "display": "https://cards.scryfall.io/display/front/8/5/85df7b1b-7cd6-499d-aa9d-5599a79a3512.webp?1783923221",
     "art": "https://cards.scryfall.io/art/front/8/5/85df7b1b-7cd6-499d-aa9d-5599a79a3512.webp?1783923221",
-    "crop": "https://cards.scryfall.io/crop/front/8/5/85df7b1b-7cd6-499d-aa9d-5599a79a3512.webp?1783923221"
+    "crop": "https://cards.scryfall.io/crop/front/8/5/85df7b1b-7cd6-499d-aa9d-5599a79a3512.webp?1783923221",
+    "jpeg": "https://cards.scryfall.io/normal/front/8/5/85df7b1b-7cd6-499d-aa9d-5599a79a3512.jpg?1783923221"
   },
   "mana_cost": "{3}{G}{U}",
   "cmc": 5.0,
@@ -106,13 +108,13 @@
   "textless": false,
   "booster": false,
   "story_spotlight": false,
-  "edhrec_rank": 2338,
-  "penny_rank": 4853,
+  "edhrec_rank": 2579,
+  "penny_rank": 4970,
   "prices": {
-    "usd": "0.37",
+    "usd": "0.31",
     "usd_foil": null,
     "usd_etched": null,
-    "eur": "0.17",
+    "eur": "0.19",
     "eur_foil": null,
     "tix": null
   },
