@@ -5,6 +5,7 @@
   "multiverse_ids": [],
   "resource_id": "9CEBD06C1D29E964DB7BE1DD63F073A7402799A07357ADF1816F0DD2098F2205",
   "mtgo_id": 158752,
+  "arena_id": 106883,
   "tcgplayer_id": 729649,
   "cardmarket_id": 918010,
   "name": "Watery Grave",
@@ -115,14 +116,14 @@
   "promo_types": [
     "universesbeyond"
   ],
-  "edhrec_rank": 49,
+  "edhrec_rank": 46,
   "penny_rank": 48,
   "prices": {
-    "usd": "8.11",
-    "usd_foil": "10.43",
+    "usd": "7.99",
+    "usd_foil": "10.38",
     "usd_etched": null,
-    "eur": "7.30",
-    "eur_foil": "7.53",
+    "eur": "7.95",
+    "eur_foil": "8.57",
     "tix": "0.01"
   },
   "related_uris": {

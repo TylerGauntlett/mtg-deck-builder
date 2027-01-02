@@ -1,29 +1,31 @@
 {
   "object": "card",
-  "id": "dce15387-4114-4b3e-91aa-5b42b45c44ac",
+  "id": "2e781bfd-f8cb-4d20-b977-4359f3a21311",
   "oracle_id": "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
   "multiverse_ids": [],
+  "tcgplayer_id": 723327,
   "name": "Forest",
   "lang": "en",
-  "released_at": "2026-11-13",
-  "uri": "https://api.scryfall.com/cards/dce15387-4114-4b3e-91aa-5b42b45c44ac",
-  "scryfall_uri": "https://scryfall.com/card/trk/325/forest?utm_source=api",
+  "released_at": "2027-04-09",
+  "uri": "https://api.scryfall.com/cards/2e781bfd-f8cb-4d20-b977-4359f3a21311",
+  "scryfall_uri": "https://scryfall.com/card/mdd/301/forest?utm_source=api",
   "layout": "normal",
   "highres_image": true,
   "image_status": "highres_scan",
-  "image_updated_at": "2026-08-06T02:01:15Z",
+  "image_updated_at": "2026-10-09T20:38:37Z",
   "image_uris": {
-    "small": "https://cards.scryfall.io/small/front/d/c/dce15387-4114-4b3e-91aa-5b42b45c44ac.jpg?1785981675",
-    "normal": "https://cards.scryfall.io/normal/front/d/c/dce15387-4114-4b3e-91aa-5b42b45c44ac.jpg?1785981675",
-    "large": "https://cards.scryfall.io/large/front/d/c/dce15387-4114-4b3e-91aa-5b42b45c44ac.jpg?1785981675",
-    "png": "https://cards.scryfall.io/png/front/d/c/dce15387-4114-4b3e-91aa-5b42b45c44ac.png?1785981675",
-    "art_crop": "https://cards.scryfall.io/art_crop/front/d/c/dce15387-4114-4b3e-91aa-5b42b45c44ac.jpg?1785981675",
-    "border_crop": "https://cards.scryfall.io/border_crop/front/d/c/dce15387-4114-4b3e-91aa-5b42b45c44ac.jpg?1785981675",
-    "thumb": "https://cards.scryfall.io/thumb/front/d/c/dce15387-4114-4b3e-91aa-5b42b45c44ac.webp?1785981675",
-    "grid": "https://cards.scryfall.io/grid/front/d/c/dce15387-4114-4b3e-91aa-5b42b45c44ac.webp?1785981675",
-    "display": "https://cards.scryfall.io/display/front/d/c/dce15387-4114-4b3e-91aa-5b42b45c44ac.webp?1785981675",
-    "art": "https://cards.scryfall.io/art/front/d/c/dce15387-4114-4b3e-91aa-5b42b45c44ac.webp?1785981675",
-    "crop": "https://cards.scryfall.io/crop/front/d/c/dce15387-4114-4b3e-91aa-5b42b45c44ac.webp?1785981675"
+    "small": "https://cards.scryfall.io/small/front/2/e/2e781bfd-f8cb-4d20-b977-4359f3a21311.jpg?1791578317",
+    "normal": "https://cards.scryfall.io/normal/front/2/e/2e781bfd-f8cb-4d20-b977-4359f3a21311.jpg?1791578317",
+    "large": "https://cards.scryfall.io/large/front/2/e/2e781bfd-f8cb-4d20-b977-4359f3a21311.jpg?1791578317",
+    "png": "https://cards.scryfall.io/png/front/2/e/2e781bfd-f8cb-4d20-b977-4359f3a21311.png?1791578317",
+    "art_crop": "https://cards.scryfall.io/art_crop/front/2/e/2e781bfd-f8cb-4d20-b977-4359f3a21311.jpg?1791578317",
+    "border_crop": "https://cards.scryfall.io/border_crop/front/2/e/2e781bfd-f8cb-4d20-b977-4359f3a21311.jpg?1791578317",
+    "thumb": "https://cards.scryfall.io/thumb/front/2/e/2e781bfd-f8cb-4d20-b977-4359f3a21311.webp?1791578317",
+    "grid": "https://cards.scryfall.io/grid/front/2/e/2e781bfd-f8cb-4d20-b977-4359f3a21311.webp?1791578317",
+    "display": "https://cards.scryfall.io/display/front/2/e/2e781bfd-f8cb-4d20-b977-4359f3a21311.webp?1791578317",
+    "art": "https://cards.scryfall.io/art/front/2/e/2e781bfd-f8cb-4d20-b977-4359f3a21311.webp?1791578317",
+    "crop": "https://cards.scryfall.io/crop/front/2/e/2e781bfd-f8cb-4d20-b977-4359f3a21311.webp?1791578317",
+    "jpeg": "https://cards.scryfall.io/normal/front/2/e/2e781bfd-f8cb-4d20-b977-4359f3a21311.jpg?1791578317"
   },
   "mana_cost": "",
   "cmc": 0.0,
@@ -40,11 +42,11 @@
   "all_parts": [
     {
       "object": "related_card",
-      "id": "4fae200d-5757-4924-8cf4-ab2a5ef2ccc0",
+      "id": "2e781bfd-f8cb-4d20-b977-4359f3a21311",
       "component": "combo_piece",
       "name": "Forest",
       "type_line": "Basic Land — Forest",
-      "uri": "https://api.scryfall.com/cards/4fae200d-5757-4924-8cf4-ab2a5ef2ccc0"
+      "uri": "https://api.scryfall.com/cards/2e781bfd-f8cb-4d20-b977-4359f3a21311"
     },
     {
       "object": "related_card",
@@ -97,24 +99,25 @@
   "promo": false,
   "reprint": true,
   "variation": false,
-  "set_id": "b47039dc-da5a-448c-8feb-e77d458108a6",
-  "set": "trk",
-  "set_name": "Star Trek",
+  "set_id": "1c75c20b-221e-47c5-83be-f3be4c15087d",
+  "set": "mdd",
+  "set_name": "Marvel: Darkhold Destiny",
   "set_type": "expansion",
-  "set_uri": "https://api.scryfall.com/sets/b47039dc-da5a-448c-8feb-e77d458108a6",
-  "set_search_uri": "https://api.scryfall.com/cards/search?order=set&q=e%3Atrk&unique=prints",
-  "scryfall_set_uri": "https://scryfall.com/sets/trk?utm_source=api",
-  "rulings_uri": "https://api.scryfall.com/cards/dce15387-4114-4b3e-91aa-5b42b45c44ac/rulings",
+  "set_uri": "https://api.scryfall.com/sets/1c75c20b-221e-47c5-83be-f3be4c15087d",
+  "set_search_uri": "https://api.scryfall.com/cards/search?order=set&q=e%3Amdd&unique=prints",
+  "scryfall_set_uri": "https://scryfall.com/sets/mdd?utm_source=api",
+  "rulings_uri": "https://api.scryfall.com/cards/2e781bfd-f8cb-4d20-b977-4359f3a21311/rulings",
   "prints_search_uri": "https://api.scryfall.com/cards/search?order=released&q=oracleid%3Ab34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6&unique=prints",
-  "collector_number": "325",
+  "collector_number": "301",
   "digital": false,
   "rarity": "common",
+  "flavor_text": "\"You have only one mission, minions: protect me with your lives. In order to do this, you need to wear down Captain Britain's psyche. In order to do *that*, you need to burn down her precious lands. Am I understood?\"\n—Morgan Le Fay",
   "card_back_id": "0aeebaf5-8c7d-4636-9e82-8c27447861f7",
-  "artist": "Bastien Grivet",
+  "artist": "Samuele Bandini",
   "artist_ids": [
-    "434a6cf6-c6bf-4f87-84db-d0a902393b9e"
+    "f16f5903-990f-4ffe-88fb-fd54d0d8752b"
   ],
-  "illustration_id": "5a6bbfa9-4075-48e4-b06a-78e31477bd3f",
+  "illustration_id": "8257a642-c33f-4926-b2b1-0617a2ef48c2",
   "border_color": "black",
   "frame": "2015",
   "full_art": false,
@@ -124,6 +127,11 @@
   "promo_types": [
     "universesbeyond"
   ],
+  "preview": {
+    "source": "TheGamer",
+    "source_uri": "https://www.thegamer.com/mtg-marvel-darkhold-destiny-universes-beyond-reveal/",
+    "previewed_at": "2026-10-09"
+  },
   "prices": {
     "usd": null,
     "usd_foil": null,
@@ -138,7 +146,7 @@
     "edhrec": "https://edhrec.com/route/?cc=Forest"
   },
   "purchase_uris": {
-    "tcgplayer": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Fmagic%2Fproduct%3FproductLineName%3Dmagic%26q%3DForest%26view%3Dgrid",
+    "tcgplayer": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F723327%3Fpage%3D1",
     "cardmarket": "https://www.cardmarket.com/en/Magic/Products/Search?referrer=scryfall&searchString=Forest&utm_campaign=card_prices&utm_medium=text&utm_source=scryfall",
     "cardhoarder": "https://www.cardhoarder.com/cards?affiliate_id=scryfall&data%5Bsearch%5D=Forest&ref=card-profile&utm_campaign=affiliate&utm_medium=card&utm_source=scryfall"
   }

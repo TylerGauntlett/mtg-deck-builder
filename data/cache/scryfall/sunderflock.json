@@ -113,15 +113,15 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 5754,
-  "penny_rank": 3950,
+  "edhrec_rank": 5585,
+  "penny_rank": 4222,
   "prices": {
-    "usd": "1.14",
-    "usd_foil": "1.32",
+    "usd": "0.85",
+    "usd_foil": "1.26",
     "usd_etched": null,
-    "eur": "1.60",
-    "eur_foil": "3.08",
-    "tix": "0.06"
+    "eur": "2.15",
+    "eur_foil": "2.18",
+    "tix": "0.02"
   },
   "related_uris": {
     "tcgplayer_infinite_articles": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Farticles&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Farticles%3FproductLineName%3Dmagic%26q%3DSunderflock",

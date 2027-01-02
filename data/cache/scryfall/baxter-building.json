@@ -116,14 +116,14 @@
   "promo_types": [
     "universesbeyond"
   ],
-  "edhrec_rank": 6822,
-  "penny_rank": 3873,
+  "edhrec_rank": 6367,
+  "penny_rank": 3859,
   "prices": {
-    "usd": "0.31",
+    "usd": "0.21",
     "usd_foil": "0.30",
     "usd_etched": null,
-    "eur": "0.15",
-    "eur_foil": "0.31",
+    "eur": "0.11",
+    "eur_foil": "0.22",
     "tix": "0.03"
   },
   "related_uris": {

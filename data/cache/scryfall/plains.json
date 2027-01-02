@@ -106,6 +106,9 @@
   "textless": false,
   "booster": false,
   "story_spotlight": false,
+  "promo_types": [
+    "universesbeyond"
+  ],
   "preview": {
     "source": "TheGamer",
     "source_uri": "https://www.thegamer.com/mtg-marvel-darkhold-destiny-universes-beyond-reveal/",

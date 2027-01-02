@@ -114,12 +114,12 @@
     "surgefoil",
     "universesbeyond"
   ],
-  "edhrec_rank": 255,
+  "edhrec_rank": 256,
   "prices": {
-    "usd": "0.36",
+    "usd": "0.42",
     "usd_foil": null,
     "usd_etched": null,
-    "eur": "0.29",
+    "eur": "0.30",
     "eur_foil": null,
     "tix": "0.04"
   },

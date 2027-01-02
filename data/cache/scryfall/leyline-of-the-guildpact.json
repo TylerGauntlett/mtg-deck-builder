@@ -118,19 +118,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 1733,
+  "edhrec_rank": 1754,
   "preview": {
     "source": "TechRaptor",
     "source_uri": "https://techraptor.net/tabletop/features/exclusive-murders-at-karlov-manor-spoilers-card-reveals",
     "previewed_at": "2024-01-22"
   },
   "prices": {
-    "usd": "4.63",
-    "usd_foil": "5.66",
+    "usd": "5.22",
+    "usd_foil": "5.67",
     "usd_etched": null,
     "eur": "3.25",
-    "eur_foil": "3.34",
-    "tix": "0.53"
+    "eur_foil": "3.72",
+    "tix": "0.38"
   },
   "related_uris": {
     "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=646772&printed=false",

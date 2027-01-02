@@ -148,19 +148,19 @@
   "textless": false,
   "booster": true,
   "story_spotlight": false,
-  "edhrec_rank": 318,
-  "penny_rank": 338,
+  "edhrec_rank": 321,
+  "penny_rank": 334,
   "preview": {
     "source": "William Jensen",
     "source_uri": "https://twitter.com/HueyJensen/status/1301181096218906625",
     "previewed_at": "2020-09-02"
   },
   "prices": {
-    "usd": "6.58",
-    "usd_foil": "7.71",
+    "usd": "7.36",
+    "usd_foil": "8.49",
     "usd_etched": null,
-    "eur": "5.01",
-    "eur_foil": "5.80",
+    "eur": "5.62",
+    "eur_foil": "7.14",
     "tix": "0.03"
   },
   "related_uris": {
