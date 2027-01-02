@@ -1,4 +1,6 @@
-# lander_commander: Formidable Speaker (ADD, cut Yavimaya Elder)
+# lander_commander: Formidable Speaker (ADD, cut Hexhaven Invigorator)
+
+> **Cut revised the same day.** The owner pasted the current list, which changed the cut from Yavimaya Elder to **Hexhaven Invigorator**. The ADD is unchanged. See "Revision" at the end; it overrides the Cut section, the delta and the combo baseline below.
 
 **STALE SYNC:** Moxfield returned HTTP 403 on 2027-01-02. Graded against the last sync (Moxfield updated 2026-12-06T19:39:37.797Z). **Confirm Yavimaya Elder is still in the deck.**
 
@@ -56,3 +58,22 @@ $10.94 (2027-01-02 05:09 UTC). Already owned, and not a factor.
 
 - **You often run out of lands to play:** keep Elder and cut something else.
 - **You usually hold few spare cards when you cast a 3-drop:** it becomes a much weaker card. Watch this in the next few games.
+
+---
+
+## Revision (2027-01-02): the owner's current list
+
+The owner pasted 100 cards. Against the 2026-12-06 sync: **in** Toph, Earthbending Master and Mistrise Village; **out** Jin-Gitaxias, Progress Tyrant and one Island. Courser of Kruphix is not in. Both Hexhaven Invigorator and Yavimaya Elder are.
+
+**Why the cut moves.** The first pass skipped Hexhaven because it was Toph's assigned cut, and accepted losing Elder partly because Courser might replace its lands. Neither holds: Toph took Jin's slot, and Courser isn't here.
+
+| Rank | Card | Why |
+|---|---|---|
+| **1** | **Hexhaven Invigorator** | Its land search needs it to be dealt damage, and nothing in the deck does that, so opponents control it. Already the named cut on 2026-12-22. {G}{G}{G}{G} becomes {2}{G} |
+| 2 | Yavimaya Elder | One of only four cards that put lands in hand. Toph now also rewards every land drop, so those lands are worth more |
+
+**What you lose:** a 6/6 vigilance blocker that attackers avoid. The owner made that case on 2026-11-26, and kept Hexhaven over Jin. If it is doing that job against big attackers, cut Elder instead.
+
+**Delta from the pasted list:** lands 43 and creatures 30 unchanged; green pips 62 to 59; average mana value slightly lower; lands-in-hand cards stay at 4; Game Changers 3/3.
+
+**Toph and Speaker.** Speaker can find Toph, or find Springheart Nantuko for her. Toph + Nantuko + Lotus Cobra or Tireless Provisioner is an infinite (2026-12-22 review), cheaper than the Kodama lines. With the pasted changes Spellbook shows 12 combos, and Speaker itself is in none of them. They need three cards, so the two-card house rule isn't broken, but Speaker makes them come up more often.
